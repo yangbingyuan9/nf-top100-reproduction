@@ -18,7 +18,7 @@ from nf_top100.stats_validation import validate_statistics
 
 def main() -> None:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--data-dir", type=Path, default=Path(r"C:\Users\Bingyuan\Desktop\Data"))
+    parser.add_argument("--data-dir", type=Path, default=Path("data"))
     parser.add_argument("--output-dir", type=Path, default=Path(__file__).resolve().parent.parent / "outputs")
     parser.add_argument("--report-dir", type=Path, default=Path(__file__).resolve().parent.parent / "reports")
     parser.add_argument("--seeds", type=Path, default=Path(__file__).resolve().parent.parent / "config" / "statistical_seeds.csv")

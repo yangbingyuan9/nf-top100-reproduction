@@ -3,7 +3,7 @@
     {
       "name": "data1 exists",
       "status": "PASS",
-      "detail": "C:\\Users\\Bingyuan\\Desktop\\Data\\Supplementary_Data_1_1995-2024_Five-year_Top100_item_FishBase_ecological_TL.xlsx",
+      "detail": "Supplementary_Data_1_1995-2024_Five-year_Top100_item_FishBase_ecological_TL.xlsx",
       "severity": "error"
     },
     {
@@ -21,7 +21,7 @@
     {
       "name": "data2 exists",
       "status": "PASS",
-      "detail": "C:\\Users\\Bingyuan\\Desktop\\Data\\Supplementary_Data_2_2020-2024_Top100_item_Edible_Nutritional_Compositions.xlsx",
+      "detail": "Supplementary_Data_2_2020-2024_Top100_item_Edible_Nutritional_Compositions.xlsx",
       "severity": "error"
     },
     {
@@ -39,7 +39,7 @@
     {
       "name": "data3 exists",
       "status": "PASS",
-      "detail": "C:\\Users\\Bingyuan\\Desktop\\Data\\Supplementary_Data_3_Harvest_Mass_of_Top100_Farmed_Items.xlsx",
+      "detail": "Supplementary_Data_3_Harvest_Mass_of_Top100_Farmed_Items.xlsx",
       "severity": "error"
     },
     {
@@ -57,7 +57,7 @@
     {
       "name": "data4 exists",
       "status": "PASS",
-      "detail": "C:\\Users\\Bingyuan\\Desktop\\Data\\Supplementary_Data_4_Formulated_Feed_Scenario_FCR_Top100_Items.xlsx",
+      "detail": "Supplementary_Data_4_Formulated_Feed_Scenario_FCR_Top100_Items.xlsx",
       "severity": "error"
     },
     {
@@ -75,7 +75,7 @@
     {
       "name": "data5 exists",
       "status": "PASS",
-      "detail": "C:\\Users\\Bingyuan\\Desktop\\Data\\Supplementary_Data_5_Estimated_Top100_Farmed_Items_Nutritional_Requirements_Various_Stages.xlsx",
+      "detail": "Supplementary_Data_5_Estimated_Top100_Farmed_Items_Nutritional_Requirements_Various_Stages.xlsx",
       "severity": "error"
     },
     {
@@ -93,7 +93,7 @@
     {
       "name": "data6 exists",
       "status": "PASS",
-      "detail": "C:\\Users\\Bingyuan\\Desktop\\Data\\Supplementary_Data_6_Top100_Farmed_Items_Edible_Portions.xlsx",
+      "detail": "Supplementary_Data_6_Top100_Farmed_Items_Edible_Portions.xlsx",
       "severity": "error"
     },
     {

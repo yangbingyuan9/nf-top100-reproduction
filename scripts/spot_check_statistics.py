@@ -19,7 +19,7 @@ from nf_top100.statistics import (
     trend_statistics,
 )
 
-DATA_DIR = Path(r"C:\Users\Bingyuan\Desktop\Data")
+DATA_DIR = Path("data")
 OUT = Path(__file__).resolve().parent.parent / "outputs"
 
 items = pd.read_csv(OUT / "item_accounts.csv")

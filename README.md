@@ -34,7 +34,10 @@ Python 3.12
 
 ```bash
 python -m venv .venv
+# Windows
 .venv\Scripts\python -m pip install -r requirements.txt
+# macOS and Linux
+.venv/bin/python -m pip install -r requirements.txt
 ```
 
 The pinned package versions match the manuscript methods.
@@ -49,7 +52,7 @@ A local development environment may use newer compatible releases. The validatio
 
 ## Input layout
 
-Place the six final Supplementary Data workbooks in one directory. File names are locked and are validated before computation.
+The six Supplementary Data workbooks are distributed with the manuscript as Supplementary Data 1-6. Place them in one directory, for example a local `data` folder. File names are locked and are validated before computation.
 
 ```text
 Supplementary_Data_1_1995-2024_Five-year_Top100_item_FishBase_ecological_TL.xlsx
@@ -60,20 +63,28 @@ Supplementary_Data_5_Estimated_Top100_Farmed_Items_Nutritional_Requirements_Vari
 Supplementary_Data_6_Top100_Farmed_Items_Edible_Portions.xlsx
 ```
 
-For independent validation, place final Tables 1-5 in the same directory. Validation tables are read only.
+For independent validation, place the five final validation tables, distributed with the manuscript as Supplementary Tables 1-5, in the same directory. Validation tables are read only.
+
+```text
+Supplementary_Table_1_Nutritional_Indicators_TL_Groups.xlsx
+Supplementary_Table_2_Top100_Nutrient_Inputs_and_TL_Statistics.xlsx
+Supplementary_Table_3_Top100_Farmed_Items_Nutrient_Retention_Efficiency_and_Statistics.xlsx
+Supplementary_Table_4_Eight_Core_Fixed_Targets_and_TL_Statistics.xlsx
+Supplementary_Table_5_Required_Production_and_Reference_Input_Accounts_Under_Expansion_Scenarios.xlsx
+```
 
 ## Run
 
 Deterministic pipeline with structural table validation
 
 ```bash
-python scripts/run_pipeline.py --data-dir C:\Users\Bingyuan\Desktop\Data --output-dir outputs --report-dir reports
+python scripts/run_pipeline.py --data-dir data --output-dir outputs --report-dir reports
 ```
 
 Statistical battery with all validation layers (about two minutes with the vectorised engine)
 
 ```bash
-python scripts/run_statistics.py --data-dir C:\Users\Bingyuan\Desktop\Data --output-dir outputs --report-dir reports --seeds config\statistical_seeds.csv
+python scripts/run_statistics.py --data-dir data --output-dir outputs --report-dir reports --seeds config\statistical_seeds.csv
 ```
 
 Both commands also run without table validation through `--skip-validation` for a fast smoke check.
@@ -155,4 +166,4 @@ The deterministic validation checks these manuscript anchors among others.
 
 ## Licence
 
-MIT, see `LICENSE`. The release route is a GitHub repository linked to Zenodo for a citable DOI. The repository URL, the Zenodo DOI and the first tagged release commit are recorded in `manifests/release_manifest_template.json`; the copyright holder string in `LICENSE` should be finalised to the author list at upload time.
+MIT, see `LICENSE`. The release route is a GitHub repository linked to Zenodo for a citable DOI (10.5281/zenodo.24734459). The repository URL, the Zenodo DOI and the tagged release are recorded in `manifests/release_manifest_template.json`.

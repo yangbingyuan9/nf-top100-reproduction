@@ -168,7 +168,7 @@ def extract(data_dir: Path) -> list[dict]:
 
 
 def main() -> None:
-    data_dir = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(r"C:\Users\Bingyuan\Desktop\Data")
+    data_dir = Path(sys.argv[1]) if len(sys.argv) > 1 else Path("data")
     out_path = Path(__file__).resolve().parent.parent / "config" / "statistical_seeds.csv"
     records = extract(data_dir)
     with out_path.open("w", newline="", encoding="utf-8") as fh:

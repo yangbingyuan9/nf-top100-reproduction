@@ -182,7 +182,7 @@ def validate_inputs(data_dir: Path) -> InputValidation:
     for dataset, filename in DATA_FILES.items():
         path = data_dir / filename
         exists = path.exists()
-        result.add(f"{dataset} exists", exists, str(path))
+        result.add(f"{dataset} exists", exists, filename)
         if not exists:
             continue
         file_hash = sha256_file(path)

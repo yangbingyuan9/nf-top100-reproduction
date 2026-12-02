@@ -2,7 +2,7 @@
 
 from pathlib import Path
 
-DEFAULT_DATA_DIR = Path(r"C:\Users\Bingyuan\Desktop\Data")
+DEFAULT_DATA_DIR = Path("data")
 DEFAULT_REPORT_DIR = Path("reports")
 DEFAULT_OUTPUT_DIR = Path("outputs")
 
