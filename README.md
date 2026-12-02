@@ -1,5 +1,7 @@
 # NF Top-100 reproduction package
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24734459.svg)](https://doi.org/10.5281/zenodo.24734459)
+
 This package independently regenerates the deterministic accounts and the full statistical battery used in the manuscript from the final Supplementary Data 1-6. Tables 1-5 are used only as validation references and are never used to derive manuscript outputs.
 
 ## Scope
