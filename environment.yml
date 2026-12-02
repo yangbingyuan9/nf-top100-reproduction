@@ -1,0 +1,10 @@
+name: nf-top100
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - numpy=2.0.2
+  - pandas=2.2.3
+  - scipy=1.14.1
+  - statsmodels=0.14.4
+  - openpyxl=3.1.5

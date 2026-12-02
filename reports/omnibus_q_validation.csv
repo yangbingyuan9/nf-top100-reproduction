@@ -1,0 +1,314 @@
+section,outcome,check,status,detail
+table1,EPA+DHA,omnibus BH q (Derived pool 9),PASS,ours=0.003105 published=0.003105 diff=0.00e+00
+table1,Vitamins A+D+E,omnibus BH q (Derived pool 9),PASS,ours=0.6873075 published=0.6873075 diff=1.11e-16
+table1,B vitamins,omnibus BH q (Derived pool 9),PASS,ours=0.085371429 published=0.08537143 diff=1.43e-09
+table1,Macrominerals,omnibus BH q (Derived pool 9),PASS,ours=0.00027 published=0.00027 diff=0.00e+00
+table1,Trace elements,omnibus BH q (Derived pool 9),PASS,ours=0.00027 published=0.00027 diff=0.00e+00
+table1,Conditional eDIAAS (older child/adult),omnibus BH q (Derived pool 9),PASS,ours=0.98908 published=0.98908 diff=0.00e+00
+table1,NRF9.2 (adapted scenario),omnibus BH q (Derived pool 9),PASS,ours=0.011355 published=0.011355 diff=0.00e+00
+table1,Omega-6/omega-3,omnibus BH q (Derived pool 9),PASS,ours=0.00201 published=0.00201 diff=0.00e+00
+table1,EPA+DHA,trend BH q (Derived pool 9),PASS,ours=4.5e-05 published=4.5e-05 diff=0.00e+00
+table1,Vitamins A+D+E,trend BH q (Derived pool 9),PASS,ours=0.2022525 published=0.2022525 diff=0.00e+00
+table1,B vitamins,trend BH q (Derived pool 9),PASS,ours=0.0057857143 published=0.00578571 diff=4.29e-09
+table1,Macrominerals,trend BH q (Derived pool 9),PASS,ours=6e-05 published=6e-05 diff=6.78e-21
+table1,Trace elements,trend BH q (Derived pool 9),PASS,ours=4.5e-05 published=4.5e-05 diff=0.00e+00
+table1,Conditional eDIAAS (older child/adult),trend BH q (Derived pool 9),PASS,ours=0.66435 published=0.66435 diff=0.00e+00
+table1,NRF9.2 (adapted scenario),trend BH q (Derived pool 9),PASS,ours=0.001476 published=0.001476 diff=2.17e-19
+table1,Omega-6/omega-3,trend BH q (Derived pool 9),PASS,ours=6.75e-05 published=6.75e-05 diff=0.00e+00
+table1,Raw family (3 displayed of 47),omnibus/trend BH q,DOCUMENTED_NOT_REPRODUCIBLE,pool of 47 spans 44 undisplayed Raw outcomes whose permutation P values are not recoverable from the final published material
+table2,PA03,BH q within family (Individual),PASS,ours=0.00012 published=0.00012 diff=1.36e-20
+table2,PA04,BH q within family (Individual),PASS,ours=8.4e-05 published=8.4e-05 diff=0.00e+00
+table2,PA11,BH q within family (Individual),PASS,ours=0.002058 published=0.002058 diff=0.00e+00
+table2,AA01,BH q within family (Individual),PASS,ours=0.03352 published=0.03352 diff=0.00e+00
+table2,AA02,BH q within family (Individual),PASS,ours=0.195384 published=0.195384 diff=0.00e+00
+table2,AA03,BH q within family (Individual),PASS,ours=0.0022145455 published=0.0022145455 diff=4.34e-19
+table2,AA04,BH q within family (Individual),PASS,ours=0.015672632 published=0.015672632 diff=0.00e+00
+table2,AA05,BH q within family (Individual),PASS,ours=0.0010733333 published=0.0010733333 diff=2.17e-19
+table2,AA06,BH q within family (Individual),PASS,ours=0.00294 published=0.00294 diff=0.00e+00
+table2,AA07,BH q within family (Individual),PASS,ours=0.00504 published=0.00504 diff=0.00e+00
+table2,AA08,BH q within family (Individual),PASS,ours=0.00504 published=0.00504 diff=0.00e+00
+table2,AA09,BH q within family (Individual),PASS,ours=0.022806 published=0.022806 diff=0.00e+00
+table2,AA10,BH q within family (Individual),PASS,ours=0.0048 published=0.0048 diff=0.00e+00
+table2,AA11,BH q within family (Individual),PASS,ours=0.195384 published=0.195384 diff=0.00e+00
+table2,AA12,BH q within family (Individual),PASS,ours=0.00756 published=0.00756 diff=8.67e-19
+table2,AA13,BH q within family (Individual),PASS,ours=8.4e-05 published=8.4e-05 diff=0.00e+00
+table2,AA14,BH q within family (Individual),PASS,ours=0.00012 published=0.00012 diff=1.36e-20
+table2,AA20,BH q within family (Individual),PASS,ours=0.00245 published=0.00245 diff=0.00e+00
+table2,FA07,BH q within family (Individual),PASS,ours=8.4e-05 published=8.4e-05 diff=0.00e+00
+table2,FA08,BH q within family (Individual),PASS,ours=8.4e-05 published=8.4e-05 diff=0.00e+00
+table2,FA12,BH q within family (Individual),PASS,ours=8.4e-05 published=8.4e-05 diff=0.00e+00
+table2,FA13,BH q within family (Individual),PASS,ours=0.95379 published=0.95379 diff=1.11e-16
+table2,V02,BH q within family (Individual),PASS,ours=0.2708729 published=0.2708729 diff=0.00e+00
+table2,V03,BH q within family (Individual),PASS,ours=0.18901615 published=0.18901615 diff=0.00e+00
+table2,V04,BH q within family (Individual),PASS,ours=0.41102526 published=0.41102526 diff=0.00e+00
+table2,V05,BH q within family (Individual),PASS,ours=0.327288 published=0.327288 diff=0.00e+00
+table2,V06,BH q within family (Individual),PASS,ours=0.43360154 published=0.43360154 diff=5.55e-17
+table2,V07,BH q within family (Individual),PASS,ours=0.367745 published=0.367745 diff=0.00e+00
+table2,V08,BH q within family (Individual),PASS,ours=0.327288 published=0.327288 diff=0.00e+00
+table2,V10,BH q within family (Individual),PASS,ours=0.327288 published=0.327288 diff=0.00e+00
+table2,V101,BH q within family (Individual),PASS,ours=0.327288 published=0.327288 diff=0.00e+00
+table2,V11,BH q within family (Individual),PASS,ours=0.58575659 published=0.58575659 diff=0.00e+00
+table2,V111,BH q within family (Individual),PASS,ours=0.58575659 published=0.58575659 diff=0.00e+00
+table2,V12,BH q within family (Individual),PASS,ours=0.034554545 published=0.034554545 diff=0.00e+00
+table2,M01,BH q within family (Individual),PASS,ours=0.195384 published=0.195384 diff=0.00e+00
+table2,M02,BH q within family (Individual),PASS,ours=0.195384 published=0.195384 diff=0.00e+00
+table2,M03,BH q within family (Individual),PASS,ours=0.082908 published=0.082908 diff=0.00e+00
+table2,M05,BH q within family (Individual),PASS,ours=0.073045 published=0.073045 diff=0.00e+00
+table2,M06,BH q within family (Individual),PASS,ours=0.0063 published=0.0063 diff=0.00e+00
+table2,M09,BH q within family (Individual),PASS,ours=0.39861405 published=0.39861405 diff=0.00e+00
+table2,M11,BH q within family (Individual),PASS,ours=0.073045 published=0.073045 diff=0.00e+00
+table2,M12,BH q within family (Individual),PASS,ours=0.000735 published=0.000735 diff=0.00e+00
+table2,PA03,BY q within family (Individual),PASS,ours=0.00051920914 published=0.00051920914 diff=0.00e+00
+table2,PA04,BY q within family (Individual),PASS,ours=0.0003634464 published=0.0003634464 diff=5.42e-20
+table2,PA11,BY q within family (Individual),PASS,ours=0.0089044367 published=0.0089044367 diff=1.73e-18
+table2,AA01,BY q within family (Individual),PASS,ours=0.14503242 published=0.14503242 diff=0.00e+00
+table2,AA02,BY q within family (Individual),PASS,ours=0.84537632 published=0.84537632 diff=0.00e+00
+table2,AA03,BY q within family (Individual),PASS,ours=0.0095817686 published=0.0095817686 diff=1.73e-18
+table2,AA04,BY q within family (Individual),PASS,ours=0.067811446 published=0.067811446 diff=0.00e+00
+table2,AA05,BY q within family (Individual),PASS,ours=0.0046440373 published=0.0046440373 diff=8.67e-19
+table2,AA06,BY q within family (Individual),PASS,ours=0.012720624 published=0.012720624 diff=1.73e-18
+table2,AA07,BY q within family (Individual),PASS,ours=0.021806784 published=0.021806784 diff=3.47e-18
+table2,AA08,BY q within family (Individual),PASS,ours=0.021806784 published=0.021806784 diff=3.47e-18
+table2,AA09,BY q within family (Individual),PASS,ours=0.098675696 published=0.098675696 diff=0.00e+00
+table2,AA10,BY q within family (Individual),PASS,ours=0.020768365 published=0.020768365 diff=0.00e+00
+table2,AA11,BY q within family (Individual),PASS,ours=0.84537632 published=0.84537632 diff=0.00e+00
+table2,AA12,BY q within family (Individual),PASS,ours=0.032710176 published=0.032710176 diff=0.00e+00
+table2,AA13,BY q within family (Individual),PASS,ours=0.0003634464 published=0.0003634464 diff=5.42e-20
+table2,AA14,BY q within family (Individual),PASS,ours=0.00051920914 published=0.00051920914 diff=0.00e+00
+table2,AA20,BY q within family (Individual),PASS,ours=0.01060052 published=0.01060052 diff=0.00e+00
+table2,FA07,BY q within family (Individual),PASS,ours=0.0003634464 published=0.0003634464 diff=5.42e-20
+table2,FA08,BY q within family (Individual),PASS,ours=0.0003634464 published=0.0003634464 diff=5.42e-20
+table2,FA12,BY q within family (Individual),PASS,ours=0.0003634464 published=0.0003634464 diff=5.42e-20
+table2,FA13,BY q within family (Individual),PASS,ours=1 published=1 diff=0.00e+00
+table2,V02,BY q within family (Individual),PASS,ours=1 published=1 diff=0.00e+00
+table2,V03,BY q within family (Individual),PASS,ours=0.81782428 published=0.81782428 diff=1.11e-16
+table2,V04,BY q within family (Individual),PASS,ours=1 published=1 diff=0.00e+00
+table2,V05,BY q within family (Individual),PASS,ours=1 published=1 diff=0.00e+00
+table2,V06,BY q within family (Individual),PASS,ours=1 published=1 diff=0.00e+00
+table2,V07,BY q within family (Individual),PASS,ours=1 published=1 diff=0.00e+00
+table2,V08,BY q within family (Individual),PASS,ours=1 published=1 diff=0.00e+00
+table2,V10,BY q within family (Individual),PASS,ours=1 published=1 diff=0.00e+00
+table2,V101,BY q within family (Individual),PASS,ours=1 published=1 diff=0.00e+00
+table2,V11,BY q within family (Individual),PASS,ours=1 published=1 diff=0.00e+00
+table2,V111,BY q within family (Individual),PASS,ours=1 published=1 diff=0.00e+00
+table2,V12,BY q within family (Individual),PASS,ours=0.14950863 published=0.14950863 diff=0.00e+00
+table2,M01,BY q within family (Individual),PASS,ours=0.84537632 published=0.84537632 diff=0.00e+00
+table2,M02,BY q within family (Individual),PASS,ours=0.84537632 published=0.84537632 diff=0.00e+00
+table2,M03,BY q within family (Individual),PASS,ours=0.35872159 published=0.35872159 diff=5.55e-17
+table2,M05,BY q within family (Individual),PASS,ours=0.31604693 published=0.31604693 diff=5.55e-17
+table2,M06,BY q within family (Individual),PASS,ours=0.02725848 published=0.02725848 diff=0.00e+00
+table2,M09,BY q within family (Individual),PASS,ours=1 published=1 diff=0.00e+00
+table2,M11,BY q within family (Individual),PASS,ours=0.31604693 published=0.31604693 diff=5.55e-17
+table2,M12,BY q within family (Individual),PASS,ours=0.003180156 published=0.003180156 diff=0.00e+00
+table2,EAA10,BH q within family (Aggregate),PASS,ours=0.00459 published=0.00459 diff=8.67e-19
+table2,EPA_DHA,BH q within family (Aggregate),PASS,ours=6e-05 published=6e-05 diff=0.00e+00
+table2,B_SUM,BH q within family (Aggregate),PASS,ours=0.28215 published=0.28215 diff=0.00e+00
+table2,ADE_SUM,BH q within family (Aggregate),PASS,ours=0.029145 published=0.029145 diff=3.47e-18
+table2,MACRO_SUM,BH q within family (Aggregate),PASS,ours=0.120672 published=0.120672 diff=1.39e-17
+table2,TRACE_SUM,BH q within family (Aggregate),PASS,ours=0.0192 published=0.0192 diff=0.00e+00
+table2,EAA10,BY q within family (Aggregate),PASS,ours=0.0112455 published=0.0112455 diff=1.73e-18
+table2,EPA_DHA,BY q within family (Aggregate),PASS,ours=0.000147 published=0.000147 diff=2.71e-20
+table2,B_SUM,BY q within family (Aggregate),PASS,ours=0.6912675 published=0.6912675 diff=1.11e-16
+table2,ADE_SUM,BY q within family (Aggregate),PASS,ours=0.07140525 published=0.07140525 diff=1.39e-17
+table2,MACRO_SUM,BY q within family (Aggregate),PASS,ours=0.2956464 published=0.2956464 diff=5.55e-17
+table2,TRACE_SUM,BY q within family (Aggregate),PASS,ours=0.04704 published=0.04704 diff=6.94e-18
+table2,PA03,BH q across 48,PASS,ours=0.00012 published=0.00012 diff=0.00e+00
+table2,PA04,BH q across 48,PASS,ours=8e-05 published=8e-05 diff=0.00e+00
+table2,PA11,BH q across 48,PASS,ours=0.0021381818 published=0.0021381818 diff=0.00e+00
+table2,AA01,BH q across 48,PASS,ours=0.03352 published=0.03352 diff=0.00e+00
+table2,AA02,BH q across 48,PASS,ours=0.18939 published=0.18939 diff=2.78e-17
+table2,AA03,BH q across 48,PASS,ours=0.00232 published=0.00232 diff=0.00e+00
+table2,AA04,BH q across 48,PASS,ours=0.016205714 published=0.016205714 diff=0.00e+00
+table2,AA05,BH q across 48,PASS,ours=0.001104 published=0.001104 diff=2.17e-19
+table2,AA06,BH q across 48,PASS,ours=0.00312 published=0.00312 diff=0.00e+00
+table2,AA07,BH q across 48,PASS,ours=0.00512 published=0.00512 diff=0.00e+00
+table2,AA08,BH q across 48,PASS,ours=0.00512 published=0.00512 diff=0.00e+00
+table2,AA09,BH q across 48,PASS,ours=0.022664348 published=0.022664348 diff=0.00e+00
+table2,AA10,BH q across 48,PASS,ours=0.0048 published=0.0048 diff=0.00e+00
+table2,AA11,BH q across 48,PASS,ours=0.19139657 published=0.19139657 diff=2.78e-17
+table2,AA12,BH q across 48,PASS,ours=0.007776 published=0.007776 diff=8.67e-19
+table2,AA13,BH q across 48,PASS,ours=8e-05 published=8e-05 diff=0.00e+00
+table2,AA14,BH q across 48,PASS,ours=0.00012 published=0.00012 diff=0.00e+00
+table2,AA20,BH q across 48,PASS,ours=0.0025846154 published=0.0025846154 diff=4.34e-19
+table2,FA07,BH q across 48,PASS,ours=8e-05 published=8e-05 diff=0.00e+00
+table2,FA08,BH q across 48,PASS,ours=8e-05 published=8e-05 diff=0.00e+00
+table2,FA12,BH q across 48,PASS,ours=8e-05 published=8e-05 diff=0.00e+00
+table2,FA13,BH q across 48,PASS,ours=0.95379 published=0.95379 diff=0.00e+00
+table2,V02,BH q across 48,PASS,ours=0.26657333 published=0.26657333 diff=0.00e+00
+table2,V03,BH q across 48,PASS,ours=0.18117677 published=0.18117677 diff=0.00e+00
+table2,V04,BH q across 48,PASS,ours=0.40568727 published=0.40568727 diff=0.00e+00
+table2,V05,BH q across 48,PASS,ours=0.327288 published=0.327288 diff=0.00e+00
+table2,V06,BH q across 48,PASS,ours=0.429472 published=0.429472 diff=0.00e+00
+table2,V07,BH q across 48,PASS,ours=0.36024 published=0.36024 diff=0.00e+00
+table2,V08,BH q across 48,PASS,ours=0.327288 published=0.327288 diff=0.00e+00
+table2,V10,BH q across 48,PASS,ours=0.327288 published=0.327288 diff=0.00e+00
+table2,V101,BH q across 48,PASS,ours=0.327288 published=0.327288 diff=0.00e+00
+table2,V11,BH q across 48,PASS,ours=0.58397617 published=0.58397617 diff=1.11e-16
+table2,V111,BH q across 48,PASS,ours=0.58397617 published=0.58397617 diff=1.11e-16
+table2,V12,BH q across 48,PASS,ours=0.034752 published=0.034752 diff=0.00e+00
+table2,M01,BH q across 48,PASS,ours=0.19139657 published=0.19139657 diff=2.78e-17
+table2,M02,BH q across 48,PASS,ours=0.19139657 published=0.19139657 diff=2.78e-17
+table2,M03,BH q across 48,PASS,ours=0.081682759 published=0.081682759 diff=1.39e-17
+table2,M05,BH q across 48,PASS,ours=0.071448889 published=0.071448889 diff=0.00e+00
+table2,M06,BH q across 48,PASS,ours=0.0064421053 published=0.0064421053 diff=8.67e-19
+table2,M09,BH q across 48,PASS,ours=0.39199256 published=0.39199256 diff=0.00e+00
+table2,M11,BH q across 48,PASS,ours=0.071554286 published=0.071554286 diff=0.00e+00
+table2,M12,BH q across 48,PASS,ours=0.00074666667 published=0.00074666667 diff=0.00e+00
+table2,EAA10,BH q across 48,PASS,ours=0.0048 published=0.0048 diff=0.00e+00
+table2,EPA_DHA,BH q across 48,PASS,ours=8e-05 published=8e-05 diff=0.00e+00
+table2,B_SUM,BH q across 48,PASS,ours=0.33032195 published=0.33032195 diff=5.55e-17
+table2,ADE_SUM,BH q across 48,PASS,ours=0.035870769 published=0.035870769 diff=6.94e-18
+table2,MACRO_SUM,BH q across 48,PASS,ours=0.160896 published=0.160896 diff=2.78e-17
+table2,TRACE_SUM,BH q across 48,PASS,ours=0.020945455 published=0.020945455 diff=0.00e+00
+table3,PROTEIN,"BH q (omnibus, 38)",PASS,ours=0.28935733 published=0.28935733 diff=0.00e+00
+table3,LIPID,"BH q (omnibus, 38)",PASS,ours=0.54279438 published=0.54279437 diff=1.11e-16
+table3,ARG,"BH q (omnibus, 38)",PASS,ours=0.28935733 published=0.28935733 diff=0.00e+00
+table3,HIS,"BH q (omnibus, 38)",PASS,ours=0.37641478 published=0.37641478 diff=5.55e-17
+table3,ILE,"BH q (omnibus, 38)",PASS,ours=0.28935733 published=0.28935733 diff=0.00e+00
+table3,LEU,"BH q (omnibus, 38)",PASS,ours=0.49376615 published=0.49376615 diff=0.00e+00
+table3,LYS,"BH q (omnibus, 38)",PASS,ours=0.54279438 published=0.54279437 diff=1.11e-16
+table3,MET,"BH q (omnibus, 38)",PASS,ours=0.158346 published=0.158346 diff=2.78e-17
+table3,PHE,"BH q (omnibus, 38)",PASS,ours=0.158346 published=0.158346 diff=2.78e-17
+table3,THR,"BH q (omnibus, 38)",PASS,ours=0.37641478 published=0.37641478 diff=5.55e-17
+table3,TRP,"BH q (omnibus, 38)",PASS,ours=0.54279438 published=0.54279437 diff=1.11e-16
+table3,VAL,"BH q (omnibus, 38)",PASS,ours=0.54279438 published=0.54279437 diff=1.11e-16
+table3,EPA,"BH q (omnibus, 38)",PASS,ours=0.37641478 published=0.37641478 diff=5.55e-17
+table3,DHA,"BH q (omnibus, 38)",PASS,ours=0.00532 published=0.00532 diff=0.00e+00
+table3,VIT_A_SRC,"BH q (omnibus, 38)",PASS,ours=0.00152 published=0.00152 diff=2.17e-19
+table3,VIT_D,"BH q (omnibus, 38)",PASS,ours=0.49376615 published=0.49376615 diff=0.00e+00
+table3,VIT_E,"BH q (omnibus, 38)",PASS,ours=0.28935733 published=0.28935733 diff=0.00e+00
+table3,THIAMIN,"BH q (omnibus, 38)",PASS,ours=0.1065425 published=0.1065425 diff=0.00e+00
+table3,RIBOFLAVIN,"BH q (omnibus, 38)",PASS,ours=0.54279438 published=0.54279437 diff=1.11e-16
+table3,NIACIN,"BH q (omnibus, 38)",PASS,ours=0.33402 published=0.33402 diff=0.00e+00
+table3,PANTOTHENATE,"BH q (omnibus, 38)",PASS,ours=0.33402 published=0.33402 diff=0.00e+00
+table3,VIT_B6,"BH q (omnibus, 38)",PASS,ours=0.00152 published=0.00152 diff=2.17e-19
+table3,FOLATE,"BH q (omnibus, 38)",PASS,ours=0.54279438 published=0.54279437 diff=1.11e-16
+table3,VIT_B12,"BH q (omnibus, 38)",PASS,ours=0.003952 published=0.003952 diff=0.00e+00
+table3,CALCIUM,"BH q (omnibus, 38)",PASS,ours=0.33402 published=0.33402 diff=0.00e+00
+table3,PHOSPHORUS,"BH q (omnibus, 38)",PASS,ours=0.98344 published=0.98344 diff=0.00e+00
+table3,SODIUM,"BH q (omnibus, 38)",PASS,ours=0.49376615 published=0.49376615 diff=0.00e+00
+table3,POTASSIUM,"BH q (omnibus, 38)",PASS,ours=0.99278 published=0.99278 diff=0.00e+00
+table3,MAGNESIUM,"BH q (omnibus, 38)",PASS,ours=0.99278 published=0.99278 diff=0.00e+00
+table3,IRON,"BH q (omnibus, 38)",PASS,ours=0.33402 published=0.33402 diff=0.00e+00
+table3,ZINC,"BH q (omnibus, 38)",PASS,ours=0.00038 published=0.00038 diff=5.42e-20
+table3,SELENIUM,"BH q (omnibus, 38)",PASS,ours=0.99278 published=0.99278 diff=0.00e+00
+table3,EAA10_SUM,"BH q (omnibus, 38)",PASS,ours=0.33402 published=0.33402 diff=0.00e+00
+table3,EPA_DHA,"BH q (omnibus, 38)",PASS,ours=0.04142 published=0.04142 diff=0.00e+00
+table3,ADE_SUM,"BH q (omnibus, 38)",PASS,ours=0.28935733 published=0.28935733 diff=0.00e+00
+table3,B_SUM,"BH q (omnibus, 38)",PASS,ours=0.79083758 published=0.79083758 diff=1.11e-16
+table3,MACRO_SUM,"BH q (omnibus, 38)",PASS,ours=0.99278 published=0.99278 diff=0.00e+00
+table3,TRACE_SUM,"BH q (omnibus, 38)",PASS,ours=0.003952 published=0.003952 diff=0.00e+00
+table3,PROTEIN,Trend BH q (38),PASS,ours=0.041385455 published=0.041385455 diff=0.00e+00
+table3,LIPID,Trend BH q (38),PASS,ours=0.35391103 published=0.35391103 diff=0.00e+00
+table3,ARG,Trend BH q (38),PASS,ours=0.09443 published=0.09443 diff=1.39e-17
+table3,HIS,Trend BH q (38),PASS,ours=0.84072889 published=0.84072889 diff=0.00e+00
+table3,ILE,Trend BH q (38),PASS,ours=0.039857778 published=0.039857778 diff=0.00e+00
+table3,LEU,Trend BH q (38),PASS,ours=0.165604 published=0.165604 diff=0.00e+00
+table3,LYS,Trend BH q (38),PASS,ours=0.16474 published=0.16474 diff=0.00e+00
+table3,MET,Trend BH q (38),PASS,ours=0.051124615 published=0.051124615 diff=6.94e-18
+table3,PHE,Trend BH q (38),PASS,ours=0.041385455 published=0.041385455 diff=0.00e+00
+table3,THR,Trend BH q (38),PASS,ours=0.11017889 published=0.11017889 diff=1.39e-17
+table3,TRP,Trend BH q (38),PASS,ours=0.21205583 published=0.21205583 diff=0.00e+00
+table3,VAL,Trend BH q (38),PASS,ours=0.28046815 published=0.28046815 diff=0.00e+00
+table3,EPA,Trend BH q (38),PASS,ours=0.21205583 published=0.21205583 diff=0.00e+00
+table3,DHA,Trend BH q (38),PASS,ours=0.00076 published=0.00076 diff=0.00e+00
+table3,VIT_A_SRC,Trend BH q (38),PASS,ours=9.5e-05 published=9.5e-05 diff=1.36e-20
+table3,VIT_D,Trend BH q (38),PASS,ours=0.8421827 published=0.8421827 diff=0.00e+00
+table3,VIT_E,Trend BH q (38),PASS,ours=0.218196 published=0.218196 diff=0.00e+00
+table3,THIAMIN,Trend BH q (38),PASS,ours=0.01273 published=0.01273 diff=1.73e-18
+table3,RIBOFLAVIN,Trend BH q (38),PASS,ours=0.21205583 published=0.21205583 diff=0.00e+00
+table3,NIACIN,Trend BH q (38),PASS,ours=0.09443 published=0.09443 diff=1.39e-17
+table3,PANTOTHENATE,Trend BH q (38),PASS,ours=0.064437143 published=0.064437143 diff=0.00e+00
+table3,VIT_B6,Trend BH q (38),PASS,ours=9.5e-05 published=9.5e-05 diff=1.36e-20
+table3,FOLATE,Trend BH q (38),PASS,ours=0.21205583 published=0.21205583 diff=0.00e+00
+table3,VIT_B12,Trend BH q (38),PASS,ours=0.00082333333 published=0.00082333333 diff=0.00e+00
+table3,CALCIUM,Trend BH q (38),PASS,ours=0.40513067 published=0.40513067 diff=0.00e+00
+table3,PHOSPHORUS,Trend BH q (38),PASS,ours=0.68825125 published=0.68825125 diff=0.00e+00
+table3,SODIUM,Trend BH q (38),PASS,ours=0.72802242 published=0.72802242 diff=0.00e+00
+table3,POTASSIUM,Trend BH q (38),PASS,ours=0.81676114 published=0.81676114 diff=0.00e+00
+table3,MAGNESIUM,Trend BH q (38),PASS,ours=0.88655 published=0.88655 diff=0.00e+00
+table3,IRON,Trend BH q (38),PASS,ours=0.047943333 published=0.047943333 diff=0.00e+00
+table3,ZINC,Trend BH q (38),PASS,ours=9.5e-05 published=9.5e-05 diff=1.36e-20
+table3,SELENIUM,Trend BH q (38),PASS,ours=0.80767882 published=0.80767882 diff=1.11e-16
+table3,EAA10_SUM,Trend BH q (38),PASS,ours=0.10179529 published=0.10179529 diff=0.00e+00
+table3,EPA_DHA,Trend BH q (38),PASS,ours=0.0092828571 published=0.0092828571 diff=0.00e+00
+table3,ADE_SUM,Trend BH q (38),PASS,ours=0.23633077 published=0.23633077 diff=2.78e-17
+table3,B_SUM,Trend BH q (38),PASS,ours=0.33160429 published=0.33160429 diff=5.55e-17
+table3,MACRO_SUM,Trend BH q (38),PASS,ours=0.68825125 published=0.68825125 diff=0.00e+00
+table3,TRACE_SUM,Trend BH q (38),PASS,ours=9.5e-05 published=9.5e-05 diff=1.36e-20
+table3,PROTEIN,BY q (38),PASS,ours=1 published=1 diff=0.00e+00
+table3,LIPID,BY q (38),PASS,ours=1 published=1 diff=0.00e+00
+table3,ARG,BY q (38),PASS,ours=1 published=1 diff=0.00e+00
+table3,HIS,BY q (38),PASS,ours=1 published=1 diff=0.00e+00
+table3,ILE,BY q (38),PASS,ours=1 published=1 diff=0.00e+00
+table3,LEU,BY q (38),PASS,ours=1 published=1 diff=0.00e+00
+table3,LYS,BY q (38),PASS,ours=1 published=1 diff=0.00e+00
+table3,MET,BY q (38),PASS,ours=0.66947137 published=0.66947137 diff=1.11e-16
+table3,PHE,BY q (38),PASS,ours=0.66947137 published=0.66947137 diff=1.11e-16
+table3,THR,BY q (38),PASS,ours=1 published=1 diff=0.00e+00
+table3,TRP,BY q (38),PASS,ours=1 published=1 diff=0.00e+00
+table3,VAL,BY q (38),PASS,ours=1 published=1 diff=0.00e+00
+table3,EPA,BY q (38),PASS,ours=1 published=1 diff=0.00e+00
+table3,DHA,BY q (38),PASS,ours=0.022492439 published=0.022492439 diff=0.00e+00
+table3,VIT_A_SRC,BY q (38),PASS,ours=0.0064264111 published=0.0064264111 diff=1.73e-18
+table3,VIT_D,BY q (38),PASS,ours=1 published=1 diff=0.00e+00
+table3,VIT_E,BY q (38),PASS,ours=1 published=1 diff=0.00e+00
+table3,THIAMIN,BY q (38),PASS,ours=0.45045125 published=0.45045125 diff=0.00e+00
+table3,RIBOFLAVIN,BY q (38),PASS,ours=1 published=1 diff=0.00e+00
+table3,NIACIN,BY q (38),PASS,ours=1 published=1 diff=0.00e+00
+table3,PANTOTHENATE,BY q (38),PASS,ours=1 published=1 diff=0.00e+00
+table3,VIT_B6,BY q (38),PASS,ours=0.0064264111 published=0.0064264111 diff=1.73e-18
+table3,FOLATE,BY q (38),PASS,ours=1 published=1 diff=0.00e+00
+table3,VIT_B12,BY q (38),PASS,ours=0.016708669 published=0.016708669 diff=0.00e+00
+table3,CALCIUM,BY q (38),PASS,ours=1 published=1 diff=0.00e+00
+table3,PHOSPHORUS,BY q (38),PASS,ours=1 published=1 diff=0.00e+00
+table3,SODIUM,BY q (38),PASS,ours=1 published=1 diff=0.00e+00
+table3,POTASSIUM,BY q (38),PASS,ours=1 published=1 diff=0.00e+00
+table3,MAGNESIUM,BY q (38),PASS,ours=1 published=1 diff=0.00e+00
+table3,IRON,BY q (38),PASS,ours=1 published=1 diff=0.00e+00
+table3,ZINC,BY q (38),PASS,ours=0.0016066028 published=0.0016066028 diff=0.00e+00
+table3,SELENIUM,BY q (38),PASS,ours=1 published=1 diff=0.00e+00
+table3,EAA10_SUM,BY q (38),PASS,ours=1 published=1 diff=0.00e+00
+table3,EPA_DHA,BY q (38),PASS,ours=0.1751197 published=0.1751197 diff=2.78e-17
+table3,ADE_SUM,BY q (38),PASS,ours=1 published=1 diff=0.00e+00
+table3,B_SUM,BY q (38),PASS,ours=1 published=1 diff=0.00e+00
+table3,MACRO_SUM,BY q (38),PASS,ours=1 published=1 diff=0.00e+00
+table3,TRACE_SUM,BY q (38),PASS,ours=0.016708669 published=0.016708669 diff=0.00e+00
+table3,EAA10_SUM,BH q within family (Aggregate),PASS,ours=0.2637 published=0.2637 diff=0.00e+00
+table3,EPA_DHA,BH q within family (Aggregate),PASS,ours=0.02289 published=0.02289 diff=0.00e+00
+table3,ADE_SUM,BH q within family (Aggregate),PASS,ours=0.21418 published=0.21418 diff=0.00e+00
+table3,B_SUM,BH q within family (Aggregate),PASS,ours=0.824136 published=0.824136 diff=1.11e-16
+table3,MACRO_SUM,BH q within family (Aggregate),PASS,ours=0.91845 published=0.91845 diff=0.00e+00
+table3,TRACE_SUM,BH q within family (Aggregate),PASS,ours=0.00312 published=0.00312 diff=4.34e-19
+table3,PROTEIN,BH q within family (Individual),PASS,ours=0.30432 published=0.30432 diff=0.00e+00
+table3,LIPID,BH q within family (Individual),PASS,ours=0.52238857 published=0.52238857 diff=0.00e+00
+table3,ARG,BH q within family (Individual),PASS,ours=0.30458667 published=0.30458667 diff=0.00e+00
+table3,HIS,BH q within family (Individual),PASS,ours=0.38371368 published=0.38371368 diff=0.00e+00
+table3,ILE,BH q within family (Individual),PASS,ours=0.30432 published=0.30432 diff=0.00e+00
+table3,LEU,BH q within family (Individual),PASS,ours=0.49140364 published=0.49140364 diff=0.00e+00
+table3,LYS,BH q within family (Individual),PASS,ours=0.52238857 published=0.52238857 diff=0.00e+00
+table3,MET,BH q within family (Individual),PASS,ours=0.16668 published=0.16668 diff=0.00e+00
+table3,PHE,BH q within family (Individual),PASS,ours=0.16668 published=0.16668 diff=0.00e+00
+table3,THR,BH q within family (Individual),PASS,ours=0.38371368 published=0.38371368 diff=0.00e+00
+table3,TRP,BH q within family (Individual),PASS,ours=0.52238857 published=0.52238857 diff=0.00e+00
+table3,VAL,BH q within family (Individual),PASS,ours=0.52238857 published=0.52238857 diff=0.00e+00
+table3,EPA,BH q within family (Individual),PASS,ours=0.38371368 published=0.38371368 diff=0.00e+00
+table3,DHA,BH q within family (Individual),PASS,ours=0.005376 published=0.005376 diff=0.00e+00
+table3,VIT_A_SRC,BH q within family (Individual),PASS,ours=0.00128 published=0.00128 diff=0.00e+00
+table3,VIT_D,BH q within family (Individual),PASS,ours=0.49140364 published=0.49140364 diff=0.00e+00
+table3,VIT_E,BH q within family (Individual),PASS,ours=0.30432 published=0.30432 diff=0.00e+00
+table3,THIAMIN,BH q within family (Individual),PASS,ours=0.11962667 published=0.11962667 diff=0.00e+00
+table3,RIBOFLAVIN,BH q within family (Individual),PASS,ours=0.52238857 published=0.52238857 diff=0.00e+00
+table3,NIACIN,BH q within family (Individual),PASS,ours=0.34688 published=0.34688 diff=0.00e+00
+table3,PANTOTHENATE,BH q within family (Individual),PASS,ours=0.34226286 published=0.34226286 diff=0.00e+00
+table3,VIT_B6,BH q within family (Individual),PASS,ours=0.00128 published=0.00128 diff=0.00e+00
+table3,FOLATE,BH q within family (Individual),PASS,ours=0.52238857 published=0.52238857 diff=0.00e+00
+table3,VIT_B12,BH q within family (Individual),PASS,ours=0.00384 published=0.00384 diff=0.00e+00
+table3,CALCIUM,BH q within family (Individual),PASS,ours=0.34688 published=0.34688 diff=0.00e+00
+table3,PHOSPHORUS,BH q within family (Individual),PASS,ours=0.97094621 published=0.97094621 diff=0.00e+00
+table3,SODIUM,BH q within family (Individual),PASS,ours=0.49140364 published=0.49140364 diff=0.00e+00
+table3,POTASSIUM,BH q within family (Individual),PASS,ours=0.99278 published=0.99278 diff=0.00e+00
+table3,MAGNESIUM,BH q within family (Individual),PASS,ours=0.99278 published=0.99278 diff=0.00e+00
+table3,IRON,BH q within family (Individual),PASS,ours=0.34226286 published=0.34226286 diff=0.00e+00
+table3,ZINC,BH q within family (Individual),PASS,ours=0.00032 published=0.00032 diff=0.00e+00
+table3,SELENIUM,BH q within family (Individual),PASS,ours=0.99278 published=0.99278 diff=0.00e+00

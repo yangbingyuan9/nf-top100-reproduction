@@ -1,0 +1,246 @@
+{
+  "checks": [
+    {
+      "name": "data1 exists",
+      "status": "PASS",
+      "detail": "C:\\Users\\Bingyuan\\Desktop\\Data\\Supplementary_Data_1_1995-2024_Five-year_Top100_item_FishBase_ecological_TL.xlsx",
+      "severity": "error"
+    },
+    {
+      "name": "data1 required sheets",
+      "status": "PASS",
+      "detail": "missing=[]",
+      "severity": "error"
+    },
+    {
+      "name": "data1 static values",
+      "status": "PASS",
+      "detail": "formula_count=0",
+      "severity": "warning"
+    },
+    {
+      "name": "data2 exists",
+      "status": "PASS",
+      "detail": "C:\\Users\\Bingyuan\\Desktop\\Data\\Supplementary_Data_2_2020-2024_Top100_item_Edible_Nutritional_Compositions.xlsx",
+      "severity": "error"
+    },
+    {
+      "name": "data2 required sheets",
+      "status": "PASS",
+      "detail": "missing=[]",
+      "severity": "error"
+    },
+    {
+      "name": "data2 static values",
+      "status": "PASS",
+      "detail": "formula_count=0",
+      "severity": "warning"
+    },
+    {
+      "name": "data3 exists",
+      "status": "PASS",
+      "detail": "C:\\Users\\Bingyuan\\Desktop\\Data\\Supplementary_Data_3_Harvest_Mass_of_Top100_Farmed_Items.xlsx",
+      "severity": "error"
+    },
+    {
+      "name": "data3 required sheets",
+      "status": "PASS",
+      "detail": "missing=[]",
+      "severity": "error"
+    },
+    {
+      "name": "data3 static values",
+      "status": "PASS",
+      "detail": "formula_count=0",
+      "severity": "warning"
+    },
+    {
+      "name": "data4 exists",
+      "status": "PASS",
+      "detail": "C:\\Users\\Bingyuan\\Desktop\\Data\\Supplementary_Data_4_Formulated_Feed_Scenario_FCR_Top100_Items.xlsx",
+      "severity": "error"
+    },
+    {
+      "name": "data4 required sheets",
+      "status": "PASS",
+      "detail": "missing=[]",
+      "severity": "error"
+    },
+    {
+      "name": "data4 static values",
+      "status": "PASS",
+      "detail": "formula_count=0",
+      "severity": "warning"
+    },
+    {
+      "name": "data5 exists",
+      "status": "PASS",
+      "detail": "C:\\Users\\Bingyuan\\Desktop\\Data\\Supplementary_Data_5_Estimated_Top100_Farmed_Items_Nutritional_Requirements_Various_Stages.xlsx",
+      "severity": "error"
+    },
+    {
+      "name": "data5 required sheets",
+      "status": "PASS",
+      "detail": "missing=[]",
+      "severity": "error"
+    },
+    {
+      "name": "data5 static values",
+      "status": "PASS",
+      "detail": "formula_count=0",
+      "severity": "warning"
+    },
+    {
+      "name": "data6 exists",
+      "status": "PASS",
+      "detail": "C:\\Users\\Bingyuan\\Desktop\\Data\\Supplementary_Data_6_Top100_Farmed_Items_Edible_Portions.xlsx",
+      "severity": "error"
+    },
+    {
+      "name": "data6 required sheets",
+      "status": "PASS",
+      "detail": "missing=[]",
+      "severity": "error"
+    },
+    {
+      "name": "data6 static values",
+      "status": "PASS",
+      "detail": "formula_count=0",
+      "severity": "warning"
+    },
+    {
+      "name": "data1.Five_year_records dimensions",
+      "status": "PASS",
+      "detail": "actual=(600, 10), expected=(600, 10)",
+      "severity": "error"
+    },
+    {
+      "name": "data1.Annual_records dimensions",
+      "status": "PASS",
+      "detail": "actual=(3000, 12), expected=(3000, 12)",
+      "severity": "error"
+    },
+    {
+      "name": "data2.Item_summary dimensions",
+      "status": "PASS",
+      "detail": "actual=(100, 51), expected=(100, 51)",
+      "severity": "error"
+    },
+    {
+      "name": "data2.Nutrient_records dimensions",
+      "status": "PASS",
+      "detail": "actual=(4700, 17), expected=(4700, 17)",
+      "severity": "error"
+    },
+    {
+      "name": "data3.Harvest_item_summary dimensions",
+      "status": "PASS",
+      "detail": "actual=(100, 14), expected=(100, 14)",
+      "severity": "error"
+    },
+    {
+      "name": "data4.FCR_item_summary dimensions",
+      "status": "PASS",
+      "detail": "actual=(100, 11), expected=(100, 11)",
+      "severity": "error"
+    },
+    {
+      "name": "data5.Stage_requirements dimensions",
+      "status": "PASS",
+      "detail": "actual=(24234, 26), expected=(24234, 26)",
+      "severity": "error"
+    },
+    {
+      "name": "data5.Item_index dimensions",
+      "status": "PASS",
+      "detail": "actual=(100, 38), expected=(100, 38)",
+      "severity": "error"
+    },
+    {
+      "name": "data5.Stage_assignment dimensions",
+      "status": "PASS",
+      "detail": "actual=(577, 20), expected=(577, 20)",
+      "severity": "error"
+    },
+    {
+      "name": "data5.Nutrient_dictionary dimensions",
+      "status": "PASS",
+      "detail": "actual=(42, 8), expected=(42, 8)",
+      "severity": "error"
+    },
+    {
+      "name": "data6.Item_summary dimensions",
+      "status": "PASS",
+      "detail": "actual=(100, 15), expected=(100, 15)",
+      "severity": "error"
+    },
+    {
+      "name": "data6.Item_provenance dimensions",
+      "status": "PASS",
+      "detail": "actual=(100, 20), expected=(100, 20)",
+      "severity": "error"
+    },
+    {
+      "name": "data1 locked cohort n",
+      "status": "PASS",
+      "detail": "n=100",
+      "severity": "error"
+    },
+    {
+      "name": "data2 ASFIS key alignment",
+      "status": "PASS",
+      "detail": "n=100",
+      "severity": "error"
+    },
+    {
+      "name": "data3 ASFIS key alignment",
+      "status": "PASS",
+      "detail": "n=100",
+      "severity": "error"
+    },
+    {
+      "name": "data4 ASFIS key alignment",
+      "status": "PASS",
+      "detail": "n=100",
+      "severity": "error"
+    },
+    {
+      "name": "data5 ASFIS key alignment",
+      "status": "PASS",
+      "detail": "n=100",
+      "severity": "error"
+    },
+    {
+      "name": "data6 ASFIS key alignment",
+      "status": "PASS",
+      "detail": "n=100",
+      "severity": "error"
+    },
+    {
+      "name": "data5 stage keys",
+      "status": "PASS",
+      "detail": "requirements=577, assignment=577",
+      "severity": "error"
+    },
+    {
+      "name": "data5 nutrient records",
+      "status": "PASS",
+      "detail": "rows=24234, nutrients=42",
+      "severity": "error"
+    }
+  ],
+  "hashes": {
+    "data1": "9741c5feb2287a301b69c1e36e87966261f2ca09e4fa44f598071b1e301f696f",
+    "data2": "2e299d76112dd962fb215964b2bb527988cd7e0c62f4706d8313b9aa6cd884c3",
+    "data3": "82499e82fb9a262d8b6e94f6414591b7608783ddc517a3851149a51c02e62cbc",
+    "data4": "ac26bd2816dc5ad0148e209d356dabc295055a46327c456563a9bcc55a96fbe7",
+    "data5": "f38a71f96c006da80416b2bebc361cffe9b7a3f480b76b23df0015b702cd34fa",
+    "data6": "e8c1a59269c65b7b14f765dd01cd89210a0562fbab9ac844facb0f13e7ce0c8a",
+    "table1": "efed85d5339a549652411e54a60fa0496c5543e2ef24e477ffa1b411dbd549de",
+    "table2": "5b291a7e233f25ba396ee0be931f18225953e8361d7f7f1dcc7f53f97d397121",
+    "table3": "fc6363e4a9b236669efa0cd813f44ac12c7adb7cf610297879eb465b0cb02a7f",
+    "table4": "bd1d9780835968c5ff2f208e5ef670d0df6423a2aa0c809404e8a8d6685f8872",
+    "table5": "c000ed998235641114cacd3124cc39c6900f00a4d875ed5616eb430c3ad139b0"
+  },
+  "failed_count": 0
+}

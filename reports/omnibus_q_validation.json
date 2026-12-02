@@ -1,0 +1,2200 @@
+{
+  "total_checks": 313,
+  "status_counts": {
+    "PASS": 312,
+    "DOCUMENTED_NOT_REPRODUCIBLE": 1
+  },
+  "checks": [
+    {
+      "section": "table1",
+      "outcome": "EPA+DHA",
+      "check": "omnibus BH q (Derived pool 9)",
+      "status": "PASS",
+      "detail": "ours=0.003105 published=0.003105 diff=0.00e+00"
+    },
+    {
+      "section": "table1",
+      "outcome": "Vitamins A+D+E",
+      "check": "omnibus BH q (Derived pool 9)",
+      "status": "PASS",
+      "detail": "ours=0.6873075 published=0.6873075 diff=1.11e-16"
+    },
+    {
+      "section": "table1",
+      "outcome": "B vitamins",
+      "check": "omnibus BH q (Derived pool 9)",
+      "status": "PASS",
+      "detail": "ours=0.085371429 published=0.08537143 diff=1.43e-09"
+    },
+    {
+      "section": "table1",
+      "outcome": "Macrominerals",
+      "check": "omnibus BH q (Derived pool 9)",
+      "status": "PASS",
+      "detail": "ours=0.00027 published=0.00027 diff=0.00e+00"
+    },
+    {
+      "section": "table1",
+      "outcome": "Trace elements",
+      "check": "omnibus BH q (Derived pool 9)",
+      "status": "PASS",
+      "detail": "ours=0.00027 published=0.00027 diff=0.00e+00"
+    },
+    {
+      "section": "table1",
+      "outcome": "Conditional eDIAAS (older child/adult)",
+      "check": "omnibus BH q (Derived pool 9)",
+      "status": "PASS",
+      "detail": "ours=0.98908 published=0.98908 diff=0.00e+00"
+    },
+    {
+      "section": "table1",
+      "outcome": "NRF9.2 (adapted scenario)",
+      "check": "omnibus BH q (Derived pool 9)",
+      "status": "PASS",
+      "detail": "ours=0.011355 published=0.011355 diff=0.00e+00"
+    },
+    {
+      "section": "table1",
+      "outcome": "Omega-6/omega-3",
+      "check": "omnibus BH q (Derived pool 9)",
+      "status": "PASS",
+      "detail": "ours=0.00201 published=0.00201 diff=0.00e+00"
+    },
+    {
+      "section": "table1",
+      "outcome": "EPA+DHA",
+      "check": "trend BH q (Derived pool 9)",
+      "status": "PASS",
+      "detail": "ours=4.5e-05 published=4.5e-05 diff=0.00e+00"
+    },
+    {
+      "section": "table1",
+      "outcome": "Vitamins A+D+E",
+      "check": "trend BH q (Derived pool 9)",
+      "status": "PASS",
+      "detail": "ours=0.2022525 published=0.2022525 diff=0.00e+00"
+    },
+    {
+      "section": "table1",
+      "outcome": "B vitamins",
+      "check": "trend BH q (Derived pool 9)",
+      "status": "PASS",
+      "detail": "ours=0.0057857143 published=0.00578571 diff=4.29e-09"
+    },
+    {
+      "section": "table1",
+      "outcome": "Macrominerals",
+      "check": "trend BH q (Derived pool 9)",
+      "status": "PASS",
+      "detail": "ours=6e-05 published=6e-05 diff=6.78e-21"
+    },
+    {
+      "section": "table1",
+      "outcome": "Trace elements",
+      "check": "trend BH q (Derived pool 9)",
+      "status": "PASS",
+      "detail": "ours=4.5e-05 published=4.5e-05 diff=0.00e+00"
+    },
+    {
+      "section": "table1",
+      "outcome": "Conditional eDIAAS (older child/adult)",
+      "check": "trend BH q (Derived pool 9)",
+      "status": "PASS",
+      "detail": "ours=0.66435 published=0.66435 diff=0.00e+00"
+    },
+    {
+      "section": "table1",
+      "outcome": "NRF9.2 (adapted scenario)",
+      "check": "trend BH q (Derived pool 9)",
+      "status": "PASS",
+      "detail": "ours=0.001476 published=0.001476 diff=2.17e-19"
+    },
+    {
+      "section": "table1",
+      "outcome": "Omega-6/omega-3",
+      "check": "trend BH q (Derived pool 9)",
+      "status": "PASS",
+      "detail": "ours=6.75e-05 published=6.75e-05 diff=0.00e+00"
+    },
+    {
+      "section": "table1",
+      "outcome": "Raw family (3 displayed of 47)",
+      "check": "omnibus/trend BH q",
+      "status": "DOCUMENTED_NOT_REPRODUCIBLE",
+      "detail": "pool of 47 spans 44 undisplayed Raw outcomes whose permutation P values are not recoverable from the final published material"
+    },
+    {
+      "section": "table2",
+      "outcome": "PA03",
+      "check": "BH q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=0.00012 published=0.00012 diff=1.36e-20"
+    },
+    {
+      "section": "table2",
+      "outcome": "PA04",
+      "check": "BH q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=8.4e-05 published=8.4e-05 diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "PA11",
+      "check": "BH q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=0.002058 published=0.002058 diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA01",
+      "check": "BH q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=0.03352 published=0.03352 diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA02",
+      "check": "BH q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=0.195384 published=0.195384 diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA03",
+      "check": "BH q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=0.0022145455 published=0.0022145455 diff=4.34e-19"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA04",
+      "check": "BH q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=0.015672632 published=0.015672632 diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA05",
+      "check": "BH q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=0.0010733333 published=0.0010733333 diff=2.17e-19"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA06",
+      "check": "BH q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=0.00294 published=0.00294 diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA07",
+      "check": "BH q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=0.00504 published=0.00504 diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA08",
+      "check": "BH q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=0.00504 published=0.00504 diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA09",
+      "check": "BH q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=0.022806 published=0.022806 diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA10",
+      "check": "BH q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=0.0048 published=0.0048 diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA11",
+      "check": "BH q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=0.195384 published=0.195384 diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA12",
+      "check": "BH q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=0.00756 published=0.00756 diff=8.67e-19"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA13",
+      "check": "BH q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=8.4e-05 published=8.4e-05 diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA14",
+      "check": "BH q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=0.00012 published=0.00012 diff=1.36e-20"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA20",
+      "check": "BH q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=0.00245 published=0.00245 diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "FA07",
+      "check": "BH q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=8.4e-05 published=8.4e-05 diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "FA08",
+      "check": "BH q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=8.4e-05 published=8.4e-05 diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "FA12",
+      "check": "BH q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=8.4e-05 published=8.4e-05 diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "FA13",
+      "check": "BH q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=0.95379 published=0.95379 diff=1.11e-16"
+    },
+    {
+      "section": "table2",
+      "outcome": "V02",
+      "check": "BH q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=0.2708729 published=0.2708729 diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "V03",
+      "check": "BH q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=0.18901615 published=0.18901615 diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "V04",
+      "check": "BH q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=0.41102526 published=0.41102526 diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "V05",
+      "check": "BH q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=0.327288 published=0.327288 diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "V06",
+      "check": "BH q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=0.43360154 published=0.43360154 diff=5.55e-17"
+    },
+    {
+      "section": "table2",
+      "outcome": "V07",
+      "check": "BH q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=0.367745 published=0.367745 diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "V08",
+      "check": "BH q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=0.327288 published=0.327288 diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "V10",
+      "check": "BH q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=0.327288 published=0.327288 diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "V101",
+      "check": "BH q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=0.327288 published=0.327288 diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "V11",
+      "check": "BH q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=0.58575659 published=0.58575659 diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "V111",
+      "check": "BH q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=0.58575659 published=0.58575659 diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "V12",
+      "check": "BH q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=0.034554545 published=0.034554545 diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "M01",
+      "check": "BH q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=0.195384 published=0.195384 diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "M02",
+      "check": "BH q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=0.195384 published=0.195384 diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "M03",
+      "check": "BH q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=0.082908 published=0.082908 diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "M05",
+      "check": "BH q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=0.073045 published=0.073045 diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "M06",
+      "check": "BH q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=0.0063 published=0.0063 diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "M09",
+      "check": "BH q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=0.39861405 published=0.39861405 diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "M11",
+      "check": "BH q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=0.073045 published=0.073045 diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "M12",
+      "check": "BH q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=0.000735 published=0.000735 diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "PA03",
+      "check": "BY q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=0.00051920914 published=0.00051920914 diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "PA04",
+      "check": "BY q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=0.0003634464 published=0.0003634464 diff=5.42e-20"
+    },
+    {
+      "section": "table2",
+      "outcome": "PA11",
+      "check": "BY q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=0.0089044367 published=0.0089044367 diff=1.73e-18"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA01",
+      "check": "BY q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=0.14503242 published=0.14503242 diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA02",
+      "check": "BY q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=0.84537632 published=0.84537632 diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA03",
+      "check": "BY q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=0.0095817686 published=0.0095817686 diff=1.73e-18"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA04",
+      "check": "BY q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=0.067811446 published=0.067811446 diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA05",
+      "check": "BY q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=0.0046440373 published=0.0046440373 diff=8.67e-19"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA06",
+      "check": "BY q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=0.012720624 published=0.012720624 diff=1.73e-18"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA07",
+      "check": "BY q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=0.021806784 published=0.021806784 diff=3.47e-18"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA08",
+      "check": "BY q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=0.021806784 published=0.021806784 diff=3.47e-18"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA09",
+      "check": "BY q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=0.098675696 published=0.098675696 diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA10",
+      "check": "BY q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=0.020768365 published=0.020768365 diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA11",
+      "check": "BY q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=0.84537632 published=0.84537632 diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA12",
+      "check": "BY q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=0.032710176 published=0.032710176 diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA13",
+      "check": "BY q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=0.0003634464 published=0.0003634464 diff=5.42e-20"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA14",
+      "check": "BY q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=0.00051920914 published=0.00051920914 diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA20",
+      "check": "BY q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=0.01060052 published=0.01060052 diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "FA07",
+      "check": "BY q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=0.0003634464 published=0.0003634464 diff=5.42e-20"
+    },
+    {
+      "section": "table2",
+      "outcome": "FA08",
+      "check": "BY q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=0.0003634464 published=0.0003634464 diff=5.42e-20"
+    },
+    {
+      "section": "table2",
+      "outcome": "FA12",
+      "check": "BY q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=0.0003634464 published=0.0003634464 diff=5.42e-20"
+    },
+    {
+      "section": "table2",
+      "outcome": "FA13",
+      "check": "BY q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=1 published=1 diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "V02",
+      "check": "BY q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=1 published=1 diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "V03",
+      "check": "BY q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=0.81782428 published=0.81782428 diff=1.11e-16"
+    },
+    {
+      "section": "table2",
+      "outcome": "V04",
+      "check": "BY q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=1 published=1 diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "V05",
+      "check": "BY q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=1 published=1 diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "V06",
+      "check": "BY q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=1 published=1 diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "V07",
+      "check": "BY q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=1 published=1 diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "V08",
+      "check": "BY q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=1 published=1 diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "V10",
+      "check": "BY q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=1 published=1 diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "V101",
+      "check": "BY q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=1 published=1 diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "V11",
+      "check": "BY q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=1 published=1 diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "V111",
+      "check": "BY q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=1 published=1 diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "V12",
+      "check": "BY q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=0.14950863 published=0.14950863 diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "M01",
+      "check": "BY q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=0.84537632 published=0.84537632 diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "M02",
+      "check": "BY q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=0.84537632 published=0.84537632 diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "M03",
+      "check": "BY q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=0.35872159 published=0.35872159 diff=5.55e-17"
+    },
+    {
+      "section": "table2",
+      "outcome": "M05",
+      "check": "BY q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=0.31604693 published=0.31604693 diff=5.55e-17"
+    },
+    {
+      "section": "table2",
+      "outcome": "M06",
+      "check": "BY q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=0.02725848 published=0.02725848 diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "M09",
+      "check": "BY q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=1 published=1 diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "M11",
+      "check": "BY q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=0.31604693 published=0.31604693 diff=5.55e-17"
+    },
+    {
+      "section": "table2",
+      "outcome": "M12",
+      "check": "BY q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=0.003180156 published=0.003180156 diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "EAA10",
+      "check": "BH q within family (Aggregate)",
+      "status": "PASS",
+      "detail": "ours=0.00459 published=0.00459 diff=8.67e-19"
+    },
+    {
+      "section": "table2",
+      "outcome": "EPA_DHA",
+      "check": "BH q within family (Aggregate)",
+      "status": "PASS",
+      "detail": "ours=6e-05 published=6e-05 diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "B_SUM",
+      "check": "BH q within family (Aggregate)",
+      "status": "PASS",
+      "detail": "ours=0.28215 published=0.28215 diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "ADE_SUM",
+      "check": "BH q within family (Aggregate)",
+      "status": "PASS",
+      "detail": "ours=0.029145 published=0.029145 diff=3.47e-18"
+    },
+    {
+      "section": "table2",
+      "outcome": "MACRO_SUM",
+      "check": "BH q within family (Aggregate)",
+      "status": "PASS",
+      "detail": "ours=0.120672 published=0.120672 diff=1.39e-17"
+    },
+    {
+      "section": "table2",
+      "outcome": "TRACE_SUM",
+      "check": "BH q within family (Aggregate)",
+      "status": "PASS",
+      "detail": "ours=0.0192 published=0.0192 diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "EAA10",
+      "check": "BY q within family (Aggregate)",
+      "status": "PASS",
+      "detail": "ours=0.0112455 published=0.0112455 diff=1.73e-18"
+    },
+    {
+      "section": "table2",
+      "outcome": "EPA_DHA",
+      "check": "BY q within family (Aggregate)",
+      "status": "PASS",
+      "detail": "ours=0.000147 published=0.000147 diff=2.71e-20"
+    },
+    {
+      "section": "table2",
+      "outcome": "B_SUM",
+      "check": "BY q within family (Aggregate)",
+      "status": "PASS",
+      "detail": "ours=0.6912675 published=0.6912675 diff=1.11e-16"
+    },
+    {
+      "section": "table2",
+      "outcome": "ADE_SUM",
+      "check": "BY q within family (Aggregate)",
+      "status": "PASS",
+      "detail": "ours=0.07140525 published=0.07140525 diff=1.39e-17"
+    },
+    {
+      "section": "table2",
+      "outcome": "MACRO_SUM",
+      "check": "BY q within family (Aggregate)",
+      "status": "PASS",
+      "detail": "ours=0.2956464 published=0.2956464 diff=5.55e-17"
+    },
+    {
+      "section": "table2",
+      "outcome": "TRACE_SUM",
+      "check": "BY q within family (Aggregate)",
+      "status": "PASS",
+      "detail": "ours=0.04704 published=0.04704 diff=6.94e-18"
+    },
+    {
+      "section": "table2",
+      "outcome": "PA03",
+      "check": "BH q across 48",
+      "status": "PASS",
+      "detail": "ours=0.00012 published=0.00012 diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "PA04",
+      "check": "BH q across 48",
+      "status": "PASS",
+      "detail": "ours=8e-05 published=8e-05 diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "PA11",
+      "check": "BH q across 48",
+      "status": "PASS",
+      "detail": "ours=0.0021381818 published=0.0021381818 diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA01",
+      "check": "BH q across 48",
+      "status": "PASS",
+      "detail": "ours=0.03352 published=0.03352 diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA02",
+      "check": "BH q across 48",
+      "status": "PASS",
+      "detail": "ours=0.18939 published=0.18939 diff=2.78e-17"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA03",
+      "check": "BH q across 48",
+      "status": "PASS",
+      "detail": "ours=0.00232 published=0.00232 diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA04",
+      "check": "BH q across 48",
+      "status": "PASS",
+      "detail": "ours=0.016205714 published=0.016205714 diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA05",
+      "check": "BH q across 48",
+      "status": "PASS",
+      "detail": "ours=0.001104 published=0.001104 diff=2.17e-19"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA06",
+      "check": "BH q across 48",
+      "status": "PASS",
+      "detail": "ours=0.00312 published=0.00312 diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA07",
+      "check": "BH q across 48",
+      "status": "PASS",
+      "detail": "ours=0.00512 published=0.00512 diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA08",
+      "check": "BH q across 48",
+      "status": "PASS",
+      "detail": "ours=0.00512 published=0.00512 diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA09",
+      "check": "BH q across 48",
+      "status": "PASS",
+      "detail": "ours=0.022664348 published=0.022664348 diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA10",
+      "check": "BH q across 48",
+      "status": "PASS",
+      "detail": "ours=0.0048 published=0.0048 diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA11",
+      "check": "BH q across 48",
+      "status": "PASS",
+      "detail": "ours=0.19139657 published=0.19139657 diff=2.78e-17"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA12",
+      "check": "BH q across 48",
+      "status": "PASS",
+      "detail": "ours=0.007776 published=0.007776 diff=8.67e-19"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA13",
+      "check": "BH q across 48",
+      "status": "PASS",
+      "detail": "ours=8e-05 published=8e-05 diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA14",
+      "check": "BH q across 48",
+      "status": "PASS",
+      "detail": "ours=0.00012 published=0.00012 diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA20",
+      "check": "BH q across 48",
+      "status": "PASS",
+      "detail": "ours=0.0025846154 published=0.0025846154 diff=4.34e-19"
+    },
+    {
+      "section": "table2",
+      "outcome": "FA07",
+      "check": "BH q across 48",
+      "status": "PASS",
+      "detail": "ours=8e-05 published=8e-05 diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "FA08",
+      "check": "BH q across 48",
+      "status": "PASS",
+      "detail": "ours=8e-05 published=8e-05 diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "FA12",
+      "check": "BH q across 48",
+      "status": "PASS",
+      "detail": "ours=8e-05 published=8e-05 diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "FA13",
+      "check": "BH q across 48",
+      "status": "PASS",
+      "detail": "ours=0.95379 published=0.95379 diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "V02",
+      "check": "BH q across 48",
+      "status": "PASS",
+      "detail": "ours=0.26657333 published=0.26657333 diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "V03",
+      "check": "BH q across 48",
+      "status": "PASS",
+      "detail": "ours=0.18117677 published=0.18117677 diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "V04",
+      "check": "BH q across 48",
+      "status": "PASS",
+      "detail": "ours=0.40568727 published=0.40568727 diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "V05",
+      "check": "BH q across 48",
+      "status": "PASS",
+      "detail": "ours=0.327288 published=0.327288 diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "V06",
+      "check": "BH q across 48",
+      "status": "PASS",
+      "detail": "ours=0.429472 published=0.429472 diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "V07",
+      "check": "BH q across 48",
+      "status": "PASS",
+      "detail": "ours=0.36024 published=0.36024 diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "V08",
+      "check": "BH q across 48",
+      "status": "PASS",
+      "detail": "ours=0.327288 published=0.327288 diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "V10",
+      "check": "BH q across 48",
+      "status": "PASS",
+      "detail": "ours=0.327288 published=0.327288 diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "V101",
+      "check": "BH q across 48",
+      "status": "PASS",
+      "detail": "ours=0.327288 published=0.327288 diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "V11",
+      "check": "BH q across 48",
+      "status": "PASS",
+      "detail": "ours=0.58397617 published=0.58397617 diff=1.11e-16"
+    },
+    {
+      "section": "table2",
+      "outcome": "V111",
+      "check": "BH q across 48",
+      "status": "PASS",
+      "detail": "ours=0.58397617 published=0.58397617 diff=1.11e-16"
+    },
+    {
+      "section": "table2",
+      "outcome": "V12",
+      "check": "BH q across 48",
+      "status": "PASS",
+      "detail": "ours=0.034752 published=0.034752 diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "M01",
+      "check": "BH q across 48",
+      "status": "PASS",
+      "detail": "ours=0.19139657 published=0.19139657 diff=2.78e-17"
+    },
+    {
+      "section": "table2",
+      "outcome": "M02",
+      "check": "BH q across 48",
+      "status": "PASS",
+      "detail": "ours=0.19139657 published=0.19139657 diff=2.78e-17"
+    },
+    {
+      "section": "table2",
+      "outcome": "M03",
+      "check": "BH q across 48",
+      "status": "PASS",
+      "detail": "ours=0.081682759 published=0.081682759 diff=1.39e-17"
+    },
+    {
+      "section": "table2",
+      "outcome": "M05",
+      "check": "BH q across 48",
+      "status": "PASS",
+      "detail": "ours=0.071448889 published=0.071448889 diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "M06",
+      "check": "BH q across 48",
+      "status": "PASS",
+      "detail": "ours=0.0064421053 published=0.0064421053 diff=8.67e-19"
+    },
+    {
+      "section": "table2",
+      "outcome": "M09",
+      "check": "BH q across 48",
+      "status": "PASS",
+      "detail": "ours=0.39199256 published=0.39199256 diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "M11",
+      "check": "BH q across 48",
+      "status": "PASS",
+      "detail": "ours=0.071554286 published=0.071554286 diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "M12",
+      "check": "BH q across 48",
+      "status": "PASS",
+      "detail": "ours=0.00074666667 published=0.00074666667 diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "EAA10",
+      "check": "BH q across 48",
+      "status": "PASS",
+      "detail": "ours=0.0048 published=0.0048 diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "EPA_DHA",
+      "check": "BH q across 48",
+      "status": "PASS",
+      "detail": "ours=8e-05 published=8e-05 diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "B_SUM",
+      "check": "BH q across 48",
+      "status": "PASS",
+      "detail": "ours=0.33032195 published=0.33032195 diff=5.55e-17"
+    },
+    {
+      "section": "table2",
+      "outcome": "ADE_SUM",
+      "check": "BH q across 48",
+      "status": "PASS",
+      "detail": "ours=0.035870769 published=0.035870769 diff=6.94e-18"
+    },
+    {
+      "section": "table2",
+      "outcome": "MACRO_SUM",
+      "check": "BH q across 48",
+      "status": "PASS",
+      "detail": "ours=0.160896 published=0.160896 diff=2.78e-17"
+    },
+    {
+      "section": "table2",
+      "outcome": "TRACE_SUM",
+      "check": "BH q across 48",
+      "status": "PASS",
+      "detail": "ours=0.020945455 published=0.020945455 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "PROTEIN",
+      "check": "BH q (omnibus, 38)",
+      "status": "PASS",
+      "detail": "ours=0.28935733 published=0.28935733 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "LIPID",
+      "check": "BH q (omnibus, 38)",
+      "status": "PASS",
+      "detail": "ours=0.54279438 published=0.54279437 diff=1.11e-16"
+    },
+    {
+      "section": "table3",
+      "outcome": "ARG",
+      "check": "BH q (omnibus, 38)",
+      "status": "PASS",
+      "detail": "ours=0.28935733 published=0.28935733 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "HIS",
+      "check": "BH q (omnibus, 38)",
+      "status": "PASS",
+      "detail": "ours=0.37641478 published=0.37641478 diff=5.55e-17"
+    },
+    {
+      "section": "table3",
+      "outcome": "ILE",
+      "check": "BH q (omnibus, 38)",
+      "status": "PASS",
+      "detail": "ours=0.28935733 published=0.28935733 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "LEU",
+      "check": "BH q (omnibus, 38)",
+      "status": "PASS",
+      "detail": "ours=0.49376615 published=0.49376615 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "LYS",
+      "check": "BH q (omnibus, 38)",
+      "status": "PASS",
+      "detail": "ours=0.54279438 published=0.54279437 diff=1.11e-16"
+    },
+    {
+      "section": "table3",
+      "outcome": "MET",
+      "check": "BH q (omnibus, 38)",
+      "status": "PASS",
+      "detail": "ours=0.158346 published=0.158346 diff=2.78e-17"
+    },
+    {
+      "section": "table3",
+      "outcome": "PHE",
+      "check": "BH q (omnibus, 38)",
+      "status": "PASS",
+      "detail": "ours=0.158346 published=0.158346 diff=2.78e-17"
+    },
+    {
+      "section": "table3",
+      "outcome": "THR",
+      "check": "BH q (omnibus, 38)",
+      "status": "PASS",
+      "detail": "ours=0.37641478 published=0.37641478 diff=5.55e-17"
+    },
+    {
+      "section": "table3",
+      "outcome": "TRP",
+      "check": "BH q (omnibus, 38)",
+      "status": "PASS",
+      "detail": "ours=0.54279438 published=0.54279437 diff=1.11e-16"
+    },
+    {
+      "section": "table3",
+      "outcome": "VAL",
+      "check": "BH q (omnibus, 38)",
+      "status": "PASS",
+      "detail": "ours=0.54279438 published=0.54279437 diff=1.11e-16"
+    },
+    {
+      "section": "table3",
+      "outcome": "EPA",
+      "check": "BH q (omnibus, 38)",
+      "status": "PASS",
+      "detail": "ours=0.37641478 published=0.37641478 diff=5.55e-17"
+    },
+    {
+      "section": "table3",
+      "outcome": "DHA",
+      "check": "BH q (omnibus, 38)",
+      "status": "PASS",
+      "detail": "ours=0.00532 published=0.00532 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "VIT_A_SRC",
+      "check": "BH q (omnibus, 38)",
+      "status": "PASS",
+      "detail": "ours=0.00152 published=0.00152 diff=2.17e-19"
+    },
+    {
+      "section": "table3",
+      "outcome": "VIT_D",
+      "check": "BH q (omnibus, 38)",
+      "status": "PASS",
+      "detail": "ours=0.49376615 published=0.49376615 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "VIT_E",
+      "check": "BH q (omnibus, 38)",
+      "status": "PASS",
+      "detail": "ours=0.28935733 published=0.28935733 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "THIAMIN",
+      "check": "BH q (omnibus, 38)",
+      "status": "PASS",
+      "detail": "ours=0.1065425 published=0.1065425 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "RIBOFLAVIN",
+      "check": "BH q (omnibus, 38)",
+      "status": "PASS",
+      "detail": "ours=0.54279438 published=0.54279437 diff=1.11e-16"
+    },
+    {
+      "section": "table3",
+      "outcome": "NIACIN",
+      "check": "BH q (omnibus, 38)",
+      "status": "PASS",
+      "detail": "ours=0.33402 published=0.33402 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "PANTOTHENATE",
+      "check": "BH q (omnibus, 38)",
+      "status": "PASS",
+      "detail": "ours=0.33402 published=0.33402 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "VIT_B6",
+      "check": "BH q (omnibus, 38)",
+      "status": "PASS",
+      "detail": "ours=0.00152 published=0.00152 diff=2.17e-19"
+    },
+    {
+      "section": "table3",
+      "outcome": "FOLATE",
+      "check": "BH q (omnibus, 38)",
+      "status": "PASS",
+      "detail": "ours=0.54279438 published=0.54279437 diff=1.11e-16"
+    },
+    {
+      "section": "table3",
+      "outcome": "VIT_B12",
+      "check": "BH q (omnibus, 38)",
+      "status": "PASS",
+      "detail": "ours=0.003952 published=0.003952 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "CALCIUM",
+      "check": "BH q (omnibus, 38)",
+      "status": "PASS",
+      "detail": "ours=0.33402 published=0.33402 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "PHOSPHORUS",
+      "check": "BH q (omnibus, 38)",
+      "status": "PASS",
+      "detail": "ours=0.98344 published=0.98344 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "SODIUM",
+      "check": "BH q (omnibus, 38)",
+      "status": "PASS",
+      "detail": "ours=0.49376615 published=0.49376615 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "POTASSIUM",
+      "check": "BH q (omnibus, 38)",
+      "status": "PASS",
+      "detail": "ours=0.99278 published=0.99278 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "MAGNESIUM",
+      "check": "BH q (omnibus, 38)",
+      "status": "PASS",
+      "detail": "ours=0.99278 published=0.99278 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "IRON",
+      "check": "BH q (omnibus, 38)",
+      "status": "PASS",
+      "detail": "ours=0.33402 published=0.33402 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "ZINC",
+      "check": "BH q (omnibus, 38)",
+      "status": "PASS",
+      "detail": "ours=0.00038 published=0.00038 diff=5.42e-20"
+    },
+    {
+      "section": "table3",
+      "outcome": "SELENIUM",
+      "check": "BH q (omnibus, 38)",
+      "status": "PASS",
+      "detail": "ours=0.99278 published=0.99278 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "EAA10_SUM",
+      "check": "BH q (omnibus, 38)",
+      "status": "PASS",
+      "detail": "ours=0.33402 published=0.33402 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "EPA_DHA",
+      "check": "BH q (omnibus, 38)",
+      "status": "PASS",
+      "detail": "ours=0.04142 published=0.04142 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "ADE_SUM",
+      "check": "BH q (omnibus, 38)",
+      "status": "PASS",
+      "detail": "ours=0.28935733 published=0.28935733 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "B_SUM",
+      "check": "BH q (omnibus, 38)",
+      "status": "PASS",
+      "detail": "ours=0.79083758 published=0.79083758 diff=1.11e-16"
+    },
+    {
+      "section": "table3",
+      "outcome": "MACRO_SUM",
+      "check": "BH q (omnibus, 38)",
+      "status": "PASS",
+      "detail": "ours=0.99278 published=0.99278 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "TRACE_SUM",
+      "check": "BH q (omnibus, 38)",
+      "status": "PASS",
+      "detail": "ours=0.003952 published=0.003952 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "PROTEIN",
+      "check": "Trend BH q (38)",
+      "status": "PASS",
+      "detail": "ours=0.041385455 published=0.041385455 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "LIPID",
+      "check": "Trend BH q (38)",
+      "status": "PASS",
+      "detail": "ours=0.35391103 published=0.35391103 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "ARG",
+      "check": "Trend BH q (38)",
+      "status": "PASS",
+      "detail": "ours=0.09443 published=0.09443 diff=1.39e-17"
+    },
+    {
+      "section": "table3",
+      "outcome": "HIS",
+      "check": "Trend BH q (38)",
+      "status": "PASS",
+      "detail": "ours=0.84072889 published=0.84072889 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "ILE",
+      "check": "Trend BH q (38)",
+      "status": "PASS",
+      "detail": "ours=0.039857778 published=0.039857778 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "LEU",
+      "check": "Trend BH q (38)",
+      "status": "PASS",
+      "detail": "ours=0.165604 published=0.165604 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "LYS",
+      "check": "Trend BH q (38)",
+      "status": "PASS",
+      "detail": "ours=0.16474 published=0.16474 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "MET",
+      "check": "Trend BH q (38)",
+      "status": "PASS",
+      "detail": "ours=0.051124615 published=0.051124615 diff=6.94e-18"
+    },
+    {
+      "section": "table3",
+      "outcome": "PHE",
+      "check": "Trend BH q (38)",
+      "status": "PASS",
+      "detail": "ours=0.041385455 published=0.041385455 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "THR",
+      "check": "Trend BH q (38)",
+      "status": "PASS",
+      "detail": "ours=0.11017889 published=0.11017889 diff=1.39e-17"
+    },
+    {
+      "section": "table3",
+      "outcome": "TRP",
+      "check": "Trend BH q (38)",
+      "status": "PASS",
+      "detail": "ours=0.21205583 published=0.21205583 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "VAL",
+      "check": "Trend BH q (38)",
+      "status": "PASS",
+      "detail": "ours=0.28046815 published=0.28046815 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "EPA",
+      "check": "Trend BH q (38)",
+      "status": "PASS",
+      "detail": "ours=0.21205583 published=0.21205583 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "DHA",
+      "check": "Trend BH q (38)",
+      "status": "PASS",
+      "detail": "ours=0.00076 published=0.00076 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "VIT_A_SRC",
+      "check": "Trend BH q (38)",
+      "status": "PASS",
+      "detail": "ours=9.5e-05 published=9.5e-05 diff=1.36e-20"
+    },
+    {
+      "section": "table3",
+      "outcome": "VIT_D",
+      "check": "Trend BH q (38)",
+      "status": "PASS",
+      "detail": "ours=0.8421827 published=0.8421827 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "VIT_E",
+      "check": "Trend BH q (38)",
+      "status": "PASS",
+      "detail": "ours=0.218196 published=0.218196 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "THIAMIN",
+      "check": "Trend BH q (38)",
+      "status": "PASS",
+      "detail": "ours=0.01273 published=0.01273 diff=1.73e-18"
+    },
+    {
+      "section": "table3",
+      "outcome": "RIBOFLAVIN",
+      "check": "Trend BH q (38)",
+      "status": "PASS",
+      "detail": "ours=0.21205583 published=0.21205583 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "NIACIN",
+      "check": "Trend BH q (38)",
+      "status": "PASS",
+      "detail": "ours=0.09443 published=0.09443 diff=1.39e-17"
+    },
+    {
+      "section": "table3",
+      "outcome": "PANTOTHENATE",
+      "check": "Trend BH q (38)",
+      "status": "PASS",
+      "detail": "ours=0.064437143 published=0.064437143 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "VIT_B6",
+      "check": "Trend BH q (38)",
+      "status": "PASS",
+      "detail": "ours=9.5e-05 published=9.5e-05 diff=1.36e-20"
+    },
+    {
+      "section": "table3",
+      "outcome": "FOLATE",
+      "check": "Trend BH q (38)",
+      "status": "PASS",
+      "detail": "ours=0.21205583 published=0.21205583 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "VIT_B12",
+      "check": "Trend BH q (38)",
+      "status": "PASS",
+      "detail": "ours=0.00082333333 published=0.00082333333 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "CALCIUM",
+      "check": "Trend BH q (38)",
+      "status": "PASS",
+      "detail": "ours=0.40513067 published=0.40513067 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "PHOSPHORUS",
+      "check": "Trend BH q (38)",
+      "status": "PASS",
+      "detail": "ours=0.68825125 published=0.68825125 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "SODIUM",
+      "check": "Trend BH q (38)",
+      "status": "PASS",
+      "detail": "ours=0.72802242 published=0.72802242 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "POTASSIUM",
+      "check": "Trend BH q (38)",
+      "status": "PASS",
+      "detail": "ours=0.81676114 published=0.81676114 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "MAGNESIUM",
+      "check": "Trend BH q (38)",
+      "status": "PASS",
+      "detail": "ours=0.88655 published=0.88655 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "IRON",
+      "check": "Trend BH q (38)",
+      "status": "PASS",
+      "detail": "ours=0.047943333 published=0.047943333 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "ZINC",
+      "check": "Trend BH q (38)",
+      "status": "PASS",
+      "detail": "ours=9.5e-05 published=9.5e-05 diff=1.36e-20"
+    },
+    {
+      "section": "table3",
+      "outcome": "SELENIUM",
+      "check": "Trend BH q (38)",
+      "status": "PASS",
+      "detail": "ours=0.80767882 published=0.80767882 diff=1.11e-16"
+    },
+    {
+      "section": "table3",
+      "outcome": "EAA10_SUM",
+      "check": "Trend BH q (38)",
+      "status": "PASS",
+      "detail": "ours=0.10179529 published=0.10179529 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "EPA_DHA",
+      "check": "Trend BH q (38)",
+      "status": "PASS",
+      "detail": "ours=0.0092828571 published=0.0092828571 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "ADE_SUM",
+      "check": "Trend BH q (38)",
+      "status": "PASS",
+      "detail": "ours=0.23633077 published=0.23633077 diff=2.78e-17"
+    },
+    {
+      "section": "table3",
+      "outcome": "B_SUM",
+      "check": "Trend BH q (38)",
+      "status": "PASS",
+      "detail": "ours=0.33160429 published=0.33160429 diff=5.55e-17"
+    },
+    {
+      "section": "table3",
+      "outcome": "MACRO_SUM",
+      "check": "Trend BH q (38)",
+      "status": "PASS",
+      "detail": "ours=0.68825125 published=0.68825125 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "TRACE_SUM",
+      "check": "Trend BH q (38)",
+      "status": "PASS",
+      "detail": "ours=9.5e-05 published=9.5e-05 diff=1.36e-20"
+    },
+    {
+      "section": "table3",
+      "outcome": "PROTEIN",
+      "check": "BY q (38)",
+      "status": "PASS",
+      "detail": "ours=1 published=1 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "LIPID",
+      "check": "BY q (38)",
+      "status": "PASS",
+      "detail": "ours=1 published=1 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "ARG",
+      "check": "BY q (38)",
+      "status": "PASS",
+      "detail": "ours=1 published=1 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "HIS",
+      "check": "BY q (38)",
+      "status": "PASS",
+      "detail": "ours=1 published=1 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "ILE",
+      "check": "BY q (38)",
+      "status": "PASS",
+      "detail": "ours=1 published=1 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "LEU",
+      "check": "BY q (38)",
+      "status": "PASS",
+      "detail": "ours=1 published=1 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "LYS",
+      "check": "BY q (38)",
+      "status": "PASS",
+      "detail": "ours=1 published=1 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "MET",
+      "check": "BY q (38)",
+      "status": "PASS",
+      "detail": "ours=0.66947137 published=0.66947137 diff=1.11e-16"
+    },
+    {
+      "section": "table3",
+      "outcome": "PHE",
+      "check": "BY q (38)",
+      "status": "PASS",
+      "detail": "ours=0.66947137 published=0.66947137 diff=1.11e-16"
+    },
+    {
+      "section": "table3",
+      "outcome": "THR",
+      "check": "BY q (38)",
+      "status": "PASS",
+      "detail": "ours=1 published=1 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "TRP",
+      "check": "BY q (38)",
+      "status": "PASS",
+      "detail": "ours=1 published=1 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "VAL",
+      "check": "BY q (38)",
+      "status": "PASS",
+      "detail": "ours=1 published=1 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "EPA",
+      "check": "BY q (38)",
+      "status": "PASS",
+      "detail": "ours=1 published=1 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "DHA",
+      "check": "BY q (38)",
+      "status": "PASS",
+      "detail": "ours=0.022492439 published=0.022492439 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "VIT_A_SRC",
+      "check": "BY q (38)",
+      "status": "PASS",
+      "detail": "ours=0.0064264111 published=0.0064264111 diff=1.73e-18"
+    },
+    {
+      "section": "table3",
+      "outcome": "VIT_D",
+      "check": "BY q (38)",
+      "status": "PASS",
+      "detail": "ours=1 published=1 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "VIT_E",
+      "check": "BY q (38)",
+      "status": "PASS",
+      "detail": "ours=1 published=1 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "THIAMIN",
+      "check": "BY q (38)",
+      "status": "PASS",
+      "detail": "ours=0.45045125 published=0.45045125 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "RIBOFLAVIN",
+      "check": "BY q (38)",
+      "status": "PASS",
+      "detail": "ours=1 published=1 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "NIACIN",
+      "check": "BY q (38)",
+      "status": "PASS",
+      "detail": "ours=1 published=1 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "PANTOTHENATE",
+      "check": "BY q (38)",
+      "status": "PASS",
+      "detail": "ours=1 published=1 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "VIT_B6",
+      "check": "BY q (38)",
+      "status": "PASS",
+      "detail": "ours=0.0064264111 published=0.0064264111 diff=1.73e-18"
+    },
+    {
+      "section": "table3",
+      "outcome": "FOLATE",
+      "check": "BY q (38)",
+      "status": "PASS",
+      "detail": "ours=1 published=1 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "VIT_B12",
+      "check": "BY q (38)",
+      "status": "PASS",
+      "detail": "ours=0.016708669 published=0.016708669 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "CALCIUM",
+      "check": "BY q (38)",
+      "status": "PASS",
+      "detail": "ours=1 published=1 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "PHOSPHORUS",
+      "check": "BY q (38)",
+      "status": "PASS",
+      "detail": "ours=1 published=1 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "SODIUM",
+      "check": "BY q (38)",
+      "status": "PASS",
+      "detail": "ours=1 published=1 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "POTASSIUM",
+      "check": "BY q (38)",
+      "status": "PASS",
+      "detail": "ours=1 published=1 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "MAGNESIUM",
+      "check": "BY q (38)",
+      "status": "PASS",
+      "detail": "ours=1 published=1 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "IRON",
+      "check": "BY q (38)",
+      "status": "PASS",
+      "detail": "ours=1 published=1 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "ZINC",
+      "check": "BY q (38)",
+      "status": "PASS",
+      "detail": "ours=0.0016066028 published=0.0016066028 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "SELENIUM",
+      "check": "BY q (38)",
+      "status": "PASS",
+      "detail": "ours=1 published=1 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "EAA10_SUM",
+      "check": "BY q (38)",
+      "status": "PASS",
+      "detail": "ours=1 published=1 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "EPA_DHA",
+      "check": "BY q (38)",
+      "status": "PASS",
+      "detail": "ours=0.1751197 published=0.1751197 diff=2.78e-17"
+    },
+    {
+      "section": "table3",
+      "outcome": "ADE_SUM",
+      "check": "BY q (38)",
+      "status": "PASS",
+      "detail": "ours=1 published=1 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "B_SUM",
+      "check": "BY q (38)",
+      "status": "PASS",
+      "detail": "ours=1 published=1 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "MACRO_SUM",
+      "check": "BY q (38)",
+      "status": "PASS",
+      "detail": "ours=1 published=1 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "TRACE_SUM",
+      "check": "BY q (38)",
+      "status": "PASS",
+      "detail": "ours=0.016708669 published=0.016708669 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "EAA10_SUM",
+      "check": "BH q within family (Aggregate)",
+      "status": "PASS",
+      "detail": "ours=0.2637 published=0.2637 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "EPA_DHA",
+      "check": "BH q within family (Aggregate)",
+      "status": "PASS",
+      "detail": "ours=0.02289 published=0.02289 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "ADE_SUM",
+      "check": "BH q within family (Aggregate)",
+      "status": "PASS",
+      "detail": "ours=0.21418 published=0.21418 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "B_SUM",
+      "check": "BH q within family (Aggregate)",
+      "status": "PASS",
+      "detail": "ours=0.824136 published=0.824136 diff=1.11e-16"
+    },
+    {
+      "section": "table3",
+      "outcome": "MACRO_SUM",
+      "check": "BH q within family (Aggregate)",
+      "status": "PASS",
+      "detail": "ours=0.91845 published=0.91845 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "TRACE_SUM",
+      "check": "BH q within family (Aggregate)",
+      "status": "PASS",
+      "detail": "ours=0.00312 published=0.00312 diff=4.34e-19"
+    },
+    {
+      "section": "table3",
+      "outcome": "PROTEIN",
+      "check": "BH q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=0.30432 published=0.30432 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "LIPID",
+      "check": "BH q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=0.52238857 published=0.52238857 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "ARG",
+      "check": "BH q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=0.30458667 published=0.30458667 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "HIS",
+      "check": "BH q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=0.38371368 published=0.38371368 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "ILE",
+      "check": "BH q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=0.30432 published=0.30432 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "LEU",
+      "check": "BH q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=0.49140364 published=0.49140364 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "LYS",
+      "check": "BH q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=0.52238857 published=0.52238857 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "MET",
+      "check": "BH q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=0.16668 published=0.16668 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "PHE",
+      "check": "BH q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=0.16668 published=0.16668 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "THR",
+      "check": "BH q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=0.38371368 published=0.38371368 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "TRP",
+      "check": "BH q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=0.52238857 published=0.52238857 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "VAL",
+      "check": "BH q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=0.52238857 published=0.52238857 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "EPA",
+      "check": "BH q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=0.38371368 published=0.38371368 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "DHA",
+      "check": "BH q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=0.005376 published=0.005376 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "VIT_A_SRC",
+      "check": "BH q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=0.00128 published=0.00128 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "VIT_D",
+      "check": "BH q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=0.49140364 published=0.49140364 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "VIT_E",
+      "check": "BH q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=0.30432 published=0.30432 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "THIAMIN",
+      "check": "BH q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=0.11962667 published=0.11962667 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "RIBOFLAVIN",
+      "check": "BH q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=0.52238857 published=0.52238857 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "NIACIN",
+      "check": "BH q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=0.34688 published=0.34688 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "PANTOTHENATE",
+      "check": "BH q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=0.34226286 published=0.34226286 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "VIT_B6",
+      "check": "BH q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=0.00128 published=0.00128 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "FOLATE",
+      "check": "BH q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=0.52238857 published=0.52238857 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "VIT_B12",
+      "check": "BH q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=0.00384 published=0.00384 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "CALCIUM",
+      "check": "BH q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=0.34688 published=0.34688 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "PHOSPHORUS",
+      "check": "BH q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=0.97094621 published=0.97094621 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "SODIUM",
+      "check": "BH q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=0.49140364 published=0.49140364 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "POTASSIUM",
+      "check": "BH q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=0.99278 published=0.99278 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "MAGNESIUM",
+      "check": "BH q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=0.99278 published=0.99278 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "IRON",
+      "check": "BH q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=0.34226286 published=0.34226286 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "ZINC",
+      "check": "BH q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=0.00032 published=0.00032 diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "SELENIUM",
+      "check": "BH q within family (Individual)",
+      "status": "PASS",
+      "detail": "ours=0.99278 published=0.99278 diff=0.00e+00"
+    }
+  ]
+}

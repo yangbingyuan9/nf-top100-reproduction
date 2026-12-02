@@ -1,0 +1,16 @@
+{
+  "description": "Complement for the locked 2020-2024 cohort fixed-2024 baseline. Annual Top-100 absence is not zero production.",
+  "source_rule": "The strict Figure 5 fixed-cohort production vector audit retains MUF and NGR even though they are absent from the independently reselected 2024 annual Top-100 list.",
+  "items": [
+    {
+      "asfis_code": "MUF",
+      "live_production_t": 5933.99257432757,
+      "edible_product_fraction_field": "Data 6 Item_summary Reference product fraction"
+    },
+    {
+      "asfis_code": "NGR",
+      "live_production_t": 896.1244256711188,
+      "edible_product_fraction_field": "Data 6 Item_summary Reference product fraction"
+    }
+  ]
+}

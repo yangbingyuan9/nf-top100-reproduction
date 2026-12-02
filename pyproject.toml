@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nf-top100-reproduction"
+version = "0.1.0"
+description = "Independent reproduction code for the NF top-100 feed-to-food analysis"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "numpy==2.0.2",
+  "pandas==2.2.3",
+  "scipy==1.14.1",
+  "statsmodels==0.14.4",
+  "openpyxl==3.1.5",
+]
+
+[project.scripts]
+nf-top100 = "nf_top100.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

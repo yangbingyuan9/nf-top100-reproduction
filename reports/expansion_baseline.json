@@ -1,0 +1,15 @@
+{
+  "whole_baseline_t": 65994028.11,
+  "edible_baseline_t": 33614451.519255966,
+  "delta_whole_t": 13198805.622000001,
+  "delta_edible_t": 6722890.303851194,
+  "n_items": 100,
+  "annual_intersection_whole_t": 65987197.993,
+  "annual_intersection_edible_t": 33610718.75883816,
+  "fixed_complement_whole_t": 6830.116999998689,
+  "fixed_complement_edible_t": 3732.760417804122,
+  "fixed_complement_items": [
+    "MUF",
+    "NGR"
+  ]
+}

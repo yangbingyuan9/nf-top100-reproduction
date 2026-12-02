@@ -1,0 +1,122 @@
+source_table,source_sheet,family,outcome_code,outcome_label,unit,n,permutations,bootstrap_B,seed,seed_provenance,note
+table1,Supplementary_Table_1,Raw (n=47),T1_01,Protein (source-defined crude protein),g/100 g,100,99999,,2026100101,release_assigned,Workbook records Permutations=99999 but no Seed; seed assigned for release.
+table1,Supplementary_Table_1,Raw (n=47),T1_02,EAA10 (10 listed amino acids including arginine),mg/100 g,100,99999,,2026100102,release_assigned,Workbook records Permutations=99999 but no Seed; seed assigned for release.
+table1,Supplementary_Table_1,Raw (n=47),T1_03,Total lipid (source-defined crude lipid),g/100 g,100,99999,,2026100103,release_assigned,Workbook records Permutations=99999 but no Seed; seed assigned for release.
+table1,Supplementary_Table_1,Derived (n=9),T1_04,EPA+DHA,mg/100 g,100,99999,,2026100104,release_assigned,Workbook records Permutations=99999 but no Seed; seed assigned for release.
+table1,Supplementary_Table_1,Derived (n=9),T1_05,Vitamins A+D+E,mg/100 g,100,99999,,2026100105,release_assigned,Workbook records Permutations=99999 but no Seed; seed assigned for release.
+table1,Supplementary_Table_1,Derived (n=9),T1_06,B vitamins,mg/100 g,100,99999,,2026100106,release_assigned,Workbook records Permutations=99999 but no Seed; seed assigned for release.
+table1,Supplementary_Table_1,Derived (n=9),T1_07,Macrominerals,mg/100 g,100,99999,,2026100107,release_assigned,Workbook records Permutations=99999 but no Seed; seed assigned for release.
+table1,Supplementary_Table_1,Derived (n=9),T1_08,Trace elements,mg/100 g,100,99999,,2026100108,release_assigned,Workbook records Permutations=99999 but no Seed; seed assigned for release.
+table1,Supplementary_Table_1,Derived (n=9),T1_09,Conditional eDIAAS (older child/adult),%,100,99999,,2026100109,release_assigned,Workbook records Permutations=99999 but no Seed; seed assigned for release.
+table1,Supplementary_Table_1,Derived (n=9),T1_10,NRF9.2 (adapted scenario),score/100 g,100,99999,,2026100110,release_assigned,Workbook records Permutations=99999 but no Seed; seed assigned for release.
+table1,Supplementary_Table_1,Derived (n=9),T1_11,Omega-6/omega-3,g/g,100,99999,,2026100111,release_assigned,Workbook records Permutations=99999 but no Seed; seed assigned for release.
+table2,Statistical_results,Individual,PA03,Crude Protein,g/100 g fish,100,99999,,2026091502,workbook_recorded,
+table2,Statistical_results,Individual,PA04,Crude Lipids,g/100 g fish,100,99999,,2026091502,workbook_recorded,
+table2,Statistical_results,Individual,PA11,Recommended utilizable carbohydrate / operational starch inclusion,g/100 g fish,100,99999,,2026091502,workbook_recorded,
+table2,Statistical_results,Individual,AA01,Arginine,g/100 g fish,100,99999,,2026091502,workbook_recorded,
+table2,Statistical_results,Individual,AA02,Histidine,g/100 g fish,100,99999,,2026091502,workbook_recorded,
+table2,Statistical_results,Individual,AA03,Isoleucine,g/100 g fish,100,99999,,2026091502,workbook_recorded,
+table2,Statistical_results,Individual,AA04,Leucine,g/100 g fish,100,99999,,2026091502,workbook_recorded,
+table2,Statistical_results,Individual,AA05,Lysine,g/100 g fish,100,99999,,2026091502,workbook_recorded,
+table2,Statistical_results,Individual,AA06,Methionine,g/100 g fish,100,99999,,2026091502,workbook_recorded,
+table2,Statistical_results,Individual,AA07,Phenylalanine,g/100 g fish,100,99999,,2026091502,workbook_recorded,
+table2,Statistical_results,Individual,AA08,Threonine,g/100 g fish,100,99999,,2026091502,workbook_recorded,
+table2,Statistical_results,Individual,AA09,Tryptophan,g/100 g fish,100,99999,,2026091502,workbook_recorded,
+table2,Statistical_results,Individual,AA10,Valine,g/100 g fish,100,99999,,2026091502,workbook_recorded,
+table2,Statistical_results,Individual,AA11,Cysteine,g/100 g fish,100,99999,,2026091502,workbook_recorded,
+table2,Statistical_results,Individual,AA12,TSAA (Met+Cys),g/100 g fish,100,99999,,2026091502,workbook_recorded,
+table2,Statistical_results,Individual,AA13,Tyrosine,g/100 g fish,100,99999,,2026091502,workbook_recorded,
+table2,Statistical_results,Individual,AA14,Phe+Tyr,g/100 g fish,100,99999,,2026091502,workbook_recorded,
+table2,Statistical_results,Individual,AA20,Total indispensable amino-acid equivalents (TSAA and Phe+Tyr basis),g/100 g fish,100,99999,,2026091502,workbook_recorded,
+table2,Statistical_results,Individual,FA07,EPA 20:5 n-3,g/100 g fish,100,99999,,2026091502,workbook_recorded,
+table2,Statistical_results,Individual,FA08,DHA 22:6 n-3,g/100 g fish,100,99999,,2026091502,workbook_recorded,
+table2,Statistical_results,Individual,FA12,Sum n-3,g/100 g fish,100,99999,,2026091502,workbook_recorded,
+table2,Statistical_results,Individual,FA13,Sum n-6,g/100 g fish,100,99999,,2026091502,workbook_recorded,
+table2,Statistical_results,Individual,V02,Folic acid-B9,mg/100 g fish,100,99999,,2026091502,workbook_recorded,
+table2,Statistical_results,Individual,V03,Niacin-B3,mg/100 g fish,100,99999,,2026091502,workbook_recorded,
+table2,Statistical_results,Individual,V04,Pantothenic Acid-B5,mg/100 g fish,100,99999,,2026091502,workbook_recorded,
+table2,Statistical_results,Individual,V05,Pyridoxine-B6,mg/100 g fish,100,99999,,2026091502,workbook_recorded,
+table2,Statistical_results,Individual,V06,Riboflavin-B2,mg/100 g fish,100,99999,,2026091502,workbook_recorded,
+table2,Statistical_results,Individual,V07,Thiamin-B1,mg/100 g fish,100,99999,,2026091502,workbook_recorded,
+table2,Statistical_results,Individual,V08,Vitamin B12,mg/100 g fish,100,99999,,2026091502,workbook_recorded,
+table2,Statistical_results,Individual,V10,Vitamin A,IU/100 g fish,100,99999,,2026091502,workbook_recorded,
+table2,Statistical_results,Individual,V101,Vitamin A,mg/100 g fish,100,99999,,2026091502,workbook_recorded,
+table2,Statistical_results,Individual,V11,Vitamin D,IU/100 g fish,100,99999,,2026091502,workbook_recorded,
+table2,Statistical_results,Individual,V111,Vitamin D,ug/100 g fish,100,99999,,2026091502,workbook_recorded,
+table2,Statistical_results,Individual,V12,Vitamin E,mg/100 g fish,100,99999,,2026091502,workbook_recorded,
+table2,Statistical_results,Individual,M01,Calcium,g/100 g fish,100,99999,,2026091502,workbook_recorded,
+table2,Statistical_results,Individual,M02,Phosphorus,g/100 g fish,100,99999,,2026091502,workbook_recorded,
+table2,Statistical_results,Individual,M03,Sodium,g/100 g fish,100,99999,,2026091502,workbook_recorded,
+table2,Statistical_results,Individual,M05,Potassium,g/100 g fish,100,99999,,2026091502,workbook_recorded,
+table2,Statistical_results,Individual,M06,Magnesium,g/100 g fish,100,99999,,2026091502,workbook_recorded,
+table2,Statistical_results,Individual,M09,Iron,mg/100 g fish,100,99999,,2026091502,workbook_recorded,
+table2,Statistical_results,Individual,M11,Selenium,mg/100 g fish,100,99999,,2026091502,workbook_recorded,
+table2,Statistical_results,Individual,M12,Zinc,mg/100 g fish,100,99999,,2026091502,workbook_recorded,
+table2,Statistical_results,Aggregate,EAA10,Total essential amino acids (10),g/100 g fish,100,99999,,2026091502,workbook_recorded,
+table2,Statistical_results,Aggregate,EPA_DHA,EPA + DHA,mg/100 g fish,100,99999,,2026091502,workbook_recorded,
+table2,Statistical_results,Aggregate,B_SUM,B-vitamin sum (7 available vitamins),mg/100 g fish,100,99999,,2026091502,workbook_recorded,
+table2,Statistical_results,Aggregate,ADE_SUM,Vitamins A + D + E sum,mg/100 g fish,100,99999,,2026091502,workbook_recorded,
+table2,Statistical_results,Aggregate,MACRO_SUM,Macromineral sum (5 available elements),mg/100 g fish,100,99999,,2026091502,workbook_recorded,
+table2,Statistical_results,Aggregate,TRACE_SUM,Trace-element sum (3 available elements),mg/100 g fish,100,99999,,2026091502,workbook_recorded,
+table3,Statistical results,Individual,PROTEIN,Crude protein,fraction,99,99999,,2026092401,workbook_recorded,
+table3,Statistical results,Individual,LIPID,Crude lipid,fraction,99,99999,,2026092401,workbook_recorded,
+table3,Statistical results,Individual,ARG,Arginine,fraction,99,99999,,2026092401,workbook_recorded,
+table3,Statistical results,Individual,HIS,Histidine,fraction,99,99999,,2026092401,workbook_recorded,
+table3,Statistical results,Individual,ILE,Isoleucine,fraction,99,99999,,2026092401,workbook_recorded,
+table3,Statistical results,Individual,LEU,Leucine,fraction,99,99999,,2026092401,workbook_recorded,
+table3,Statistical results,Individual,LYS,Lysine,fraction,99,99999,,2026092401,workbook_recorded,
+table3,Statistical results,Individual,MET,Methionine,fraction,99,99999,,2026092401,workbook_recorded,
+table3,Statistical results,Individual,PHE,Phenylalanine,fraction,99,99999,,2026092401,workbook_recorded,
+table3,Statistical results,Individual,THR,Threonine,fraction,99,99999,,2026092401,workbook_recorded,
+table3,Statistical results,Individual,TRP,Tryptophan,fraction,99,99999,,2026092401,workbook_recorded,
+table3,Statistical results,Individual,VAL,Valine,fraction,99,99999,,2026092401,workbook_recorded,
+table3,Statistical results,Individual,EPA,EPA,fraction,98,99999,,2026092402,workbook_recorded,
+table3,Statistical results,Individual,DHA,DHA,fraction,98,99999,,2026092402,workbook_recorded,
+table3,Statistical results,Individual,VIT_A_SRC,Vitamin A,fraction,99,99999,,2026092401,workbook_recorded,
+table3,Statistical results,Individual,VIT_D,Vitamin D,fraction,98,99999,,2026092403,workbook_recorded,
+table3,Statistical results,Individual,VIT_E,Vitamin E,fraction,99,99999,,2026092401,workbook_recorded,
+table3,Statistical results,Individual,THIAMIN,Thiamin B1,fraction,99,99999,,2026092401,workbook_recorded,
+table3,Statistical results,Individual,RIBOFLAVIN,Riboflavin B2,fraction,99,99999,,2026092401,workbook_recorded,
+table3,Statistical results,Individual,NIACIN,Niacin B3,fraction,99,99999,,2026092401,workbook_recorded,
+table3,Statistical results,Individual,PANTOTHENATE,Pantothenic acid B5,fraction,99,99999,,2026092401,workbook_recorded,
+table3,Statistical results,Individual,VIT_B6,Vitamin B6,fraction,99,99999,,2026092401,workbook_recorded,
+table3,Statistical results,Individual,FOLATE,Folate B9,fraction,99,99999,,2026092401,workbook_recorded,
+table3,Statistical results,Individual,VIT_B12,Vitamin B12,fraction,99,99999,,2026092401,workbook_recorded,
+table3,Statistical results,Individual,CALCIUM,Calcium,fraction,99,99999,,2026092401,workbook_recorded,
+table3,Statistical results,Individual,PHOSPHORUS,Phosphorus,fraction,99,99999,,2026092401,workbook_recorded,
+table3,Statistical results,Individual,SODIUM,Sodium,fraction,99,99999,,2026092401,workbook_recorded,
+table3,Statistical results,Individual,POTASSIUM,Potassium,fraction,99,99999,,2026092401,workbook_recorded,
+table3,Statistical results,Individual,MAGNESIUM,Magnesium,fraction,99,99999,,2026092401,workbook_recorded,
+table3,Statistical results,Individual,IRON,Iron,fraction,99,99999,,2026092401,workbook_recorded,
+table3,Statistical results,Individual,ZINC,Zinc,fraction,99,99999,,2026092401,workbook_recorded,
+table3,Statistical results,Individual,SELENIUM,Selenium,fraction,99,99999,,2026092401,workbook_recorded,
+table3,Statistical results,Aggregate,EAA10_SUM,Sum of 10 essential amino acids,fraction,99,99999,,2026092401,workbook_recorded,
+table3,Statistical results,Aggregate,EPA_DHA,EPA + DHA,fraction,98,99999,,2026092402,workbook_recorded,
+table3,Statistical results,Aggregate,ADE_SUM,Vitamins A + D + E,fraction,98,99999,,2026092403,workbook_recorded,
+table3,Statistical results,Aggregate,B_SUM,B vitamins total,fraction,99,99999,,2026092401,workbook_recorded,
+table3,Statistical results,Aggregate,MACRO_SUM,Macrominerals total,fraction,99,99999,,2026092401,workbook_recorded,
+table3,Statistical results,Aggregate,TRACE_SUM,Trace elements total,fraction,99,99999,,2026092401,workbook_recorded,
+table4,TL statistics,CURRENT,Protein,Protein,,99,99999,,2026093001,workbook_recorded,
+table4,TL statistics,CURRENT,Ten essential amino acids,Ten essential amino acids,,99,99999,,2026093002,workbook_recorded,
+table4,TL statistics,CURRENT,Total lipid,Total lipid,,99,99999,,2026093003,workbook_recorded,
+table4,TL statistics,CURRENT,EPA + DHA,EPA + DHA,,98,99999,,2026093004,workbook_recorded,
+table4,TL statistics,CURRENT,Vitamins A + D + E,Vitamins A + D + E,,98,99999,,2026093005,workbook_recorded,
+table4,TL statistics,CURRENT,B vitamins,B vitamins,,99,99999,,2026093006,workbook_recorded,
+table4,TL statistics,CURRENT,Macrominerals,Macrominerals,,99,99999,,2026093007,workbook_recorded,
+table4,TL statistics,CURRENT,Trace elements,Trace elements,,99,99999,,2026093008,workbook_recorded,
+table5,TL input recovery trends,Reference input,PROTEIN,Reference input - PROTEIN,g protein,99,99999,2000,2026100501,workbook_recorded,Current Table 4 Target results and TL statistics
+table5,TL input recovery trends,Apparent recovery,PROTEIN,Apparent recovery - PROTEIN,fraction,99,99999,2000,2026100601,workbook_recorded,Current Table 3 aggregate recovery rows and Statistical results
+table5,TL input recovery trends,Reference input,EAA10,Reference input - EAA10,g EAA10,99,99999,2000,2026100502,workbook_recorded,Current Table 4 Target results and TL statistics
+table5,TL input recovery trends,Apparent recovery,EAA10,Apparent recovery - EAA10,fraction,99,99999,2000,2026100602,workbook_recorded,Current Table 3 aggregate recovery rows and Statistical results
+table5,TL input recovery trends,Reference input,LIPID,Reference input - LIPID,g total lipid,99,99999,2000,2026100503,workbook_recorded,Current Table 4 Target results and TL statistics
+table5,TL input recovery trends,Apparent recovery,LIPID,Apparent recovery - LIPID,fraction,99,99999,2000,2026100603,workbook_recorded,Current Table 3 aggregate recovery rows and Statistical results
+table5,TL input recovery trends,Reference input,EPA_DHA,Reference input - EPA_DHA,mg EPA + DHA,98,99999,2000,2026100504,workbook_recorded,Current Table 4 Target results and TL statistics
+table5,TL input recovery trends,Apparent recovery,EPA_DHA,Apparent recovery - EPA_DHA,fraction,98,99999,2000,2026100604,workbook_recorded,Current Table 3 aggregate recovery rows and Statistical results
+table5,TL input recovery trends,Reference input,ADE,Reference input - ADE,mg A + D + E,98,99999,2000,2026100505,workbook_recorded,Current Table 4 Target results and TL statistics
+table5,TL input recovery trends,Apparent recovery,ADE,Apparent recovery - ADE,fraction,98,99999,2000,2026100605,workbook_recorded,Current Table 3 aggregate recovery rows and Statistical results
+table5,TL input recovery trends,Reference input,B_VITAMINS,Reference input - B_VITAMINS,mg B vitamins,99,99999,2000,2026100506,workbook_recorded,Current Table 4 Target results and TL statistics
+table5,TL input recovery trends,Apparent recovery,B_VITAMINS,Apparent recovery - B_VITAMINS,fraction,99,99999,2000,2026100606,workbook_recorded,Current Table 3 aggregate recovery rows and Statistical results
+table5,TL input recovery trends,Reference input,MACRO,Reference input - MACRO,mg macrominerals,99,99999,2000,2026100507,workbook_recorded,Current Table 4 Target results and TL statistics
+table5,TL input recovery trends,Apparent recovery,MACRO,Apparent recovery - MACRO,fraction,99,99999,2000,2026100607,workbook_recorded,Current Table 3 aggregate recovery rows and Statistical results
+table5,TL input recovery trends,Reference input,TRACE,Reference input - TRACE,mg trace elements,99,99999,2000,2026100508,workbook_recorded,Current Table 4 Target results and TL statistics
+table5,TL input recovery trends,Apparent recovery,TRACE,Apparent recovery - TRACE,fraction,99,99999,2000,2026100608,workbook_recorded,Current Table 3 aggregate recovery rows and Statistical results

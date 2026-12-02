@@ -1,0 +1,21 @@
+{
+  "permutations": 99999,
+  "bootstrap_draws": 2000,
+  "target_sets": {
+    "all_eight": ["PROTEIN", "EAA10", "LIPID", "EPA_DHA", "ADE", "B_VITAMINS", "MACRO", "TRACE"],
+    "protein_epa_trace": ["PROTEIN", "EPA_DHA", "TRACE"]
+  },
+  "tl_groups": {
+    "G1": "TL <= 2.5",
+    "G2": "2.5 < TL <= 3.0",
+    "G3": "3.0 < TL <= 3.5",
+    "G4": "3.5 < TL <= 4.0",
+    "G5": "TL > 4.0"
+  },
+  "solver": "HiGHS",
+  "tolerances": {
+    "strict": 1e-8,
+    "stored": 1e-5,
+    "display": 0.0005
+  }
+}

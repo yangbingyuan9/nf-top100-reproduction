@@ -1,0 +1,8432 @@
+{
+  "total_checks": 1203,
+  "status_counts": {
+    "PASS": 856,
+    "PASS_MC": 258,
+    "PASS_TIE": 75,
+    "PASS_RAW_CONVENTION": 14
+  },
+  "checks": [
+    {
+      "section": "table1",
+      "outcome": "Protein (source-defined crude protein)",
+      "check": "median G1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table1",
+      "outcome": "Protein (source-defined crude protein)",
+      "check": "median G2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table1",
+      "outcome": "Protein (source-defined crude protein)",
+      "check": "median G3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table1",
+      "outcome": "Protein (source-defined crude protein)",
+      "check": "median G4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table1",
+      "outcome": "Protein (source-defined crude protein)",
+      "check": "median G5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table1",
+      "outcome": "Protein (source-defined crude protein)",
+      "check": "KW H",
+      "status": "PASS",
+      "detail": "diff=1.32e-09"
+    },
+    {
+      "section": "table1",
+      "outcome": "Protein (source-defined crude protein)",
+      "check": "Eta2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table1",
+      "outcome": "Protein (source-defined crude protein)",
+      "check": "Spearman rho",
+      "status": "PASS",
+      "detail": "diff=3.91e-09"
+    },
+    {
+      "section": "table1",
+      "outcome": "Protein (source-defined crude protein)",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.15344 range=[0.14959, 0.15816] published=0.1525"
+    },
+    {
+      "section": "table1",
+      "outcome": "Protein (source-defined crude protein)",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.02603 range=[0.02352, 0.028] published=0.02463"
+    },
+    {
+      "section": "table1",
+      "outcome": "Protein (source-defined crude protein)",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table1",
+      "outcome": "EAA10 (10 listed amino acids including arginine)",
+      "check": "median G1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table1",
+      "outcome": "EAA10 (10 listed amino acids including arginine)",
+      "check": "median G2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table1",
+      "outcome": "EAA10 (10 listed amino acids including arginine)",
+      "check": "median G3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table1",
+      "outcome": "EAA10 (10 listed amino acids including arginine)",
+      "check": "median G4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table1",
+      "outcome": "EAA10 (10 listed amino acids including arginine)",
+      "check": "median G5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table1",
+      "outcome": "EAA10 (10 listed amino acids including arginine)",
+      "check": "KW H",
+      "status": "PASS",
+      "detail": "diff=2.55e-09"
+    },
+    {
+      "section": "table1",
+      "outcome": "EAA10 (10 listed amino acids including arginine)",
+      "check": "Eta2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table1",
+      "outcome": "EAA10 (10 listed amino acids including arginine)",
+      "check": "Spearman rho",
+      "status": "PASS",
+      "detail": "diff=7.80e-10"
+    },
+    {
+      "section": "table1",
+      "outcome": "EAA10 (10 listed amino acids including arginine)",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.17998 range=[0.17157, 0.17998] published=0.18033"
+    },
+    {
+      "section": "table1",
+      "outcome": "EAA10 (10 listed amino acids including arginine)",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.23521 range=[0.23203, 0.23854] published=0.23626"
+    },
+    {
+      "section": "table1",
+      "outcome": "EAA10 (10 listed amino acids including arginine)",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table1",
+      "outcome": "Total lipid (source-defined crude lipid)",
+      "check": "median G1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table1",
+      "outcome": "Total lipid (source-defined crude lipid)",
+      "check": "median G2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table1",
+      "outcome": "Total lipid (source-defined crude lipid)",
+      "check": "median G3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table1",
+      "outcome": "Total lipid (source-defined crude lipid)",
+      "check": "median G4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table1",
+      "outcome": "Total lipid (source-defined crude lipid)",
+      "check": "median G5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table1",
+      "outcome": "Total lipid (source-defined crude lipid)",
+      "check": "KW H",
+      "status": "PASS",
+      "detail": "diff=2.30e-09"
+    },
+    {
+      "section": "table1",
+      "outcome": "Total lipid (source-defined crude lipid)",
+      "check": "Eta2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table1",
+      "outcome": "Total lipid (source-defined crude lipid)",
+      "check": "Spearman rho",
+      "status": "PASS",
+      "detail": "diff=3.91e-09"
+    },
+    {
+      "section": "table1",
+      "outcome": "Total lipid (source-defined crude lipid)",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.16379 range=[0.16379, 0.16477] published=0.16339"
+    },
+    {
+      "section": "table1",
+      "outcome": "Total lipid (source-defined crude lipid)",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.0149 range=[0.0149, 0.01512] published=0.01541"
+    },
+    {
+      "section": "table1",
+      "outcome": "Total lipid (source-defined crude lipid)",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table1",
+      "outcome": "EPA+DHA",
+      "check": "median G1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table1",
+      "outcome": "EPA+DHA",
+      "check": "median G2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table1",
+      "outcome": "EPA+DHA",
+      "check": "median G3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table1",
+      "outcome": "EPA+DHA",
+      "check": "median G4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table1",
+      "outcome": "EPA+DHA",
+      "check": "median G5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table1",
+      "outcome": "EPA+DHA",
+      "check": "KW H",
+      "status": "PASS_TIE",
+      "detail": "published inside tie-variant range [16.7005373653, 16.7921263154]"
+    },
+    {
+      "section": "table1",
+      "outcome": "EPA+DHA",
+      "check": "Eta2",
+      "status": "PASS_TIE",
+      "detail": "diff=3.66e-04 within tie headroom"
+    },
+    {
+      "section": "table1",
+      "outcome": "EPA+DHA",
+      "check": "Spearman rho",
+      "status": "PASS_TIE",
+      "detail": "published inside tie-variant range [0.4240254720, 0.4250456873]"
+    },
+    {
+      "section": "table1",
+      "outcome": "EPA+DHA",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.00136 range=[0.00134, 0.00141] published=0.00138"
+    },
+    {
+      "section": "table1",
+      "outcome": "EPA+DHA",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=3e-05 range=[3e-05, 3e-05] published=1e-05"
+    },
+    {
+      "section": "table1",
+      "outcome": "EPA+DHA",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table1",
+      "outcome": "Vitamins A+D+E",
+      "check": "median G1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table1",
+      "outcome": "Vitamins A+D+E",
+      "check": "median G2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table1",
+      "outcome": "Vitamins A+D+E",
+      "check": "median G3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table1",
+      "outcome": "Vitamins A+D+E",
+      "check": "median G4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table1",
+      "outcome": "Vitamins A+D+E",
+      "check": "median G5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table1",
+      "outcome": "Vitamins A+D+E",
+      "check": "KW H",
+      "status": "PASS_TIE",
+      "detail": "published inside tie-variant range [2.7098488400, 2.7741879907]"
+    },
+    {
+      "section": "table1",
+      "outcome": "Vitamins A+D+E",
+      "check": "Eta2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table1",
+      "outcome": "Vitamins A+D+E",
+      "check": "Spearman rho",
+      "status": "PASS_TIE",
+      "detail": "published inside tie-variant range [0.1354129792, 0.1365888211]"
+    },
+    {
+      "section": "table1",
+      "outcome": "Vitamins A+D+E",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.60549 range=[0.60218, 0.60697] published=0.61094"
+    },
+    {
+      "section": "table1",
+      "outcome": "Vitamins A+D+E",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.17734 range=[0.17592, 0.17823] published=0.17978"
+    },
+    {
+      "section": "table1",
+      "outcome": "Vitamins A+D+E",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table1",
+      "outcome": "B vitamins",
+      "check": "median G1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table1",
+      "outcome": "B vitamins",
+      "check": "median G2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table1",
+      "outcome": "B vitamins",
+      "check": "median G3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table1",
+      "outcome": "B vitamins",
+      "check": "median G4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table1",
+      "outcome": "B vitamins",
+      "check": "median G5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table1",
+      "outcome": "B vitamins",
+      "check": "KW H",
+      "status": "PASS_TIE",
+      "detail": "published inside tie-variant range [7.7354953457, 9.7017405245]"
+    },
+    {
+      "section": "table1",
+      "outcome": "B vitamins",
+      "check": "Eta2",
+      "status": "PASS_TIE",
+      "detail": "diff=1.68e-06 within tie headroom"
+    },
+    {
+      "section": "table1",
+      "outcome": "B vitamins",
+      "check": "Spearman rho",
+      "status": "PASS_TIE",
+      "detail": "published inside tie-variant range [0.2705232391, 0.3009245509]"
+    },
+    {
+      "section": "table1",
+      "outcome": "B vitamins",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.06623 range=[0.05528, 0.06623] published=0.0664"
+    },
+    {
+      "section": "table1",
+      "outcome": "B vitamins",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.0044 range=[0.00366, 0.00446] published=0.0045"
+    },
+    {
+      "section": "table1",
+      "outcome": "B vitamins",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table1",
+      "outcome": "Macrominerals",
+      "check": "median G1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table1",
+      "outcome": "Macrominerals",
+      "check": "median G2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table1",
+      "outcome": "Macrominerals",
+      "check": "median G3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table1",
+      "outcome": "Macrominerals",
+      "check": "median G4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table1",
+      "outcome": "Macrominerals",
+      "check": "median G5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table1",
+      "outcome": "Macrominerals",
+      "check": "KW H",
+      "status": "PASS",
+      "detail": "diff=9.42e-10"
+    },
+    {
+      "section": "table1",
+      "outcome": "Macrominerals",
+      "check": "Eta2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table1",
+      "outcome": "Macrominerals",
+      "check": "Spearman rho",
+      "status": "PASS",
+      "detail": "diff=2.79e-09"
+    },
+    {
+      "section": "table1",
+      "outcome": "Macrominerals",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=9e-05 range=[8e-05, 0.0001] published=6e-05"
+    },
+    {
+      "section": "table1",
+      "outcome": "Macrominerals",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=4e-05 range=[4e-05, 4e-05] published=2e-05"
+    },
+    {
+      "section": "table1",
+      "outcome": "Macrominerals",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table1",
+      "outcome": "Trace elements",
+      "check": "median G1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table1",
+      "outcome": "Trace elements",
+      "check": "median G2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table1",
+      "outcome": "Trace elements",
+      "check": "median G3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table1",
+      "outcome": "Trace elements",
+      "check": "median G4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table1",
+      "outcome": "Trace elements",
+      "check": "median G5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table1",
+      "outcome": "Trace elements",
+      "check": "KW H",
+      "status": "PASS",
+      "detail": "diff=4.69e-09"
+    },
+    {
+      "section": "table1",
+      "outcome": "Trace elements",
+      "check": "Eta2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table1",
+      "outcome": "Trace elements",
+      "check": "Spearman rho",
+      "status": "PASS",
+      "detail": "diff=1.31e-09"
+    },
+    {
+      "section": "table1",
+      "outcome": "Trace elements",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=8e-05 range=[8e-05, 8e-05] published=4e-05"
+    },
+    {
+      "section": "table1",
+      "outcome": "Trace elements",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=1e-05 range=[1e-05, 1e-05] published=1e-05"
+    },
+    {
+      "section": "table1",
+      "outcome": "Trace elements",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table1",
+      "outcome": "Conditional eDIAAS (older child/adult)",
+      "check": "median G1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table1",
+      "outcome": "Conditional eDIAAS (older child/adult)",
+      "check": "median G2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table1",
+      "outcome": "Conditional eDIAAS (older child/adult)",
+      "check": "median G3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table1",
+      "outcome": "Conditional eDIAAS (older child/adult)",
+      "check": "median G4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table1",
+      "outcome": "Conditional eDIAAS (older child/adult)",
+      "check": "median G5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table1",
+      "outcome": "Conditional eDIAAS (older child/adult)",
+      "check": "KW H",
+      "status": "PASS_TIE",
+      "detail": "published inside tie-variant range [0.2393412391, 0.4584223541]"
+    },
+    {
+      "section": "table1",
+      "outcome": "Conditional eDIAAS (older child/adult)",
+      "check": "Eta2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table1",
+      "outcome": "Conditional eDIAAS (older child/adult)",
+      "check": "Spearman rho",
+      "status": "PASS_TIE",
+      "detail": "published inside tie-variant range [0.0393543665, 0.0491601569]"
+    },
+    {
+      "section": "table1",
+      "outcome": "Conditional eDIAAS (older child/adult)",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.98943 range=[0.98796, 0.9922] published=0.98908"
+    },
+    {
+      "section": "table1",
+      "outcome": "Conditional eDIAAS (older child/adult)",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.66509 range=[0.66563, 0.68969] published=0.66435"
+    },
+    {
+      "section": "table1",
+      "outcome": "Conditional eDIAAS (older child/adult)",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table1",
+      "outcome": "NRF9.2 (adapted scenario)",
+      "check": "median G1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table1",
+      "outcome": "NRF9.2 (adapted scenario)",
+      "check": "median G2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table1",
+      "outcome": "NRF9.2 (adapted scenario)",
+      "check": "median G3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table1",
+      "outcome": "NRF9.2 (adapted scenario)",
+      "check": "median G4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table1",
+      "outcome": "NRF9.2 (adapted scenario)",
+      "check": "median G5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table1",
+      "outcome": "NRF9.2 (adapted scenario)",
+      "check": "KW H",
+      "status": "PASS",
+      "detail": "diff=9.86e-10"
+    },
+    {
+      "section": "table1",
+      "outcome": "NRF9.2 (adapted scenario)",
+      "check": "Eta2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table1",
+      "outcome": "NRF9.2 (adapted scenario)",
+      "check": "Spearman rho",
+      "status": "PASS",
+      "detail": "diff=6.02e-10"
+    },
+    {
+      "section": "table1",
+      "outcome": "NRF9.2 (adapted scenario)",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.00761 range=[0.00761, 0.00761] published=0.00757"
+    },
+    {
+      "section": "table1",
+      "outcome": "NRF9.2 (adapted scenario)",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.00067 range=[0.00067, 0.00067] published=0.00082"
+    },
+    {
+      "section": "table1",
+      "outcome": "NRF9.2 (adapted scenario)",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table1",
+      "outcome": "Omega-6/omega-3",
+      "check": "median G1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table1",
+      "outcome": "Omega-6/omega-3",
+      "check": "median G2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table1",
+      "outcome": "Omega-6/omega-3",
+      "check": "median G3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table1",
+      "outcome": "Omega-6/omega-3",
+      "check": "median G4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table1",
+      "outcome": "Omega-6/omega-3",
+      "check": "median G5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table1",
+      "outcome": "Omega-6/omega-3",
+      "check": "KW H",
+      "status": "PASS",
+      "detail": "diff=1.15e-09"
+    },
+    {
+      "section": "table1",
+      "outcome": "Omega-6/omega-3",
+      "check": "Eta2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table1",
+      "outcome": "Omega-6/omega-3",
+      "check": "Spearman rho",
+      "status": "PASS",
+      "detail": "diff=4.74e-09"
+    },
+    {
+      "section": "table1",
+      "outcome": "Omega-6/omega-3",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.00077 range=[0.00077, 0.00077] published=0.00067"
+    },
+    {
+      "section": "table1",
+      "outcome": "Omega-6/omega-3",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=1e-05 range=[1e-05, 1e-05] published=3e-05"
+    },
+    {
+      "section": "table1",
+      "outcome": "Omega-6/omega-3",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "PA03",
+      "check": "median G1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "PA03",
+      "check": "median G2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "PA03",
+      "check": "median G3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "PA03",
+      "check": "median G4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "PA03",
+      "check": "median G5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "PA03",
+      "check": "KW H",
+      "status": "PASS",
+      "detail": "diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "PA03",
+      "check": "Eta2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "PA03",
+      "check": "Spearman rho",
+      "status": "PASS",
+      "detail": "diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "PA03",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=1e-05 range=[1e-05, 1e-05] published=2e-05"
+    },
+    {
+      "section": "table2",
+      "outcome": "PA03",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=1e-05 range=[1e-05, 1e-05] published=1e-05"
+    },
+    {
+      "section": "table2",
+      "outcome": "PA03",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "PA04",
+      "check": "median G1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "PA04",
+      "check": "median G2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "PA04",
+      "check": "median G3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "PA04",
+      "check": "median G4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "PA04",
+      "check": "median G5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "PA04",
+      "check": "KW H",
+      "status": "PASS",
+      "detail": "diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "PA04",
+      "check": "Eta2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "PA04",
+      "check": "Spearman rho",
+      "status": "PASS",
+      "detail": "diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "PA04",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=1e-05 range=[1e-05, 1e-05] published=1e-05"
+    },
+    {
+      "section": "table2",
+      "outcome": "PA04",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=1e-05 range=[1e-05, 1e-05] published=1e-05"
+    },
+    {
+      "section": "table2",
+      "outcome": "PA04",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "PA11",
+      "check": "median G1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "PA11",
+      "check": "median G2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "PA11",
+      "check": "median G3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "PA11",
+      "check": "median G4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "PA11",
+      "check": "median G5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "PA11",
+      "check": "KW H",
+      "status": "PASS",
+      "detail": "diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "PA11",
+      "check": "Eta2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "PA11",
+      "check": "Spearman rho",
+      "status": "PASS",
+      "detail": "diff=1.11e-16"
+    },
+    {
+      "section": "table2",
+      "outcome": "PA11",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.00039 range=[0.00038, 0.00041] published=0.00049"
+    },
+    {
+      "section": "table2",
+      "outcome": "PA11",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=2e-05 range=[1e-05, 2e-05] published=1e-05"
+    },
+    {
+      "section": "table2",
+      "outcome": "PA11",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA01",
+      "check": "median G1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA01",
+      "check": "median G2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA01",
+      "check": "median G3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA01",
+      "check": "median G4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA01",
+      "check": "median G5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA01",
+      "check": "KW H",
+      "status": "PASS",
+      "detail": "diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA01",
+      "check": "Eta2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA01",
+      "check": "Spearman rho",
+      "status": "PASS",
+      "detail": "diff=5.55e-17"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA01",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.01713 range=[0.0171, 0.01713] published=0.01676"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA01",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.00254 range=[0.00251, 0.00256] published=0.00291"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA01",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA02",
+      "check": "median G1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA02",
+      "check": "median G2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA02",
+      "check": "median G3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA02",
+      "check": "median G4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA02",
+      "check": "median G5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA02",
+      "check": "KW H",
+      "status": "PASS",
+      "detail": "diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA02",
+      "check": "Eta2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA02",
+      "check": "Spearman rho",
+      "status": "PASS",
+      "detail": "diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA02",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.12479 range=[0.12398, 0.12479] published=0.12626"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA02",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.01808 range=[0.01798, 0.01813] published=0.01847"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA02",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA03",
+      "check": "median G1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA03",
+      "check": "median G2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA03",
+      "check": "median G3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA03",
+      "check": "median G4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA03",
+      "check": "median G5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA03",
+      "check": "KW H",
+      "status": "PASS",
+      "detail": "diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA03",
+      "check": "Eta2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA03",
+      "check": "Spearman rho",
+      "status": "PASS",
+      "detail": "diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA03",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.00043 range=[0.00042, 0.00043] published=0.00058"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA03",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=5e-05 range=[4e-05, 5e-05] published=2e-05"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA03",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA04",
+      "check": "median G1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA04",
+      "check": "median G2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA04",
+      "check": "median G3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA04",
+      "check": "median G4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA04",
+      "check": "median G5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA04",
+      "check": "KW H",
+      "status": "PASS",
+      "detail": "diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA04",
+      "check": "Eta2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA04",
+      "check": "Spearman rho",
+      "status": "PASS",
+      "detail": "diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA04",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.00703 range=[0.00702, 0.00705] published=0.00709"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA04",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.00057 range=[0.00057, 0.00057] published=0.00055"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA04",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA05",
+      "check": "median G1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA05",
+      "check": "median G2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA05",
+      "check": "median G3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA05",
+      "check": "median G4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA05",
+      "check": "median G5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA05",
+      "check": "KW H",
+      "status": "PASS_TIE",
+      "detail": "published inside tie-variant range [20.3842558842, 20.4247503266]"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA05",
+      "check": "Eta2",
+      "status": "PASS_TIE",
+      "detail": "diff=1.29e-06 within tie headroom"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA05",
+      "check": "Spearman rho",
+      "status": "PASS_TIE",
+      "detail": "published inside tie-variant range [0.4473160701, 0.4482432713]"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA05",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.00021 range=[0.00021, 0.00021] published=0.00023"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA05",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=2e-05 range=[2e-05, 2e-05] published=2e-05"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA05",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA06",
+      "check": "median G1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA06",
+      "check": "median G2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA06",
+      "check": "median G3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA06",
+      "check": "median G4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA06",
+      "check": "median G5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA06",
+      "check": "KW H",
+      "status": "PASS_TIE",
+      "detail": "published inside tie-variant range [18.1197824654, 18.1575223490]"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA06",
+      "check": "Eta2",
+      "status": "PASS_TIE",
+      "detail": "diff=1.15e-06 within tie headroom"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA06",
+      "check": "Spearman rho",
+      "status": "PASS_TIE",
+      "detail": "published inside tie-variant range [0.4025307663, 0.4033907481]"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA06",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.00084 range=[0.00084, 0.00086] published=0.00091"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA06",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=7e-05 range=[7e-05, 7e-05] published=3e-05"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA06",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA07",
+      "check": "median G1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA07",
+      "check": "median G2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA07",
+      "check": "median G3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA07",
+      "check": "median G4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA07",
+      "check": "median G5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA07",
+      "check": "KW H",
+      "status": "PASS",
+      "detail": "diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA07",
+      "check": "Eta2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA07",
+      "check": "Spearman rho",
+      "status": "PASS",
+      "detail": "diff=5.55e-17"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA07",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.00157 range=[0.00157, 0.00161] published=0.00192"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA07",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.00013 range=[0.00013, 0.00013] published=0.00016"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA07",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA08",
+      "check": "median G1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA08",
+      "check": "median G2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA08",
+      "check": "median G3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA08",
+      "check": "median G4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA08",
+      "check": "median G5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA08",
+      "check": "KW H",
+      "status": "PASS",
+      "detail": "diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA08",
+      "check": "Eta2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA08",
+      "check": "Spearman rho",
+      "status": "PASS",
+      "detail": "diff=5.55e-17"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA08",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.00177 range=[0.00177, 0.0018] published=0.00188"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA08",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=3e-05 range=[3e-05, 4e-05] published=5e-05"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA08",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA09",
+      "check": "median G1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA09",
+      "check": "median G2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA09",
+      "check": "median G3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA09",
+      "check": "median G4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA09",
+      "check": "median G5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA09",
+      "check": "KW H",
+      "status": "PASS_TIE",
+      "detail": "published inside tie-variant range [12.7368860412, 12.7896584268]"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA09",
+      "check": "Eta2",
+      "status": "PASS_TIE",
+      "detail": "diff=1.41e-04 within tie headroom"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA09",
+      "check": "Spearman rho",
+      "status": "PASS_TIE",
+      "detail": "published inside tie-variant range [0.3387125346, 0.3396627276]"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA09",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.01037 range=[0.01037, 0.01048] published=0.01086"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA09",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.00064 range=[0.00063, 0.00065] published=0.0006"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA09",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA10",
+      "check": "median G1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA10",
+      "check": "median G2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA10",
+      "check": "median G3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA10",
+      "check": "median G4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA10",
+      "check": "median G5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA10",
+      "check": "KW H",
+      "status": "PASS_TIE",
+      "detail": "published inside tie-variant range [16.8389491021, 16.8778079581]"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA10",
+      "check": "Eta2",
+      "status": "PASS_TIE",
+      "detail": "diff=1.06e-06 within tie headroom"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA10",
+      "check": "Spearman rho",
+      "status": "PASS_TIE",
+      "detail": "published inside tie-variant range [0.3693981614, 0.3702792419]"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA10",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.00139 range=[0.00136, 0.00141] published=0.0016"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA10",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.00023 range=[0.00022, 0.00023] published=0.00022"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA10",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA11",
+      "check": "median G1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA11",
+      "check": "median G2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA11",
+      "check": "median G3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA11",
+      "check": "median G4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA11",
+      "check": "median G5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA11",
+      "check": "KW H",
+      "status": "PASS",
+      "detail": "diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA11",
+      "check": "Eta2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA11",
+      "check": "Spearman rho",
+      "status": "PASS",
+      "detail": "diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA11",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.13941 range=[0.13783, 0.14018] published=0.13956"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA11",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.01213 range=[0.01212, 0.01224] published=0.01275"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA11",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA12",
+      "check": "median G1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA12",
+      "check": "median G2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA12",
+      "check": "median G3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA12",
+      "check": "median G4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA12",
+      "check": "median G5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA12",
+      "check": "KW H",
+      "status": "PASS",
+      "detail": "diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA12",
+      "check": "Eta2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA12",
+      "check": "Spearman rho",
+      "status": "PASS",
+      "detail": "diff=1.11e-16"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA12",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.00332 range=[0.00331, 0.00333] published=0.00324"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA12",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.00019 range=[0.00019, 0.00019] published=0.0001"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA12",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA13",
+      "check": "median G1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA13",
+      "check": "median G2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA13",
+      "check": "median G3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA13",
+      "check": "median G4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA13",
+      "check": "median G5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA13",
+      "check": "KW H",
+      "status": "PASS",
+      "detail": "diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA13",
+      "check": "Eta2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA13",
+      "check": "Spearman rho",
+      "status": "PASS",
+      "detail": "diff=1.11e-16"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA13",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=1e-05 range=[1e-05, 1e-05] published=1e-05"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA13",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=1e-05 range=[1e-05, 1e-05] published=1e-05"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA13",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA14",
+      "check": "median G1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA14",
+      "check": "median G2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA14",
+      "check": "median G3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA14",
+      "check": "median G4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA14",
+      "check": "median G5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA14",
+      "check": "KW H",
+      "status": "PASS",
+      "detail": "diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA14",
+      "check": "Eta2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA14",
+      "check": "Spearman rho",
+      "status": "PASS",
+      "detail": "diff=5.55e-17"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA14",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=1e-05 range=[1e-05, 1e-05] published=2e-05"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA14",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=1e-05 range=[1e-05, 1e-05] published=1e-05"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA14",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA20",
+      "check": "median G1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA20",
+      "check": "median G2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA20",
+      "check": "median G3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA20",
+      "check": "median G4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA20",
+      "check": "median G5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA20",
+      "check": "KW H",
+      "status": "PASS",
+      "detail": "diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA20",
+      "check": "Eta2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "AA20",
+      "check": "Spearman rho",
+      "status": "PASS",
+      "detail": "diff=5.55e-17"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA20",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.00057 range=[0.00056, 0.00057] published=0.0007"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA20",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=3e-05 range=[3e-05, 3e-05] published=4e-05"
+    },
+    {
+      "section": "table2",
+      "outcome": "AA20",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "FA07",
+      "check": "median G1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "FA07",
+      "check": "median G2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "FA07",
+      "check": "median G3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "FA07",
+      "check": "median G4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "FA07",
+      "check": "median G5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "FA07",
+      "check": "KW H",
+      "status": "PASS",
+      "detail": "diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "FA07",
+      "check": "Eta2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "FA07",
+      "check": "Spearman rho",
+      "status": "PASS",
+      "detail": "diff=1.11e-16"
+    },
+    {
+      "section": "table2",
+      "outcome": "FA07",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=1e-05 range=[1e-05, 1e-05] published=1e-05"
+    },
+    {
+      "section": "table2",
+      "outcome": "FA07",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=1e-05 range=[1e-05, 1e-05] published=1e-05"
+    },
+    {
+      "section": "table2",
+      "outcome": "FA07",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "FA08",
+      "check": "median G1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "FA08",
+      "check": "median G2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "FA08",
+      "check": "median G3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "FA08",
+      "check": "median G4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "FA08",
+      "check": "median G5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "FA08",
+      "check": "KW H",
+      "status": "PASS",
+      "detail": "diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "FA08",
+      "check": "Eta2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "FA08",
+      "check": "Spearman rho",
+      "status": "PASS",
+      "detail": "diff=1.11e-16"
+    },
+    {
+      "section": "table2",
+      "outcome": "FA08",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=1e-05 range=[1e-05, 1e-05] published=1e-05"
+    },
+    {
+      "section": "table2",
+      "outcome": "FA08",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=1e-05 range=[1e-05, 1e-05] published=1e-05"
+    },
+    {
+      "section": "table2",
+      "outcome": "FA08",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "FA12",
+      "check": "median G1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "FA12",
+      "check": "median G2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "FA12",
+      "check": "median G3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "FA12",
+      "check": "median G4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "FA12",
+      "check": "median G5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "FA12",
+      "check": "KW H",
+      "status": "PASS",
+      "detail": "diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "FA12",
+      "check": "Eta2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "FA12",
+      "check": "Spearman rho",
+      "status": "PASS",
+      "detail": "diff=2.22e-16"
+    },
+    {
+      "section": "table2",
+      "outcome": "FA12",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=1e-05 range=[1e-05, 1e-05] published=1e-05"
+    },
+    {
+      "section": "table2",
+      "outcome": "FA12",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=1e-05 range=[1e-05, 1e-05] published=1e-05"
+    },
+    {
+      "section": "table2",
+      "outcome": "FA12",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "FA13",
+      "check": "median G1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "FA13",
+      "check": "median G2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "FA13",
+      "check": "median G3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "FA13",
+      "check": "median G4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "FA13",
+      "check": "median G5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "FA13",
+      "check": "KW H",
+      "status": "PASS",
+      "detail": "diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "FA13",
+      "check": "Eta2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "FA13",
+      "check": "Spearman rho",
+      "status": "PASS",
+      "detail": "diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "FA13",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.95388 range=[0.95388, 0.95645] published=0.95379"
+    },
+    {
+      "section": "table2",
+      "outcome": "FA13",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.67364 range=[0.6731, 0.67618] published=0.67484"
+    },
+    {
+      "section": "table2",
+      "outcome": "FA13",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "V02",
+      "check": "median G1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "V02",
+      "check": "median G2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "V02",
+      "check": "median G3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "V02",
+      "check": "median G4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "V02",
+      "check": "median G5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "V02",
+      "check": "KW H",
+      "status": "PASS_TIE",
+      "detail": "published inside tie-variant range [5.9393420628, 6.0936338490]"
+    },
+    {
+      "section": "table2",
+      "outcome": "V02",
+      "check": "Eta2",
+      "status": "PASS_TIE",
+      "detail": "diff=3.80e-07 within tie headroom"
+    },
+    {
+      "section": "table2",
+      "outcome": "V02",
+      "check": "Spearman rho",
+      "status": "PASS_TIE",
+      "detail": "published inside tie-variant range [-0.0305048942, -0.0292354319]"
+    },
+    {
+      "section": "table2",
+      "outcome": "V02",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.19756 range=[0.19713, 0.1996] published=0.19993"
+    },
+    {
+      "section": "table2",
+      "outcome": "V02",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.7702 range=[0.76975, 0.77171] published=0.7673"
+    },
+    {
+      "section": "table2",
+      "outcome": "V02",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "V03",
+      "check": "median G1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "V03",
+      "check": "median G2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "V03",
+      "check": "median G3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "V03",
+      "check": "median G4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "V03",
+      "check": "median G5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "V03",
+      "check": "KW H",
+      "status": "PASS_TIE",
+      "detail": "published inside tie-variant range [6.9077260414, 7.9055952680]"
+    },
+    {
+      "section": "table2",
+      "outcome": "V03",
+      "check": "Eta2",
+      "status": "PASS_TIE",
+      "detail": "diff=1.27e-03 within tie headroom"
+    },
+    {
+      "section": "table2",
+      "outcome": "V03",
+      "check": "Spearman rho",
+      "status": "PASS_TIE",
+      "detail": "published inside tie-variant range [0.2269000377, 0.2385418294]"
+    },
+    {
+      "section": "table2",
+      "outcome": "V03",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.11174 range=[0.10436, 0.11434] published=0.11701"
+    },
+    {
+      "section": "table2",
+      "outcome": "V03",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.01931 range=[0.01861, 0.0194] published=0.02144"
+    },
+    {
+      "section": "table2",
+      "outcome": "V03",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "V04",
+      "check": "median G1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "V04",
+      "check": "median G2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "V04",
+      "check": "median G3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "V04",
+      "check": "median G4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "V04",
+      "check": "median G5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "V04",
+      "check": "KW H",
+      "status": "PASS_TIE",
+      "detail": "published inside tie-variant range [3.4110607569, 5.2052685564]"
+    },
+    {
+      "section": "table2",
+      "outcome": "V04",
+      "check": "Eta2",
+      "status": "PASS_TIE",
+      "detail": "diff=5.48e-05 within tie headroom"
+    },
+    {
+      "section": "table2",
+      "outcome": "V04",
+      "check": "Spearman rho",
+      "status": "PASS_TIE",
+      "detail": "published inside tie-variant range [0.1181995781, 0.1374192132]"
+    },
+    {
+      "section": "table2",
+      "outcome": "V04",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.37104 range=[0.37104, 0.46344] published=0.37188"
+    },
+    {
+      "section": "table2",
+      "outcome": "V04",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.20869 range=[0.20275, 0.22404] published=0.2073"
+    },
+    {
+      "section": "table2",
+      "outcome": "V04",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "V05",
+      "check": "median G1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "V05",
+      "check": "median G2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "V05",
+      "check": "median G3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "V05",
+      "check": "median G4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "V05",
+      "check": "median G5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "V05",
+      "check": "KW H",
+      "status": "PASS_TIE",
+      "detail": "published inside tie-variant range [4.4145761719, 5.9248595555]"
+    },
+    {
+      "section": "table2",
+      "outcome": "V05",
+      "check": "Eta2",
+      "status": "PASS_TIE",
+      "detail": "diff=3.73e-05 within tie headroom"
+    },
+    {
+      "section": "table2",
+      "outcome": "V05",
+      "check": "Spearman rho",
+      "status": "PASS_TIE",
+      "detail": "published inside tie-variant range [0.1563817843, 0.1730680937]"
+    },
+    {
+      "section": "table2",
+      "outcome": "V05",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.27122 range=[0.26788, 0.30598] published=0.27172"
+    },
+    {
+      "section": "table2",
+      "outcome": "V05",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.10066 range=[0.09168, 0.11514] published=0.09977"
+    },
+    {
+      "section": "table2",
+      "outcome": "V05",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "V06",
+      "check": "median G1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "V06",
+      "check": "median G2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "V06",
+      "check": "median G3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "V06",
+      "check": "median G4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "V06",
+      "check": "median G5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "V06",
+      "check": "KW H",
+      "status": "PASS_TIE",
+      "detail": "published inside tie-variant range [3.4334214302, 4.8775652152]"
+    },
+    {
+      "section": "table2",
+      "outcome": "V06",
+      "check": "Eta2",
+      "status": "PASS_TIE",
+      "detail": "diff=1.48e-03 within tie headroom"
+    },
+    {
+      "section": "table2",
+      "outcome": "V06",
+      "check": "Spearman rho",
+      "status": "PASS_TIE",
+      "detail": "published inside tie-variant range [0.1315206628, 0.1534421861]"
+    },
+    {
+      "section": "table2",
+      "outcome": "V06",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.38507 range=[0.37016, 0.47058] published=0.40263"
+    },
+    {
+      "section": "table2",
+      "outcome": "V06",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.15905 range=[0.14814, 0.16608] published=0.15588"
+    },
+    {
+      "section": "table2",
+      "outcome": "V06",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "V07",
+      "check": "median G1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "V07",
+      "check": "median G2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "V07",
+      "check": "median G3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "V07",
+      "check": "median G4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "V07",
+      "check": "median G5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "V07",
+      "check": "KW H",
+      "status": "PASS_TIE",
+      "detail": "published inside tie-variant range [4.3709834098, 5.0667307446]"
+    },
+    {
+      "section": "table2",
+      "outcome": "V07",
+      "check": "Eta2",
+      "status": "PASS_TIE",
+      "detail": "diff=3.12e-04 within tie headroom"
+    },
+    {
+      "section": "table2",
+      "outcome": "V07",
+      "check": "Spearman rho",
+      "status": "PASS_TIE",
+      "detail": "published inside tie-variant range [0.1556186453, 0.1643431893]"
+    },
+    {
+      "section": "table2",
+      "outcome": "V07",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.31996 range=[0.29157, 0.31996] published=0.31521"
+    },
+    {
+      "section": "table2",
+      "outcome": "V07",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.11109 range=[0.10267, 0.11563] published=0.10967"
+    },
+    {
+      "section": "table2",
+      "outcome": "V07",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "V08",
+      "check": "median G1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "V08",
+      "check": "median G2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "V08",
+      "check": "median G3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "V08",
+      "check": "median G4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "V08",
+      "check": "median G5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "V08",
+      "check": "KW H",
+      "status": "PASS_TIE",
+      "detail": "published inside tie-variant range [4.4458591618, 6.0397935573]"
+    },
+    {
+      "section": "table2",
+      "outcome": "V08",
+      "check": "Eta2",
+      "status": "PASS_TIE",
+      "detail": "diff=7.10e-05 within tie headroom"
+    },
+    {
+      "section": "table2",
+      "outcome": "V08",
+      "check": "Spearman rho",
+      "status": "PASS_TIE",
+      "detail": "published inside tie-variant range [0.1596088583, 0.1769131735]"
+    },
+    {
+      "section": "table2",
+      "outcome": "V08",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.27261 range=[0.26693, 0.31966] published=0.27274"
+    },
+    {
+      "section": "table2",
+      "outcome": "V08",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.11036 range=[0.09324, 0.11169] published=0.10588"
+    },
+    {
+      "section": "table2",
+      "outcome": "V08",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "V10",
+      "check": "median G1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "V10",
+      "check": "median G2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "V10",
+      "check": "median G3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "V10",
+      "check": "median G4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "V10",
+      "check": "median G5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "V10",
+      "check": "KW H",
+      "status": "PASS",
+      "detail": "diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "V10",
+      "check": "Eta2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "V10",
+      "check": "Spearman rho",
+      "status": "PASS",
+      "detail": "diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "V10",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.26246 range=[0.26046, 0.26436] published=0.26301"
+    },
+    {
+      "section": "table2",
+      "outcome": "V10",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.95974 range=[0.95569, 0.95971] published=0.95937"
+    },
+    {
+      "section": "table2",
+      "outcome": "V10",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "V101",
+      "check": "median G1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "V101",
+      "check": "median G2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "V101",
+      "check": "median G3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "V101",
+      "check": "median G4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "V101",
+      "check": "median G5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "V101",
+      "check": "KW H",
+      "status": "PASS_TIE",
+      "detail": "published inside tie-variant range [5.2402172543, 5.3079981735]"
+    },
+    {
+      "section": "table2",
+      "outcome": "V101",
+      "check": "Eta2",
+      "status": "PASS_TIE",
+      "detail": "diff=3.33e-07 within tie headroom"
+    },
+    {
+      "section": "table2",
+      "outcome": "V101",
+      "check": "Spearman rho",
+      "status": "PASS_TIE",
+      "detail": "published inside tie-variant range [-0.0059172663, -0.0046750005]"
+    },
+    {
+      "section": "table2",
+      "outcome": "V101",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.26232 range=[0.26046, 0.26436] published=0.26301"
+    },
+    {
+      "section": "table2",
+      "outcome": "V101",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.95966 range=[0.95569, 0.95971] published=0.95937"
+    },
+    {
+      "section": "table2",
+      "outcome": "V101",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "V11",
+      "check": "median G1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "V11",
+      "check": "median G2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "V11",
+      "check": "median G3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "V11",
+      "check": "median G4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "V11",
+      "check": "median G5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "V11",
+      "check": "KW H",
+      "status": "PASS",
+      "detail": "diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "V11",
+      "check": "Eta2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "V11",
+      "check": "Spearman rho",
+      "status": "PASS",
+      "detail": "diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "V11",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.5734 range=[0.57184, 0.57509] published=0.57169"
+    },
+    {
+      "section": "table2",
+      "outcome": "V11",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.15043 range=[0.15014, 0.15085] published=0.15044"
+    },
+    {
+      "section": "table2",
+      "outcome": "V11",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "V111",
+      "check": "median G1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "V111",
+      "check": "median G2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "V111",
+      "check": "median G3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "V111",
+      "check": "median G4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "V111",
+      "check": "median G5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "V111",
+      "check": "KW H",
+      "status": "PASS",
+      "detail": "diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "V111",
+      "check": "Eta2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "V111",
+      "check": "Spearman rho",
+      "status": "PASS",
+      "detail": "diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "V111",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.57353 range=[0.57184, 0.57509] published=0.57181"
+    },
+    {
+      "section": "table2",
+      "outcome": "V111",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.15041 range=[0.15014, 0.15085] published=0.15031"
+    },
+    {
+      "section": "table2",
+      "outcome": "V111",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "V12",
+      "check": "median G1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "V12",
+      "check": "median G2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "V12",
+      "check": "median G3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "V12",
+      "check": "median G4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "V12",
+      "check": "median G5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "V12",
+      "check": "KW H",
+      "status": "PASS_TIE",
+      "detail": "published inside tie-variant range [11.6008993053, 11.6644466475]"
+    },
+    {
+      "section": "table2",
+      "outcome": "V12",
+      "check": "Eta2",
+      "status": "PASS_TIE",
+      "detail": "diff=7.35e-07 within tie headroom"
+    },
+    {
+      "section": "table2",
+      "outcome": "V12",
+      "check": "Spearman rho",
+      "status": "PASS_TIE",
+      "detail": "published inside tie-variant range [0.3140202022, 0.3154624034]"
+    },
+    {
+      "section": "table2",
+      "outcome": "V12",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.018 range=[0.01776, 0.01805] published=0.0181"
+    },
+    {
+      "section": "table2",
+      "outcome": "V12",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.00162 range=[0.0016, 0.00162] published=0.00152"
+    },
+    {
+      "section": "table2",
+      "outcome": "V12",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "M01",
+      "check": "median G1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "M01",
+      "check": "median G2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "M01",
+      "check": "median G3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "M01",
+      "check": "median G4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "M01",
+      "check": "median G5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "M01",
+      "check": "KW H",
+      "status": "PASS",
+      "detail": "diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "M01",
+      "check": "Eta2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "M01",
+      "check": "Spearman rho",
+      "status": "PASS",
+      "detail": "diff=5.55e-17"
+    },
+    {
+      "section": "table2",
+      "outcome": "M01",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.13475 range=[0.13418, 0.13498] published=0.13755"
+    },
+    {
+      "section": "table2",
+      "outcome": "M01",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.01893 range=[0.0189, 0.01901] published=0.01953"
+    },
+    {
+      "section": "table2",
+      "outcome": "M01",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "M02",
+      "check": "median G1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "M02",
+      "check": "median G2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "M02",
+      "check": "median G3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "M02",
+      "check": "median G4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "M02",
+      "check": "median G5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "M02",
+      "check": "KW H",
+      "status": "PASS",
+      "detail": "diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "M02",
+      "check": "Eta2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "M02",
+      "check": "Spearman rho",
+      "status": "PASS",
+      "detail": "diff=2.78e-17"
+    },
+    {
+      "section": "table2",
+      "outcome": "M02",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.13422 range=[0.13422, 0.13469] published=0.1369"
+    },
+    {
+      "section": "table2",
+      "outcome": "M02",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.01886 range=[0.0188, 0.0189] published=0.01957"
+    },
+    {
+      "section": "table2",
+      "outcome": "M02",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "M03",
+      "check": "median G1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "M03",
+      "check": "median G2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "M03",
+      "check": "median G3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "M03",
+      "check": "median G4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "M03",
+      "check": "median G5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "M03",
+      "check": "KW H",
+      "status": "PASS",
+      "detail": "diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "M03",
+      "check": "Eta2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "M03",
+      "check": "Spearman rho",
+      "status": "PASS",
+      "detail": "diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "M03",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.04766 range=[0.0476, 0.04794] published=0.04935"
+    },
+    {
+      "section": "table2",
+      "outcome": "M03",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.00406 range=[0.00405, 0.00411] published=0.0046"
+    },
+    {
+      "section": "table2",
+      "outcome": "M03",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "M05",
+      "check": "median G1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "M05",
+      "check": "median G2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "M05",
+      "check": "median G3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "M05",
+      "check": "median G4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "M05",
+      "check": "median G5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "M05",
+      "check": "KW H",
+      "status": "PASS",
+      "detail": "diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "M05",
+      "check": "Eta2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "M05",
+      "check": "Spearman rho",
+      "status": "PASS",
+      "detail": "diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "M05",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.03812 range=[0.03772, 0.03812] published=0.04019"
+    },
+    {
+      "section": "table2",
+      "outcome": "M05",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.00381 range=[0.00375, 0.00381] published=0.00408"
+    },
+    {
+      "section": "table2",
+      "outcome": "M05",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "M06",
+      "check": "median G1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "M06",
+      "check": "median G2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "M06",
+      "check": "median G3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "M06",
+      "check": "median G4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "M06",
+      "check": "median G5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "M06",
+      "check": "KW H",
+      "status": "PASS_TIE",
+      "detail": "published inside tie-variant range [15.6720602056, 15.7350429662]"
+    },
+    {
+      "section": "table2",
+      "outcome": "M06",
+      "check": "Eta2",
+      "status": "PASS_TIE",
+      "detail": "diff=9.92e-06 within tie headroom"
+    },
+    {
+      "section": "table2",
+      "outcome": "M06",
+      "check": "Spearman rho",
+      "status": "PASS_TIE",
+      "detail": "published inside tie-variant range [0.3912576417, 0.3929472717]"
+    },
+    {
+      "section": "table2",
+      "outcome": "M06",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.0025 range=[0.0025, 0.00257] published=0.00255"
+    },
+    {
+      "section": "table2",
+      "outcome": "M06",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=8e-05 range=[8e-05, 8e-05] published=7e-05"
+    },
+    {
+      "section": "table2",
+      "outcome": "M06",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "M09",
+      "check": "median G1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "M09",
+      "check": "median G2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "M09",
+      "check": "median G3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "M09",
+      "check": "median G4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "M09",
+      "check": "median G5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "M09",
+      "check": "KW H",
+      "status": "PASS",
+      "detail": "diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "M09",
+      "check": "Eta2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "M09",
+      "check": "Spearman rho",
+      "status": "PASS",
+      "detail": "diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "M09",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.34871 range=[0.34648, 0.35048] published=0.35116"
+    },
+    {
+      "section": "table2",
+      "outcome": "M09",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.07837 range=[0.0778, 0.07869] published=0.07833"
+    },
+    {
+      "section": "table2",
+      "outcome": "M09",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "M11",
+      "check": "median G1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "M11",
+      "check": "median G2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "M11",
+      "check": "median G3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "M11",
+      "check": "median G4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "M11",
+      "check": "median G5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "M11",
+      "check": "KW H",
+      "status": "PASS",
+      "detail": "diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "M11",
+      "check": "Eta2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "M11",
+      "check": "Spearman rho",
+      "status": "PASS",
+      "detail": "diff=5.55e-17"
+    },
+    {
+      "section": "table2",
+      "outcome": "M11",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.04052 range=[0.04039, 0.04068] published=0.04174"
+    },
+    {
+      "section": "table2",
+      "outcome": "M11",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.00279 range=[0.00278, 0.00282] published=0.00326"
+    },
+    {
+      "section": "table2",
+      "outcome": "M11",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "M12",
+      "check": "median G1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "M12",
+      "check": "median G2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "M12",
+      "check": "median G3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "M12",
+      "check": "median G4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "M12",
+      "check": "median G5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "M12",
+      "check": "KW H",
+      "status": "PASS",
+      "detail": "diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "M12",
+      "check": "Eta2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "M12",
+      "check": "Spearman rho",
+      "status": "PASS",
+      "detail": "diff=1.11e-16"
+    },
+    {
+      "section": "table2",
+      "outcome": "M12",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.00012 range=[0.00012, 0.00012] published=0.00014"
+    },
+    {
+      "section": "table2",
+      "outcome": "M12",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=1e-05 range=[1e-05, 1e-05] published=1e-05"
+    },
+    {
+      "section": "table2",
+      "outcome": "M12",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "EAA10",
+      "check": "median G1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "EAA10",
+      "check": "median G2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "EAA10",
+      "check": "median G3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "EAA10",
+      "check": "median G4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "EAA10",
+      "check": "median G5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "EAA10",
+      "check": "KW H",
+      "status": "PASS",
+      "detail": "diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "EAA10",
+      "check": "Eta2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "EAA10",
+      "check": "Spearman rho",
+      "status": "PASS",
+      "detail": "diff=1.11e-16"
+    },
+    {
+      "section": "table2",
+      "outcome": "EAA10",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.0014 range=[0.00137, 0.00141] published=0.00153"
+    },
+    {
+      "section": "table2",
+      "outcome": "EAA10",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.0001 range=[0.0001, 0.0001] published=0.0001"
+    },
+    {
+      "section": "table2",
+      "outcome": "EAA10",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "EPA_DHA",
+      "check": "median G1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "EPA_DHA",
+      "check": "median G2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "EPA_DHA",
+      "check": "median G3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "EPA_DHA",
+      "check": "median G4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "EPA_DHA",
+      "check": "median G5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "EPA_DHA",
+      "check": "KW H",
+      "status": "PASS",
+      "detail": "diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "EPA_DHA",
+      "check": "Eta2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "EPA_DHA",
+      "check": "Spearman rho",
+      "status": "PASS",
+      "detail": "diff=1.11e-16"
+    },
+    {
+      "section": "table2",
+      "outcome": "EPA_DHA",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=1e-05 range=[1e-05, 1e-05] published=1e-05"
+    },
+    {
+      "section": "table2",
+      "outcome": "EPA_DHA",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=1e-05 range=[1e-05, 1e-05] published=1e-05"
+    },
+    {
+      "section": "table2",
+      "outcome": "EPA_DHA",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "B_SUM",
+      "check": "median G1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "B_SUM",
+      "check": "median G2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "B_SUM",
+      "check": "median G3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "B_SUM",
+      "check": "median G4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "B_SUM",
+      "check": "median G5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "B_SUM",
+      "check": "KW H",
+      "status": "PASS",
+      "detail": "diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "B_SUM",
+      "check": "Eta2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "B_SUM",
+      "check": "Spearman rho",
+      "status": "PASS",
+      "detail": "diff=2.78e-17"
+    },
+    {
+      "section": "table2",
+      "outcome": "B_SUM",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.27956 range=[0.27945, 0.28014] published=0.28215"
+    },
+    {
+      "section": "table2",
+      "outcome": "B_SUM",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.07697 range=[0.07674, 0.07735] published=0.07743"
+    },
+    {
+      "section": "table2",
+      "outcome": "B_SUM",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "ADE_SUM",
+      "check": "median G1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "ADE_SUM",
+      "check": "median G2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "ADE_SUM",
+      "check": "median G3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "ADE_SUM",
+      "check": "median G4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "ADE_SUM",
+      "check": "median G5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "ADE_SUM",
+      "check": "KW H",
+      "status": "PASS",
+      "detail": "diff=0.00e+00"
+    },
+    {
+      "section": "table2",
+      "outcome": "ADE_SUM",
+      "check": "Eta2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "ADE_SUM",
+      "check": "Spearman rho",
+      "status": "PASS",
+      "detail": "diff=5.55e-17"
+    },
+    {
+      "section": "table2",
+      "outcome": "ADE_SUM",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.01917 range=[0.01913, 0.0193] published=0.01943"
+    },
+    {
+      "section": "table2",
+      "outcome": "ADE_SUM",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.00169 range=[0.00169, 0.00172] published=0.00161"
+    },
+    {
+      "section": "table2",
+      "outcome": "ADE_SUM",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "MACRO_SUM",
+      "check": "median G1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "MACRO_SUM",
+      "check": "median G2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "MACRO_SUM",
+      "check": "median G3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "MACRO_SUM",
+      "check": "median G4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "MACRO_SUM",
+      "check": "median G5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "MACRO_SUM",
+      "check": "KW H",
+      "status": "PASS_TIE",
+      "detail": "published inside tie-variant range [7.7157572404, 7.7459823196]"
+    },
+    {
+      "section": "table2",
+      "outcome": "MACRO_SUM",
+      "check": "Eta2",
+      "status": "PASS_TIE",
+      "detail": "diff=4.88e-07 within tie headroom"
+    },
+    {
+      "section": "table2",
+      "outcome": "MACRO_SUM",
+      "check": "Spearman rho",
+      "status": "PASS_TIE",
+      "detail": "published inside tie-variant range [0.2518806595, 0.2523435169]"
+    },
+    {
+      "section": "table2",
+      "outcome": "MACRO_SUM",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.09812 range=[0.09803, 0.09814] published=0.10056"
+    },
+    {
+      "section": "table2",
+      "outcome": "MACRO_SUM",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.0114 range=[0.01137, 0.01145] published=0.012"
+    },
+    {
+      "section": "table2",
+      "outcome": "MACRO_SUM",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "TRACE_SUM",
+      "check": "median G1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "TRACE_SUM",
+      "check": "median G2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "TRACE_SUM",
+      "check": "median G3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "TRACE_SUM",
+      "check": "median G4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "TRACE_SUM",
+      "check": "median G5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table2",
+      "outcome": "TRACE_SUM",
+      "check": "KW H",
+      "status": "PASS_TIE",
+      "detail": "published inside tie-variant range [13.0262845394, 13.0808810005]"
+    },
+    {
+      "section": "table2",
+      "outcome": "TRACE_SUM",
+      "check": "Eta2",
+      "status": "PASS_TIE",
+      "detail": "diff=8.25e-07 within tie headroom"
+    },
+    {
+      "section": "table2",
+      "outcome": "TRACE_SUM",
+      "check": "Spearman rho",
+      "status": "PASS_TIE",
+      "detail": "published inside tie-variant range [0.3505150637, 0.3514341548]"
+    },
+    {
+      "section": "table2",
+      "outcome": "TRACE_SUM",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.00875 range=[0.00874, 0.00883] published=0.0096"
+    },
+    {
+      "section": "table2",
+      "outcome": "TRACE_SUM",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.00038 range=[0.00035, 0.00038] published=0.00035"
+    },
+    {
+      "section": "table2",
+      "outcome": "TRACE_SUM",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "PROTEIN",
+      "check": "median G1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "PROTEIN",
+      "check": "median G2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "PROTEIN",
+      "check": "median G3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "PROTEIN",
+      "check": "median G4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "PROTEIN",
+      "check": "median G5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "PROTEIN",
+      "check": "KW H",
+      "status": "PASS",
+      "detail": "diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "PROTEIN",
+      "check": "Eta2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "PROTEIN",
+      "check": "Spearman rho",
+      "status": "PASS",
+      "detail": "diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "PROTEIN",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.09457 range=[0.09457, 0.09458] published=0.09591"
+    },
+    {
+      "section": "table3",
+      "outcome": "PROTEIN",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.01256 range=[0.01256, 0.01256] published=0.01198"
+    },
+    {
+      "section": "table3",
+      "outcome": "PROTEIN",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "LIPID",
+      "check": "median G1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "LIPID",
+      "check": "median G2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "LIPID",
+      "check": "median G3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "LIPID",
+      "check": "median G4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "LIPID",
+      "check": "median G5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "LIPID",
+      "check": "KW H",
+      "status": "PASS",
+      "detail": "diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "LIPID",
+      "check": "Eta2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "LIPID",
+      "check": "Spearman rho",
+      "status": "PASS",
+      "detail": "diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "LIPID",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.41139 range=[0.41139, 0.41139] published=0.41234"
+    },
+    {
+      "section": "table3",
+      "outcome": "LIPID",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.27124 range=[0.27124, 0.27124] published=0.27009"
+    },
+    {
+      "section": "table3",
+      "outcome": "LIPID",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "ARG",
+      "check": "median G1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "ARG",
+      "check": "median G2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "ARG",
+      "check": "median G3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "ARG",
+      "check": "median G4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "ARG",
+      "check": "median G5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "ARG",
+      "check": "KW H",
+      "status": "PASS",
+      "detail": "diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "ARG",
+      "check": "Eta2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "ARG",
+      "check": "Spearman rho",
+      "status": "PASS",
+      "detail": "diff=2.78e-17"
+    },
+    {
+      "section": "table3",
+      "outcome": "ARG",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.11251 range=[0.11244, 0.11251] published=0.11422"
+    },
+    {
+      "section": "table3",
+      "outcome": "ARG",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.03845 range=[0.03841, 0.03845] published=0.03816"
+    },
+    {
+      "section": "table3",
+      "outcome": "ARG",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "HIS",
+      "check": "median G1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "HIS",
+      "check": "median G2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "HIS",
+      "check": "median G3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "HIS",
+      "check": "median G4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "HIS",
+      "check": "median G5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "HIS",
+      "check": "KW H",
+      "status": "PASS",
+      "detail": "diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "HIS",
+      "check": "Eta2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "HIS",
+      "check": "Spearman rho",
+      "status": "PASS",
+      "detail": "diff=6.94e-18"
+    },
+    {
+      "section": "table3",
+      "outcome": "HIS",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.21683 range=[0.21674, 0.21688] published=0.21828"
+    },
+    {
+      "section": "table3",
+      "outcome": "HIS",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.79533 range=[0.79528, 0.79534] published=0.79648"
+    },
+    {
+      "section": "table3",
+      "outcome": "HIS",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "ILE",
+      "check": "median G1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "ILE",
+      "check": "median G2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "ILE",
+      "check": "median G3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "ILE",
+      "check": "median G4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "ILE",
+      "check": "median G5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "ILE",
+      "check": "KW H",
+      "status": "PASS",
+      "detail": "diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "ILE",
+      "check": "Eta2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "ILE",
+      "check": "Spearman rho",
+      "status": "PASS",
+      "detail": "diff=5.55e-17"
+    },
+    {
+      "section": "table3",
+      "outcome": "ILE",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.09472 range=[0.09469, 0.09482] published=0.09518"
+    },
+    {
+      "section": "table3",
+      "outcome": "ILE",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.00972 range=[0.00972, 0.00976] published=0.00944"
+    },
+    {
+      "section": "table3",
+      "outcome": "ILE",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "LEU",
+      "check": "median G1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "LEU",
+      "check": "median G2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "LEU",
+      "check": "median G3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "LEU",
+      "check": "median G4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "LEU",
+      "check": "median G5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "LEU",
+      "check": "KW H",
+      "status": "PASS",
+      "detail": "diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "LEU",
+      "check": "Eta2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "LEU",
+      "check": "Spearman rho",
+      "status": "PASS",
+      "detail": "diff=2.78e-17"
+    },
+    {
+      "section": "table3",
+      "outcome": "LEU",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.33358 range=[0.33358, 0.33361] published=0.33316"
+    },
+    {
+      "section": "table3",
+      "outcome": "LEU",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.08967 range=[0.08964, 0.08969] published=0.08716"
+    },
+    {
+      "section": "table3",
+      "outcome": "LEU",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "LYS",
+      "check": "median G1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "LYS",
+      "check": "median G2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "LYS",
+      "check": "median G3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "LYS",
+      "check": "median G4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "LYS",
+      "check": "median G5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "LYS",
+      "check": "KW H",
+      "status": "PASS",
+      "detail": "diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "LYS",
+      "check": "Eta2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "LYS",
+      "check": "Spearman rho",
+      "status": "PASS",
+      "detail": "diff=5.55e-17"
+    },
+    {
+      "section": "table3",
+      "outcome": "LYS",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.44765 range=[0.44748, 0.44778] published=0.44718"
+    },
+    {
+      "section": "table3",
+      "outcome": "LYS",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.08339 range=[0.08333, 0.08339] published=0.08237"
+    },
+    {
+      "section": "table3",
+      "outcome": "LYS",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "MET",
+      "check": "median G1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "MET",
+      "check": "median G2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "MET",
+      "check": "median G3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "MET",
+      "check": "median G4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "MET",
+      "check": "median G5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "MET",
+      "check": "KW H",
+      "status": "PASS",
+      "detail": "diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "MET",
+      "check": "Eta2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "MET",
+      "check": "Spearman rho",
+      "status": "PASS",
+      "detail": "diff=5.55e-17"
+    },
+    {
+      "section": "table3",
+      "outcome": "MET",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.04083 range=[0.04078, 0.04085] published=0.04167"
+    },
+    {
+      "section": "table3",
+      "outcome": "MET",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.01813 range=[0.01812, 0.01813] published=0.01749"
+    },
+    {
+      "section": "table3",
+      "outcome": "MET",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "PHE",
+      "check": "median G1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "PHE",
+      "check": "median G2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "PHE",
+      "check": "median G3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "PHE",
+      "check": "median G4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "PHE",
+      "check": "median G5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "PHE",
+      "check": "KW H",
+      "status": "PASS",
+      "detail": "diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "PHE",
+      "check": "Eta2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "PHE",
+      "check": "Spearman rho",
+      "status": "PASS",
+      "detail": "diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "PHE",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.03915 range=[0.03913, 0.03915] published=0.03964"
+    },
+    {
+      "section": "table3",
+      "outcome": "PHE",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.01241 range=[0.01241, 0.01241] published=0.01144"
+    },
+    {
+      "section": "table3",
+      "outcome": "PHE",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "THR",
+      "check": "median G1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "THR",
+      "check": "median G2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "THR",
+      "check": "median G3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "THR",
+      "check": "median G4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "THR",
+      "check": "median G5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "THR",
+      "check": "KW H",
+      "status": "PASS",
+      "detail": "diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "THR",
+      "check": "Eta2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "THR",
+      "check": "Spearman rho",
+      "status": "PASS",
+      "detail": "diff=2.78e-17"
+    },
+    {
+      "section": "table3",
+      "outcome": "THR",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.2182 range=[0.2182, 0.2183] published=0.21828"
+    },
+    {
+      "section": "table3",
+      "outcome": "THR",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.05427 range=[0.05427, 0.0543] published=0.05219"
+    },
+    {
+      "section": "table3",
+      "outcome": "THR",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "TRP",
+      "check": "median G1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "TRP",
+      "check": "median G2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "TRP",
+      "check": "median G3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "TRP",
+      "check": "median G4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "TRP",
+      "check": "median G5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "TRP",
+      "check": "KW H",
+      "status": "PASS",
+      "detail": "diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "TRP",
+      "check": "Eta2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "TRP",
+      "check": "Spearman rho",
+      "status": "PASS",
+      "detail": "diff=2.78e-17"
+    },
+    {
+      "section": "table3",
+      "outcome": "TRP",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.45313 range=[0.45306, 0.45313] published=0.45709"
+    },
+    {
+      "section": "table3",
+      "outcome": "TRP",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.13409 range=[0.13398, 0.13421] published=0.13336"
+    },
+    {
+      "section": "table3",
+      "outcome": "TRP",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "VAL",
+      "check": "median G1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "VAL",
+      "check": "median G2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "VAL",
+      "check": "median G3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "VAL",
+      "check": "median G4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "VAL",
+      "check": "median G5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "VAL",
+      "check": "KW H",
+      "status": "PASS",
+      "detail": "diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "VAL",
+      "check": "Eta2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "VAL",
+      "check": "Spearman rho",
+      "status": "PASS",
+      "detail": "diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "VAL",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.42844 range=[0.42836, 0.42844] published=0.43183"
+    },
+    {
+      "section": "table3",
+      "outcome": "VAL",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.20059 range=[0.20056, 0.20074] published=0.19928"
+    },
+    {
+      "section": "table3",
+      "outcome": "VAL",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "EPA",
+      "check": "median G1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "EPA",
+      "check": "median G2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "EPA",
+      "check": "median G3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "EPA",
+      "check": "median G4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "EPA",
+      "check": "median G5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "EPA",
+      "check": "KW H",
+      "status": "PASS",
+      "detail": "diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "EPA",
+      "check": "Eta2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "EPA",
+      "check": "Spearman rho",
+      "status": "PASS",
+      "detail": "diff=2.78e-17"
+    },
+    {
+      "section": "table3",
+      "outcome": "EPA",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.23231 range=[0.23221, 0.23231] published=0.22783"
+    },
+    {
+      "section": "table3",
+      "outcome": "EPA",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.12538 range=[0.12518, 0.1255] published=0.12348"
+    },
+    {
+      "section": "table3",
+      "outcome": "EPA",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "DHA",
+      "check": "median G1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "DHA",
+      "check": "median G2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "DHA",
+      "check": "median G3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "DHA",
+      "check": "median G4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "DHA",
+      "check": "median G5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "DHA",
+      "check": "KW H",
+      "status": "PASS",
+      "detail": "diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "DHA",
+      "check": "Eta2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "DHA",
+      "check": "Spearman rho",
+      "status": "PASS",
+      "detail": "diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "DHA",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.00092 range=[0.0009, 0.00092] published=0.00084"
+    },
+    {
+      "section": "table3",
+      "outcome": "DHA",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=7e-05 range=[7e-05, 7e-05] published=0.0001"
+    },
+    {
+      "section": "table3",
+      "outcome": "DHA",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "VIT_A_SRC",
+      "check": "median G1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "VIT_A_SRC",
+      "check": "median G2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "VIT_A_SRC",
+      "check": "median G3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "VIT_A_SRC",
+      "check": "median G4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "VIT_A_SRC",
+      "check": "median G5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "VIT_A_SRC",
+      "check": "KW H",
+      "status": "PASS",
+      "detail": "diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "VIT_A_SRC",
+      "check": "Eta2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "VIT_A_SRC",
+      "check": "Spearman rho",
+      "status": "PASS",
+      "detail": "diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "VIT_A_SRC",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=3e-05 range=[3e-05, 3e-05] published=9e-05"
+    },
+    {
+      "section": "table3",
+      "outcome": "VIT_A_SRC",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=1e-05 range=[1e-05, 1e-05] published=1e-05"
+    },
+    {
+      "section": "table3",
+      "outcome": "VIT_A_SRC",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "VIT_D",
+      "check": "median G1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "VIT_D",
+      "check": "median G2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "VIT_D",
+      "check": "median G3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "VIT_D",
+      "check": "median G4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "VIT_D",
+      "check": "median G5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "VIT_D",
+      "check": "KW H",
+      "status": "PASS",
+      "detail": "diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "VIT_D",
+      "check": "Eta2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "VIT_D",
+      "check": "Spearman rho",
+      "status": "PASS",
+      "detail": "diff=3.47e-18"
+    },
+    {
+      "section": "table3",
+      "outcome": "VIT_D",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.33647 range=[0.33428, 0.33887] published=0.33784"
+    },
+    {
+      "section": "table3",
+      "outcome": "VIT_D",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.82097 range=[0.82002, 0.82174] published=0.82002"
+    },
+    {
+      "section": "table3",
+      "outcome": "VIT_D",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "VIT_E",
+      "check": "median G1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "VIT_E",
+      "check": "median G2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "VIT_E",
+      "check": "median G3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "VIT_E",
+      "check": "median G4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "VIT_E",
+      "check": "median G5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "VIT_E",
+      "check": "KW H",
+      "status": "PASS",
+      "detail": "diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "VIT_E",
+      "check": "Eta2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "VIT_E",
+      "check": "Spearman rho",
+      "status": "PASS",
+      "detail": "diff=2.78e-17"
+    },
+    {
+      "section": "table3",
+      "outcome": "VIT_E",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.10289 range=[0.10162, 0.10292] published=0.10461"
+    },
+    {
+      "section": "table3",
+      "outcome": "VIT_E",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.14149 range=[0.14135, 0.14163] published=0.14355"
+    },
+    {
+      "section": "table3",
+      "outcome": "VIT_E",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "THIAMIN",
+      "check": "median G1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "THIAMIN",
+      "check": "median G2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "THIAMIN",
+      "check": "median G3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "THIAMIN",
+      "check": "median G4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "THIAMIN",
+      "check": "median G5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "THIAMIN",
+      "check": "KW H",
+      "status": "PASS_TIE",
+      "detail": "published inside tie-variant range [11.0404645369, 11.1638083628]"
+    },
+    {
+      "section": "table3",
+      "outcome": "THIAMIN",
+      "check": "Eta2",
+      "status": "PASS_TIE",
+      "detail": "diff=3.65e-06 within tie headroom"
+    },
+    {
+      "section": "table3",
+      "outcome": "THIAMIN",
+      "check": "Spearman rho",
+      "status": "PASS_TIE",
+      "detail": "published inside tie-variant range [-0.3006942844, -0.2996366233]"
+    },
+    {
+      "section": "table3",
+      "outcome": "THIAMIN",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.02274 range=[0.02241, 0.02301] published=0.02243"
+    },
+    {
+      "section": "table3",
+      "outcome": "THIAMIN",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.00321 range=[0.00317, 0.00322] published=0.00268"
+    },
+    {
+      "section": "table3",
+      "outcome": "THIAMIN",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "RIBOFLAVIN",
+      "check": "median G1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "RIBOFLAVIN",
+      "check": "median G2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "RIBOFLAVIN",
+      "check": "median G3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "RIBOFLAVIN",
+      "check": "median G4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "RIBOFLAVIN",
+      "check": "median G5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "RIBOFLAVIN",
+      "check": "KW H",
+      "status": "PASS_TIE",
+      "detail": "published inside tie-variant range [3.9479528332, 4.0248089665]"
+    },
+    {
+      "section": "table3",
+      "outcome": "RIBOFLAVIN",
+      "check": "Eta2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "RIBOFLAVIN",
+      "check": "Spearman rho",
+      "status": "PASS_TIE",
+      "detail": "published inside tie-variant range [-0.1576580762, -0.1567029636]"
+    },
+    {
+      "section": "table3",
+      "outcome": "RIBOFLAVIN",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.40981 range=[0.40738, 0.41345] published=0.41313"
+    },
+    {
+      "section": "table3",
+      "outcome": "RIBOFLAVIN",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.12267 range=[0.12227, 0.12254] published=0.12141"
+    },
+    {
+      "section": "table3",
+      "outcome": "RIBOFLAVIN",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "NIACIN",
+      "check": "median G1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "NIACIN",
+      "check": "median G2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "NIACIN",
+      "check": "median G3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "NIACIN",
+      "check": "median G4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "NIACIN",
+      "check": "median G5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "NIACIN",
+      "check": "KW H",
+      "status": "PASS_TIE",
+      "detail": "published inside tie-variant range [6.4878824359, 6.5600338824]"
+    },
+    {
+      "section": "table3",
+      "outcome": "NIACIN",
+      "check": "Eta2",
+      "status": "PASS_TIE",
+      "detail": "diff=1.29e-04 within tie headroom"
+    },
+    {
+      "section": "table3",
+      "outcome": "NIACIN",
+      "check": "Spearman rho",
+      "status": "PASS_TIE",
+      "detail": "published inside tie-variant range [0.2081419848, 0.2089423011]"
+    },
+    {
+      "section": "table3",
+      "outcome": "NIACIN",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.16051 range=[0.16051, 0.16196] published=0.16673"
+    },
+    {
+      "section": "table3",
+      "outcome": "NIACIN",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.03732 range=[0.0369, 0.03738] published=0.03976"
+    },
+    {
+      "section": "table3",
+      "outcome": "NIACIN",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "PANTOTHENATE",
+      "check": "median G1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "PANTOTHENATE",
+      "check": "median G2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "PANTOTHENATE",
+      "check": "median G3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "PANTOTHENATE",
+      "check": "median G4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "PANTOTHENATE",
+      "check": "median G5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "PANTOTHENATE",
+      "check": "KW H",
+      "status": "PASS_TIE",
+      "detail": "published inside tie-variant range [6.8245640303, 6.9344637283]"
+    },
+    {
+      "section": "table3",
+      "outcome": "PANTOTHENATE",
+      "check": "Eta2",
+      "status": "PASS_TIE",
+      "detail": "diff=1.25e-04 within tie headroom"
+    },
+    {
+      "section": "table3",
+      "outcome": "PANTOTHENATE",
+      "check": "Spearman rho",
+      "status": "PASS_TIE",
+      "detail": "published inside tie-variant range [-0.2295329381, -0.2281822129]"
+    },
+    {
+      "section": "table3",
+      "outcome": "PANTOTHENATE",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.14215 range=[0.14077, 0.14421] published=0.1416"
+    },
+    {
+      "section": "table3",
+      "outcome": "PANTOTHENATE",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.02314 range=[0.02315, 0.02333] published=0.02374"
+    },
+    {
+      "section": "table3",
+      "outcome": "PANTOTHENATE",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "VIT_B6",
+      "check": "median G1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "VIT_B6",
+      "check": "median G2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "VIT_B6",
+      "check": "median G3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "VIT_B6",
+      "check": "median G4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "VIT_B6",
+      "check": "median G5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "VIT_B6",
+      "check": "KW H",
+      "status": "PASS",
+      "detail": "diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "VIT_B6",
+      "check": "Eta2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "VIT_B6",
+      "check": "Spearman rho",
+      "status": "PASS",
+      "detail": "diff=1.11e-16"
+    },
+    {
+      "section": "table3",
+      "outcome": "VIT_B6",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.00023 range=[0.00022, 0.00023] published=0.00012"
+    },
+    {
+      "section": "table3",
+      "outcome": "VIT_B6",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=1e-05 range=[1e-05, 1e-05] published=1e-05"
+    },
+    {
+      "section": "table3",
+      "outcome": "VIT_B6",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "FOLATE",
+      "check": "median G1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "FOLATE",
+      "check": "median G2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "FOLATE",
+      "check": "median G3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "FOLATE",
+      "check": "median G4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "FOLATE",
+      "check": "median G5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "FOLATE",
+      "check": "KW H",
+      "status": "PASS",
+      "detail": "diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "FOLATE",
+      "check": "Eta2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "FOLATE",
+      "check": "Spearman rho",
+      "status": "PASS",
+      "detail": "diff=2.78e-17"
+    },
+    {
+      "section": "table3",
+      "outcome": "FOLATE",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.44814 range=[0.43426, 0.4503] published=0.45032"
+    },
+    {
+      "section": "table3",
+      "outcome": "FOLATE",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.13331 range=[0.12747, 0.13356] published=0.13393"
+    },
+    {
+      "section": "table3",
+      "outcome": "FOLATE",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "VIT_B12",
+      "check": "median G1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "VIT_B12",
+      "check": "median G2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "VIT_B12",
+      "check": "median G3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "VIT_B12",
+      "check": "median G4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "VIT_B12",
+      "check": "median G5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "VIT_B12",
+      "check": "KW H",
+      "status": "PASS_TIE",
+      "detail": "published inside tie-variant range [18.5281527993, 18.6480084990]"
+    },
+    {
+      "section": "table3",
+      "outcome": "VIT_B12",
+      "check": "Eta2",
+      "status": "PASS_TIE",
+      "detail": "diff=1.22e-04 within tie headroom"
+    },
+    {
+      "section": "table3",
+      "outcome": "VIT_B12",
+      "check": "Spearman rho",
+      "status": "PASS_TIE",
+      "detail": "published inside tie-variant range [-0.3819512755, -0.3810370596]"
+    },
+    {
+      "section": "table3",
+      "outcome": "VIT_B12",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.00047 range=[0.00046, 0.00047] published=0.00048"
+    },
+    {
+      "section": "table3",
+      "outcome": "VIT_B12",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.0001 range=[0.0001, 0.00011] published=0.00013"
+    },
+    {
+      "section": "table3",
+      "outcome": "VIT_B12",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "CALCIUM",
+      "check": "median G1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "CALCIUM",
+      "check": "median G2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "CALCIUM",
+      "check": "median G3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "CALCIUM",
+      "check": "median G4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "CALCIUM",
+      "check": "median G5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "CALCIUM",
+      "check": "KW H",
+      "status": "PASS",
+      "detail": "diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "CALCIUM",
+      "check": "Eta2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "CALCIUM",
+      "check": "Spearman rho",
+      "status": "PASS",
+      "detail": "diff=1.39e-17"
+    },
+    {
+      "section": "table3",
+      "outcome": "CALCIUM",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.17378 range=[0.17322, 0.17381] published=0.17344"
+    },
+    {
+      "section": "table3",
+      "outcome": "CALCIUM",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.31949 range=[0.31914, 0.31949] published=0.31984"
+    },
+    {
+      "section": "table3",
+      "outcome": "CALCIUM",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "PHOSPHORUS",
+      "check": "median G1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "PHOSPHORUS",
+      "check": "median G2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "PHOSPHORUS",
+      "check": "median G3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "PHOSPHORUS",
+      "check": "median G4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "PHOSPHORUS",
+      "check": "median G5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "PHOSPHORUS",
+      "check": "KW H",
+      "status": "PASS",
+      "detail": "diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "PHOSPHORUS",
+      "check": "Eta2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "PHOSPHORUS",
+      "check": "Spearman rho",
+      "status": "PASS",
+      "detail": "diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "PHOSPHORUS",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.87927 range=[0.87831, 0.88049] published=0.87992"
+    },
+    {
+      "section": "table3",
+      "outcome": "PHOSPHORUS",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.58407 range=[0.58361, 0.58476] published=0.57958"
+    },
+    {
+      "section": "table3",
+      "outcome": "PHOSPHORUS",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "SODIUM",
+      "check": "median G1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "SODIUM",
+      "check": "median G2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "SODIUM",
+      "check": "median G3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "SODIUM",
+      "check": "median G4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "SODIUM",
+      "check": "median G5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "SODIUM",
+      "check": "KW H",
+      "status": "PASS",
+      "detail": "diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "SODIUM",
+      "check": "Eta2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "SODIUM",
+      "check": "Spearman rho",
+      "status": "PASS",
+      "detail": "diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "SODIUM",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.32454 range=[0.32267, 0.32455] published=0.3215"
+    },
+    {
+      "section": "table3",
+      "outcome": "SODIUM",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.63076 range=[0.63017, 0.63121] published=0.63223"
+    },
+    {
+      "section": "table3",
+      "outcome": "SODIUM",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "POTASSIUM",
+      "check": "median G1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "POTASSIUM",
+      "check": "median G2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "POTASSIUM",
+      "check": "median G3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "POTASSIUM",
+      "check": "median G4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "POTASSIUM",
+      "check": "median G5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "POTASSIUM",
+      "check": "KW H",
+      "status": "PASS",
+      "detail": "diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "POTASSIUM",
+      "check": "Eta2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "POTASSIUM",
+      "check": "Spearman rho",
+      "status": "PASS",
+      "detail": "diff=6.94e-18"
+    },
+    {
+      "section": "table3",
+      "outcome": "POTASSIUM",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.97241 range=[0.97241, 0.97291] published=0.97329"
+    },
+    {
+      "section": "table3",
+      "outcome": "POTASSIUM",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.75178 range=[0.75176, 0.75213] published=0.75228"
+    },
+    {
+      "section": "table3",
+      "outcome": "POTASSIUM",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "MAGNESIUM",
+      "check": "median G1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "MAGNESIUM",
+      "check": "median G2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "MAGNESIUM",
+      "check": "median G3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "MAGNESIUM",
+      "check": "median G4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "MAGNESIUM",
+      "check": "median G5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "MAGNESIUM",
+      "check": "KW H",
+      "status": "PASS",
+      "detail": "diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "MAGNESIUM",
+      "check": "Eta2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "MAGNESIUM",
+      "check": "Spearman rho",
+      "status": "PASS",
+      "detail": "diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "MAGNESIUM",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.99228 range=[0.99197, 0.99248] published=0.99278"
+    },
+    {
+      "section": "table3",
+      "outcome": "MAGNESIUM",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.8886 range=[0.88864, 0.88905] published=0.88655"
+    },
+    {
+      "section": "table3",
+      "outcome": "MAGNESIUM",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "IRON",
+      "check": "median G1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "IRON",
+      "check": "median G2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "IRON",
+      "check": "median G3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "IRON",
+      "check": "median G4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "IRON",
+      "check": "median G5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "IRON",
+      "check": "KW H",
+      "status": "PASS_TIE",
+      "detail": "published inside tie-variant range [6.7412492512, 6.7707224611]"
+    },
+    {
+      "section": "table3",
+      "outcome": "IRON",
+      "check": "Eta2",
+      "status": "PASS_TIE",
+      "detail": "diff=4.44e-07 within tie headroom"
+    },
+    {
+      "section": "table3",
+      "outcome": "IRON",
+      "check": "Spearman rho",
+      "status": "PASS_TIE",
+      "detail": "published inside tie-variant range [-0.2455375382, -0.2451973642]"
+    },
+    {
+      "section": "table3",
+      "outcome": "IRON",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.14756 range=[0.14751, 0.14829] published=0.14974"
+    },
+    {
+      "section": "table3",
+      "outcome": "IRON",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.01458 range=[0.01458, 0.01466] published=0.01514"
+    },
+    {
+      "section": "table3",
+      "outcome": "IRON",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "ZINC",
+      "check": "median G1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "ZINC",
+      "check": "median G2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "ZINC",
+      "check": "median G3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "ZINC",
+      "check": "median G4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "ZINC",
+      "check": "median G5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "ZINC",
+      "check": "KW H",
+      "status": "PASS",
+      "detail": "diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "ZINC",
+      "check": "Eta2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "ZINC",
+      "check": "Spearman rho",
+      "status": "PASS",
+      "detail": "diff=1.11e-16"
+    },
+    {
+      "section": "table3",
+      "outcome": "ZINC",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=1e-05 range=[1e-05, 1e-05] published=1e-05"
+    },
+    {
+      "section": "table3",
+      "outcome": "ZINC",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=1e-05 range=[1e-05, 1e-05] published=1e-05"
+    },
+    {
+      "section": "table3",
+      "outcome": "ZINC",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "SELENIUM",
+      "check": "median G1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "SELENIUM",
+      "check": "median G2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "SELENIUM",
+      "check": "median G3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "SELENIUM",
+      "check": "median G4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "SELENIUM",
+      "check": "median G5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "SELENIUM",
+      "check": "KW H",
+      "status": "PASS",
+      "detail": "diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "SELENIUM",
+      "check": "Eta2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "SELENIUM",
+      "check": "Spearman rho",
+      "status": "PASS",
+      "detail": "diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "SELENIUM",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.95275 range=[0.95275, 0.95275] published=0.95135"
+    },
+    {
+      "section": "table3",
+      "outcome": "SELENIUM",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.72524 range=[0.72524, 0.72524] published=0.72266"
+    },
+    {
+      "section": "table3",
+      "outcome": "SELENIUM",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "EAA10_SUM",
+      "check": "median G1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "EAA10_SUM",
+      "check": "median G2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "EAA10_SUM",
+      "check": "median G3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "EAA10_SUM",
+      "check": "median G4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "EAA10_SUM",
+      "check": "median G5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "EAA10_SUM",
+      "check": "KW H",
+      "status": "PASS",
+      "detail": "diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "EAA10_SUM",
+      "check": "Eta2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "EAA10_SUM",
+      "check": "Spearman rho",
+      "status": "PASS",
+      "detail": "diff=2.78e-17"
+    },
+    {
+      "section": "table3",
+      "outcome": "EAA10_SUM",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.17489 range=[0.1748, 0.17493] published=0.1758"
+    },
+    {
+      "section": "table3",
+      "outcome": "EAA10_SUM",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.04681 range=[0.0468, 0.04682] published=0.04554"
+    },
+    {
+      "section": "table3",
+      "outcome": "EAA10_SUM",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "EPA_DHA",
+      "check": "median G1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "EPA_DHA",
+      "check": "median G2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "EPA_DHA",
+      "check": "median G3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "EPA_DHA",
+      "check": "median G4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "EPA_DHA",
+      "check": "median G5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "EPA_DHA",
+      "check": "KW H",
+      "status": "PASS",
+      "detail": "diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "EPA_DHA",
+      "check": "Eta2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "EPA_DHA",
+      "check": "Spearman rho",
+      "status": "PASS",
+      "detail": "diff=5.55e-17"
+    },
+    {
+      "section": "table3",
+      "outcome": "EPA_DHA",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.00844 range=[0.00844, 0.00847] published=0.00763"
+    },
+    {
+      "section": "table3",
+      "outcome": "EPA_DHA",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.00165 range=[0.00165, 0.00165] published=0.00171"
+    },
+    {
+      "section": "table3",
+      "outcome": "EPA_DHA",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "ADE_SUM",
+      "check": "median G1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "ADE_SUM",
+      "check": "median G2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "ADE_SUM",
+      "check": "median G3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "ADE_SUM",
+      "check": "median G4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "ADE_SUM",
+      "check": "median G5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "ADE_SUM",
+      "check": "KW H",
+      "status": "PASS",
+      "detail": "diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "ADE_SUM",
+      "check": "Eta2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "ADE_SUM",
+      "check": "Spearman rho",
+      "status": "PASS",
+      "detail": "diff=2.78e-17"
+    },
+    {
+      "section": "table3",
+      "outcome": "ADE_SUM",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.10735 range=[0.10735, 0.10735] published=0.10709"
+    },
+    {
+      "section": "table3",
+      "outcome": "ADE_SUM",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.16128 range=[0.16119, 0.16128] published=0.1617"
+    },
+    {
+      "section": "table3",
+      "outcome": "ADE_SUM",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "B_SUM",
+      "check": "median G1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "B_SUM",
+      "check": "median G2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "B_SUM",
+      "check": "median G3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "B_SUM",
+      "check": "median G4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "B_SUM",
+      "check": "median G5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "B_SUM",
+      "check": "KW H",
+      "status": "PASS",
+      "detail": "diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "B_SUM",
+      "check": "Eta2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "B_SUM",
+      "check": "Spearman rho",
+      "status": "PASS",
+      "detail": "diff=1.39e-17"
+    },
+    {
+      "section": "table3",
+      "outcome": "B_SUM",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.68496 range=[0.68489, 0.68533] published=0.68678"
+    },
+    {
+      "section": "table3",
+      "outcome": "B_SUM",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.24654 range=[0.24644, 0.24669] published=0.24434"
+    },
+    {
+      "section": "table3",
+      "outcome": "B_SUM",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "MACRO_SUM",
+      "check": "median G1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "MACRO_SUM",
+      "check": "median G2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "MACRO_SUM",
+      "check": "median G3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "MACRO_SUM",
+      "check": "median G4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "MACRO_SUM",
+      "check": "median G5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "MACRO_SUM",
+      "check": "KW H",
+      "status": "PASS",
+      "detail": "diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "MACRO_SUM",
+      "check": "Eta2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "MACRO_SUM",
+      "check": "Spearman rho",
+      "status": "PASS",
+      "detail": "diff=1.39e-17"
+    },
+    {
+      "section": "table3",
+      "outcome": "MACRO_SUM",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.91802 range=[0.91799, 0.91877] published=0.91845"
+    },
+    {
+      "section": "table3",
+      "outcome": "MACRO_SUM",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.56373 range=[0.56373, 0.56418] published=0.56282"
+    },
+    {
+      "section": "table3",
+      "outcome": "MACRO_SUM",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "TRACE_SUM",
+      "check": "median G1",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "TRACE_SUM",
+      "check": "median G2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "TRACE_SUM",
+      "check": "median G3",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "TRACE_SUM",
+      "check": "median G4",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "TRACE_SUM",
+      "check": "median G5",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "TRACE_SUM",
+      "check": "KW H",
+      "status": "PASS",
+      "detail": "diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "TRACE_SUM",
+      "check": "Eta2",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table3",
+      "outcome": "TRACE_SUM",
+      "check": "Spearman rho",
+      "status": "PASS",
+      "detail": "diff=0.00e+00"
+    },
+    {
+      "section": "table3",
+      "outcome": "TRACE_SUM",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.00046 range=[0.00046, 0.00046] published=0.00052"
+    },
+    {
+      "section": "table3",
+      "outcome": "TRACE_SUM",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=3e-05 range=[3e-05, 3e-05] published=1e-05"
+    },
+    {
+      "section": "table3",
+      "outcome": "TRACE_SUM",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table4",
+      "outcome": "Protein",
+      "check": "KW H",
+      "status": "PASS_RAW_CONVENTION",
+      "detail": "workbook records H without tie correction; raw variant reproduces exactly"
+    },
+    {
+      "section": "table4",
+      "outcome": "Protein",
+      "check": "Eta2",
+      "status": "PASS_RAW_CONVENTION",
+      "detail": "eta squared derived from uncorrected H"
+    },
+    {
+      "section": "table4",
+      "outcome": "Protein",
+      "check": "Spearman rho",
+      "status": "PASS",
+      "detail": "diff=0.00e+00"
+    },
+    {
+      "section": "table4",
+      "outcome": "Protein",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.09532 range=[0.09532, 0.09532] published=0.09549"
+    },
+    {
+      "section": "table4",
+      "outcome": "Protein",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.01262 range=[0.01261, 0.01262] published=0.01173"
+    },
+    {
+      "section": "table4",
+      "outcome": "Ten essential amino acids",
+      "check": "KW H",
+      "status": "PASS_RAW_CONVENTION",
+      "detail": "workbook records H without tie correction; raw variant reproduces exactly"
+    },
+    {
+      "section": "table4",
+      "outcome": "Ten essential amino acids",
+      "check": "Eta2",
+      "status": "PASS_RAW_CONVENTION",
+      "detail": "eta squared derived from uncorrected H"
+    },
+    {
+      "section": "table4",
+      "outcome": "Ten essential amino acids",
+      "check": "Spearman rho",
+      "status": "PASS",
+      "detail": "diff=2.78e-17"
+    },
+    {
+      "section": "table4",
+      "outcome": "Ten essential amino acids",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.17384 range=[0.17384, 0.17396] published=0.17587"
+    },
+    {
+      "section": "table4",
+      "outcome": "Ten essential amino acids",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.0457 range=[0.04564, 0.04571] published=0.04572"
+    },
+    {
+      "section": "table4",
+      "outcome": "Total lipid",
+      "check": "KW H",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table4",
+      "outcome": "Total lipid",
+      "check": "Eta2",
+      "status": "PASS_RAW_CONVENTION",
+      "detail": "eta squared derived from uncorrected H"
+    },
+    {
+      "section": "table4",
+      "outcome": "Total lipid",
+      "check": "Spearman rho",
+      "status": "PASS",
+      "detail": "diff=0.00e+00"
+    },
+    {
+      "section": "table4",
+      "outcome": "Total lipid",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.41301 range=[0.41301, 0.41301] published=0.41345"
+    },
+    {
+      "section": "table4",
+      "outcome": "Total lipid",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.27246 range=[0.27246, 0.27246] published=0.27318"
+    },
+    {
+      "section": "table4",
+      "outcome": "EPA + DHA",
+      "check": "KW H",
+      "status": "PASS_RAW_CONVENTION",
+      "detail": "workbook records H without tie correction; raw variant reproduces exactly"
+    },
+    {
+      "section": "table4",
+      "outcome": "EPA + DHA",
+      "check": "Eta2",
+      "status": "PASS_RAW_CONVENTION",
+      "detail": "eta squared derived from uncorrected H"
+    },
+    {
+      "section": "table4",
+      "outcome": "EPA + DHA",
+      "check": "Spearman rho",
+      "status": "PASS",
+      "detail": "diff=5.55e-17"
+    },
+    {
+      "section": "table4",
+      "outcome": "EPA + DHA",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.00815 range=[0.00815, 0.00817] published=0.00863"
+    },
+    {
+      "section": "table4",
+      "outcome": "EPA + DHA",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.00157 range=[0.00157, 0.00159] published=0.00162"
+    },
+    {
+      "section": "table4",
+      "outcome": "Vitamins A + D + E",
+      "check": "KW H",
+      "status": "PASS_RAW_CONVENTION",
+      "detail": "workbook records H without tie correction; raw variant reproduces exactly"
+    },
+    {
+      "section": "table4",
+      "outcome": "Vitamins A + D + E",
+      "check": "Eta2",
+      "status": "PASS_RAW_CONVENTION",
+      "detail": "eta squared derived from uncorrected H"
+    },
+    {
+      "section": "table4",
+      "outcome": "Vitamins A + D + E",
+      "check": "Spearman rho",
+      "status": "PASS",
+      "detail": "diff=2.78e-17"
+    },
+    {
+      "section": "table4",
+      "outcome": "Vitamins A + D + E",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.10563 range=[0.10554, 0.10563] published=0.10772"
+    },
+    {
+      "section": "table4",
+      "outcome": "Vitamins A + D + E",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.15946 range=[0.1594, 0.15946] published=0.15973"
+    },
+    {
+      "section": "table4",
+      "outcome": "B vitamins",
+      "check": "KW H",
+      "status": "PASS_RAW_CONVENTION",
+      "detail": "workbook records H without tie correction; raw variant reproduces exactly"
+    },
+    {
+      "section": "table4",
+      "outcome": "B vitamins",
+      "check": "Eta2",
+      "status": "PASS_RAW_CONVENTION",
+      "detail": "eta squared derived from uncorrected H"
+    },
+    {
+      "section": "table4",
+      "outcome": "B vitamins",
+      "check": "Spearman rho",
+      "status": "PASS",
+      "detail": "diff=1.39e-17"
+    },
+    {
+      "section": "table4",
+      "outcome": "B vitamins",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.68979 range=[0.68937, 0.68987] published=0.68511"
+    },
+    {
+      "section": "table4",
+      "outcome": "B vitamins",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.24359 range=[0.24349, 0.24379] published=0.2445"
+    },
+    {
+      "section": "table4",
+      "outcome": "Macrominerals",
+      "check": "KW H",
+      "status": "PASS_RAW_CONVENTION",
+      "detail": "workbook records H without tie correction; raw variant reproduces exactly"
+    },
+    {
+      "section": "table4",
+      "outcome": "Macrominerals",
+      "check": "Eta2",
+      "status": "PASS_RAW_CONVENTION",
+      "detail": "eta squared derived from uncorrected H"
+    },
+    {
+      "section": "table4",
+      "outcome": "Macrominerals",
+      "check": "Spearman rho",
+      "status": "PASS",
+      "detail": "diff=1.39e-17"
+    },
+    {
+      "section": "table4",
+      "outcome": "Macrominerals",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.91907 range=[0.91846, 0.91925] published=0.91755"
+    },
+    {
+      "section": "table4",
+      "outcome": "Macrominerals",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.56405 range=[0.56342, 0.5643] published=0.56269"
+    },
+    {
+      "section": "table4",
+      "outcome": "Trace elements",
+      "check": "KW H",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table4",
+      "outcome": "Trace elements",
+      "check": "Eta2",
+      "status": "PASS_RAW_CONVENTION",
+      "detail": "eta squared derived from uncorrected H"
+    },
+    {
+      "section": "table4",
+      "outcome": "Trace elements",
+      "check": "Spearman rho",
+      "status": "PASS",
+      "detail": "diff=0.00e+00"
+    },
+    {
+      "section": "table4",
+      "outcome": "Trace elements",
+      "check": "KW perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.00035 range=[0.00035, 0.00035] published=0.00048"
+    },
+    {
+      "section": "table4",
+      "outcome": "Trace elements",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=2e-05 range=[2e-05, 2e-05] published=2e-05"
+    },
+    {
+      "section": "table5",
+      "outcome": "Reference input|PROTEIN",
+      "check": "Spearman rho",
+      "status": "PASS",
+      "detail": "diff=5.55e-17"
+    },
+    {
+      "section": "table5",
+      "outcome": "Reference input|PROTEIN",
+      "check": "Theil-Sen slope",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table5",
+      "outcome": "Reference input|PROTEIN",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.01209 range=[0.01204, 0.01209] published=0.01173"
+    },
+    {
+      "section": "table5",
+      "outcome": "Reference input|PROTEIN",
+      "check": "CI low",
+      "status": "PASS_MC",
+      "detail": "ours=3.1097 published=3.1097 tol=4.9"
+    },
+    {
+      "section": "table5",
+      "outcome": "Reference input|PROTEIN",
+      "check": "CI high",
+      "status": "PASS_MC",
+      "detail": "ours=27.5992 published=27.5992 tol=4.9"
+    },
+    {
+      "section": "table5",
+      "outcome": "Reference input|PROTEIN",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table5",
+      "outcome": "Apparent recovery|PROTEIN",
+      "check": "Spearman rho",
+      "status": "PASS",
+      "detail": "diff=5.55e-17"
+    },
+    {
+      "section": "table5",
+      "outcome": "Apparent recovery|PROTEIN",
+      "check": "Theil-Sen slope",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table5",
+      "outcome": "Apparent recovery|PROTEIN",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.01223 range=[0.0122, 0.01223] published=0.01198"
+    },
+    {
+      "section": "table5",
+      "outcome": "Apparent recovery|PROTEIN",
+      "check": "CI low",
+      "status": "PASS_MC",
+      "detail": "ours=-0.0359691 published=-0.0359691 tol=0.00653"
+    },
+    {
+      "section": "table5",
+      "outcome": "Apparent recovery|PROTEIN",
+      "check": "CI high",
+      "status": "PASS_MC",
+      "detail": "ours=-0.00331398 published=-0.00331398 tol=0.00653"
+    },
+    {
+      "section": "table5",
+      "outcome": "Apparent recovery|PROTEIN",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table5",
+      "outcome": "Reference input|EAA10",
+      "check": "Spearman rho",
+      "status": "PASS",
+      "detail": "diff=3.61e-16"
+    },
+    {
+      "section": "table5",
+      "outcome": "Reference input|EAA10",
+      "check": "Theil-Sen slope",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table5",
+      "outcome": "Reference input|EAA10",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.04531 range=[0.04531, 0.04536] published=0.04572"
+    },
+    {
+      "section": "table5",
+      "outcome": "Reference input|EAA10",
+      "check": "CI low",
+      "status": "PASS_MC",
+      "detail": "ours=-0.67357 published=-0.67357 tol=1.73"
+    },
+    {
+      "section": "table5",
+      "outcome": "Reference input|EAA10",
+      "check": "CI high",
+      "status": "PASS_MC",
+      "detail": "ours=7.9632 published=7.9632 tol=1.73"
+    },
+    {
+      "section": "table5",
+      "outcome": "Reference input|EAA10",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table5",
+      "outcome": "Apparent recovery|EAA10",
+      "check": "Spearman rho",
+      "status": "PASS",
+      "detail": "diff=3.61e-16"
+    },
+    {
+      "section": "table5",
+      "outcome": "Apparent recovery|EAA10",
+      "check": "Theil-Sen slope",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table5",
+      "outcome": "Apparent recovery|EAA10",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.04609 range=[0.04609, 0.04614] published=0.04554"
+    },
+    {
+      "section": "table5",
+      "outcome": "Apparent recovery|EAA10",
+      "check": "CI low",
+      "status": "PASS_MC",
+      "detail": "ours=-0.0456916 published=-0.0456916 tol=0.0097"
+    },
+    {
+      "section": "table5",
+      "outcome": "Apparent recovery|EAA10",
+      "check": "CI high",
+      "status": "PASS_MC",
+      "detail": "ours=0.00283305 published=0.00283305 tol=0.0097"
+    },
+    {
+      "section": "table5",
+      "outcome": "Apparent recovery|EAA10",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table5",
+      "outcome": "Reference input|LIPID",
+      "check": "Spearman rho",
+      "status": "PASS",
+      "detail": "diff=4.44e-16"
+    },
+    {
+      "section": "table5",
+      "outcome": "Reference input|LIPID",
+      "check": "Theil-Sen slope",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table5",
+      "outcome": "Reference input|LIPID",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.27028 range=[0.27028, 0.27028] published=0.27318"
+    },
+    {
+      "section": "table5",
+      "outcome": "Reference input|LIPID",
+      "check": "CI low",
+      "status": "PASS_MC",
+      "detail": "ours=-3.23021 published=-3.23021 tol=3.31"
+    },
+    {
+      "section": "table5",
+      "outcome": "Reference input|LIPID",
+      "check": "CI high",
+      "status": "PASS_MC",
+      "detail": "ours=13.3383 published=13.3383 tol=3.31"
+    },
+    {
+      "section": "table5",
+      "outcome": "Reference input|LIPID",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table5",
+      "outcome": "Apparent recovery|LIPID",
+      "check": "Spearman rho",
+      "status": "PASS",
+      "detail": "diff=4.44e-16"
+    },
+    {
+      "section": "table5",
+      "outcome": "Apparent recovery|LIPID",
+      "check": "Theil-Sen slope",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table5",
+      "outcome": "Apparent recovery|LIPID",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.2741 range=[0.2741, 0.2741] published=0.27009"
+    },
+    {
+      "section": "table5",
+      "outcome": "Apparent recovery|LIPID",
+      "check": "CI low",
+      "status": "PASS_MC",
+      "detail": "ours=-0.0268132 published=-0.0268132 tol=0.00688"
+    },
+    {
+      "section": "table5",
+      "outcome": "Apparent recovery|LIPID",
+      "check": "CI high",
+      "status": "PASS_MC",
+      "detail": "ours=0.00757281 published=0.00757281 tol=0.00688"
+    },
+    {
+      "section": "table5",
+      "outcome": "Apparent recovery|LIPID",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table5",
+      "outcome": "Reference input|EPA_DHA",
+      "check": "Spearman rho",
+      "status": "PASS",
+      "detail": "diff=5.55e-16"
+    },
+    {
+      "section": "table5",
+      "outcome": "Reference input|EPA_DHA",
+      "check": "Theil-Sen slope",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table5",
+      "outcome": "Reference input|EPA_DHA",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.00158 range=[0.00158, 0.00159] published=0.00162"
+    },
+    {
+      "section": "table5",
+      "outcome": "Reference input|EPA_DHA",
+      "check": "CI low",
+      "status": "PASS_MC",
+      "detail": "ours=146.041 published=146.041 tol=170"
+    },
+    {
+      "section": "table5",
+      "outcome": "Reference input|EPA_DHA",
+      "check": "CI high",
+      "status": "PASS_MC",
+      "detail": "ours=997.772 published=997.772 tol=170"
+    },
+    {
+      "section": "table5",
+      "outcome": "Reference input|EPA_DHA",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table5",
+      "outcome": "Apparent recovery|EPA_DHA",
+      "check": "Spearman rho",
+      "status": "PASS",
+      "detail": "diff=5.55e-16"
+    },
+    {
+      "section": "table5",
+      "outcome": "Apparent recovery|EPA_DHA",
+      "check": "Theil-Sen slope",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table5",
+      "outcome": "Apparent recovery|EPA_DHA",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.00174 range=[0.00172, 0.00174] published=0.00171"
+    },
+    {
+      "section": "table5",
+      "outcome": "Apparent recovery|EPA_DHA",
+      "check": "CI low",
+      "status": "PASS_MC",
+      "detail": "ours=-0.173 published=-0.173 tol=0.028"
+    },
+    {
+      "section": "table5",
+      "outcome": "Apparent recovery|EPA_DHA",
+      "check": "CI high",
+      "status": "PASS_MC",
+      "detail": "ours=-0.0328382 published=-0.0328382 tol=0.028"
+    },
+    {
+      "section": "table5",
+      "outcome": "Apparent recovery|EPA_DHA",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table5",
+      "outcome": "Reference input|ADE",
+      "check": "Spearman rho",
+      "status": "PASS",
+      "detail": "diff=3.33e-16"
+    },
+    {
+      "section": "table5",
+      "outcome": "Reference input|ADE",
+      "check": "Theil-Sen slope",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table5",
+      "outcome": "Reference input|ADE",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.16112 range=[0.16109, 0.16112] published=0.15973"
+    },
+    {
+      "section": "table5",
+      "outcome": "Reference input|ADE",
+      "check": "CI low",
+      "status": "PASS_MC",
+      "detail": "ours=-2.60883 published=-2.60883 tol=3.59"
+    },
+    {
+      "section": "table5",
+      "outcome": "Reference input|ADE",
+      "check": "CI high",
+      "status": "PASS_MC",
+      "detail": "ours=15.354 published=15.354 tol=3.59"
+    },
+    {
+      "section": "table5",
+      "outcome": "Reference input|ADE",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table5",
+      "outcome": "Apparent recovery|ADE",
+      "check": "Spearman rho",
+      "status": "PASS",
+      "detail": "diff=3.33e-16"
+    },
+    {
+      "section": "table5",
+      "outcome": "Apparent recovery|ADE",
+      "check": "Theil-Sen slope",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table5",
+      "outcome": "Apparent recovery|ADE",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.15783 range=[0.15783, 0.15813] published=0.1617"
+    },
+    {
+      "section": "table5",
+      "outcome": "Apparent recovery|ADE",
+      "check": "CI low",
+      "status": "PASS_MC",
+      "detail": "ours=-0.00972413 published=-0.00972413 tol=0.00222"
+    },
+    {
+      "section": "table5",
+      "outcome": "Apparent recovery|ADE",
+      "check": "CI high",
+      "status": "PASS_MC",
+      "detail": "ours=0.00135244 published=0.00135244 tol=0.00222"
+    },
+    {
+      "section": "table5",
+      "outcome": "Apparent recovery|ADE",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table5",
+      "outcome": "Reference input|B_VITAMINS",
+      "check": "Spearman rho",
+      "status": "PASS",
+      "detail": "diff=3.19e-16"
+    },
+    {
+      "section": "table5",
+      "outcome": "Reference input|B_VITAMINS",
+      "check": "Theil-Sen slope",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table5",
+      "outcome": "Reference input|B_VITAMINS",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.24315 range=[0.2429, 0.24315] published=0.2445"
+    },
+    {
+      "section": "table5",
+      "outcome": "Reference input|B_VITAMINS",
+      "check": "CI low",
+      "status": "PASS_MC",
+      "detail": "ours=-3.65223 published=-3.65223 tol=0.951"
+    },
+    {
+      "section": "table5",
+      "outcome": "Reference input|B_VITAMINS",
+      "check": "CI high",
+      "status": "PASS_MC",
+      "detail": "ours=1.10076 published=1.10076 tol=0.951"
+    },
+    {
+      "section": "table5",
+      "outcome": "Reference input|B_VITAMINS",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table5",
+      "outcome": "Apparent recovery|B_VITAMINS",
+      "check": "Spearman rho",
+      "status": "PASS",
+      "detail": "diff=3.19e-16"
+    },
+    {
+      "section": "table5",
+      "outcome": "Apparent recovery|B_VITAMINS",
+      "check": "Theil-Sen slope",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table5",
+      "outcome": "Apparent recovery|B_VITAMINS",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.24762 range=[0.2474, 0.24829] published=0.24434"
+    },
+    {
+      "section": "table5",
+      "outcome": "Apparent recovery|B_VITAMINS",
+      "check": "CI low",
+      "status": "PASS_MC",
+      "detail": "ours=-0.0149574 published=-0.0149574 tol=0.0141"
+    },
+    {
+      "section": "table5",
+      "outcome": "Apparent recovery|B_VITAMINS",
+      "check": "CI high",
+      "status": "PASS_MC",
+      "detail": "ours=0.0554233 published=0.0554233 tol=0.0141"
+    },
+    {
+      "section": "table5",
+      "outcome": "Apparent recovery|B_VITAMINS",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table5",
+      "outcome": "Reference input|MACRO",
+      "check": "Spearman rho",
+      "status": "PASS",
+      "detail": "diff=2.08e-17"
+    },
+    {
+      "section": "table5",
+      "outcome": "Reference input|MACRO",
+      "check": "Theil-Sen slope",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table5",
+      "outcome": "Reference input|MACRO",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.56426 range=[0.56368, 0.56472] published=0.56269"
+    },
+    {
+      "section": "table5",
+      "outcome": "Reference input|MACRO",
+      "check": "CI low",
+      "status": "PASS_MC",
+      "detail": "ours=-1044.55 published=-1044.55 tol=336"
+    },
+    {
+      "section": "table5",
+      "outcome": "Reference input|MACRO",
+      "check": "CI high",
+      "status": "PASS_MC",
+      "detail": "ours=637.933 published=637.933 tol=336"
+    },
+    {
+      "section": "table5",
+      "outcome": "Reference input|MACRO",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table5",
+      "outcome": "Apparent recovery|MACRO",
+      "check": "Spearman rho",
+      "status": "PASS",
+      "detail": "diff=2.08e-17"
+    },
+    {
+      "section": "table5",
+      "outcome": "Apparent recovery|MACRO",
+      "check": "Theil-Sen slope",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table5",
+      "outcome": "Apparent recovery|MACRO",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=0.56431 range=[0.56367, 0.56443] published=0.56282"
+    },
+    {
+      "section": "table5",
+      "outcome": "Apparent recovery|MACRO",
+      "check": "CI low",
+      "status": "PASS_MC",
+      "detail": "ours=-0.00636149 published=-0.00636149 tol=0.0038"
+    },
+    {
+      "section": "table5",
+      "outcome": "Apparent recovery|MACRO",
+      "check": "CI high",
+      "status": "PASS_MC",
+      "detail": "ours=0.0126514 published=0.0126514 tol=0.0038"
+    },
+    {
+      "section": "table5",
+      "outcome": "Apparent recovery|MACRO",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table5",
+      "outcome": "Reference input|TRACE",
+      "check": "Spearman rho",
+      "status": "PASS",
+      "detail": "diff=0.00e+00"
+    },
+    {
+      "section": "table5",
+      "outcome": "Reference input|TRACE",
+      "check": "Theil-Sen slope",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table5",
+      "outcome": "Reference input|TRACE",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=2e-05 range=[2e-05, 2e-05] published=2e-05"
+    },
+    {
+      "section": "table5",
+      "outcome": "Reference input|TRACE",
+      "check": "CI low",
+      "status": "PASS_MC",
+      "detail": "ours=8.27406 published=8.27406 tol=3.67"
+    },
+    {
+      "section": "table5",
+      "outcome": "Reference input|TRACE",
+      "check": "CI high",
+      "status": "PASS_MC",
+      "detail": "ours=26.6249 published=26.6249 tol=3.67"
+    },
+    {
+      "section": "table5",
+      "outcome": "Reference input|TRACE",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table5",
+      "outcome": "Apparent recovery|TRACE",
+      "check": "Spearman rho",
+      "status": "PASS",
+      "detail": "diff=0.00e+00"
+    },
+    {
+      "section": "table5",
+      "outcome": "Apparent recovery|TRACE",
+      "check": "Theil-Sen slope",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "section": "table5",
+      "outcome": "Apparent recovery|TRACE",
+      "check": "Trend perm P",
+      "status": "PASS_MC",
+      "detail": "ours=2e-05 range=[2e-05, 2e-05] published=1e-05"
+    },
+    {
+      "section": "table5",
+      "outcome": "Apparent recovery|TRACE",
+      "check": "CI low",
+      "status": "PASS_MC",
+      "detail": "ours=-0.0129923 published=-0.0129923 tol=0.00159"
+    },
+    {
+      "section": "table5",
+      "outcome": "Apparent recovery|TRACE",
+      "check": "CI high",
+      "status": "PASS_MC",
+      "detail": "ours=-0.00503909 published=-0.00503909 tol=0.00159"
+    },
+    {
+      "section": "table5",
+      "outcome": "Apparent recovery|TRACE",
+      "check": "summary",
+      "status": "PASS",
+      "detail": ""
+    }
+  ]
+}

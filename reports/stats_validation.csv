@@ -1,0 +1,1204 @@
+section,outcome,check,status,detail
+table1,Protein (source-defined crude protein),median G1,PASS,
+table1,Protein (source-defined crude protein),median G2,PASS,
+table1,Protein (source-defined crude protein),median G3,PASS,
+table1,Protein (source-defined crude protein),median G4,PASS,
+table1,Protein (source-defined crude protein),median G5,PASS,
+table1,Protein (source-defined crude protein),KW H,PASS,diff=1.32e-09
+table1,Protein (source-defined crude protein),Eta2,PASS,
+table1,Protein (source-defined crude protein),Spearman rho,PASS,diff=3.91e-09
+table1,Protein (source-defined crude protein),KW perm P,PASS_MC,"ours=0.15344 range=[0.14959, 0.15816] published=0.1525"
+table1,Protein (source-defined crude protein),Trend perm P,PASS_MC,"ours=0.02603 range=[0.02352, 0.028] published=0.02463"
+table1,Protein (source-defined crude protein),summary,PASS,
+table1,EAA10 (10 listed amino acids including arginine),median G1,PASS,
+table1,EAA10 (10 listed amino acids including arginine),median G2,PASS,
+table1,EAA10 (10 listed amino acids including arginine),median G3,PASS,
+table1,EAA10 (10 listed amino acids including arginine),median G4,PASS,
+table1,EAA10 (10 listed amino acids including arginine),median G5,PASS,
+table1,EAA10 (10 listed amino acids including arginine),KW H,PASS,diff=2.55e-09
+table1,EAA10 (10 listed amino acids including arginine),Eta2,PASS,
+table1,EAA10 (10 listed amino acids including arginine),Spearman rho,PASS,diff=7.80e-10
+table1,EAA10 (10 listed amino acids including arginine),KW perm P,PASS_MC,"ours=0.17998 range=[0.17157, 0.17998] published=0.18033"
+table1,EAA10 (10 listed amino acids including arginine),Trend perm P,PASS_MC,"ours=0.23521 range=[0.23203, 0.23854] published=0.23626"
+table1,EAA10 (10 listed amino acids including arginine),summary,PASS,
+table1,Total lipid (source-defined crude lipid),median G1,PASS,
+table1,Total lipid (source-defined crude lipid),median G2,PASS,
+table1,Total lipid (source-defined crude lipid),median G3,PASS,
+table1,Total lipid (source-defined crude lipid),median G4,PASS,
+table1,Total lipid (source-defined crude lipid),median G5,PASS,
+table1,Total lipid (source-defined crude lipid),KW H,PASS,diff=2.30e-09
+table1,Total lipid (source-defined crude lipid),Eta2,PASS,
+table1,Total lipid (source-defined crude lipid),Spearman rho,PASS,diff=3.91e-09
+table1,Total lipid (source-defined crude lipid),KW perm P,PASS_MC,"ours=0.16379 range=[0.16379, 0.16477] published=0.16339"
+table1,Total lipid (source-defined crude lipid),Trend perm P,PASS_MC,"ours=0.0149 range=[0.0149, 0.01512] published=0.01541"
+table1,Total lipid (source-defined crude lipid),summary,PASS,
+table1,EPA+DHA,median G1,PASS,
+table1,EPA+DHA,median G2,PASS,
+table1,EPA+DHA,median G3,PASS,
+table1,EPA+DHA,median G4,PASS,
+table1,EPA+DHA,median G5,PASS,
+table1,EPA+DHA,KW H,PASS_TIE,"published inside tie-variant range [16.7005373653, 16.7921263154]"
+table1,EPA+DHA,Eta2,PASS_TIE,diff=3.66e-04 within tie headroom
+table1,EPA+DHA,Spearman rho,PASS_TIE,"published inside tie-variant range [0.4240254720, 0.4250456873]"
+table1,EPA+DHA,KW perm P,PASS_MC,"ours=0.00136 range=[0.00134, 0.00141] published=0.00138"
+table1,EPA+DHA,Trend perm P,PASS_MC,"ours=3e-05 range=[3e-05, 3e-05] published=1e-05"
+table1,EPA+DHA,summary,PASS,
+table1,Vitamins A+D+E,median G1,PASS,
+table1,Vitamins A+D+E,median G2,PASS,
+table1,Vitamins A+D+E,median G3,PASS,
+table1,Vitamins A+D+E,median G4,PASS,
+table1,Vitamins A+D+E,median G5,PASS,
+table1,Vitamins A+D+E,KW H,PASS_TIE,"published inside tie-variant range [2.7098488400, 2.7741879907]"
+table1,Vitamins A+D+E,Eta2,PASS,
+table1,Vitamins A+D+E,Spearman rho,PASS_TIE,"published inside tie-variant range [0.1354129792, 0.1365888211]"
+table1,Vitamins A+D+E,KW perm P,PASS_MC,"ours=0.60549 range=[0.60218, 0.60697] published=0.61094"
+table1,Vitamins A+D+E,Trend perm P,PASS_MC,"ours=0.17734 range=[0.17592, 0.17823] published=0.17978"
+table1,Vitamins A+D+E,summary,PASS,
+table1,B vitamins,median G1,PASS,
+table1,B vitamins,median G2,PASS,
+table1,B vitamins,median G3,PASS,
+table1,B vitamins,median G4,PASS,
+table1,B vitamins,median G5,PASS,
+table1,B vitamins,KW H,PASS_TIE,"published inside tie-variant range [7.7354953457, 9.7017405245]"
+table1,B vitamins,Eta2,PASS_TIE,diff=1.68e-06 within tie headroom
+table1,B vitamins,Spearman rho,PASS_TIE,"published inside tie-variant range [0.2705232391, 0.3009245509]"
+table1,B vitamins,KW perm P,PASS_MC,"ours=0.06623 range=[0.05528, 0.06623] published=0.0664"
+table1,B vitamins,Trend perm P,PASS_MC,"ours=0.0044 range=[0.00366, 0.00446] published=0.0045"
+table1,B vitamins,summary,PASS,
+table1,Macrominerals,median G1,PASS,
+table1,Macrominerals,median G2,PASS,
+table1,Macrominerals,median G3,PASS,
+table1,Macrominerals,median G4,PASS,
+table1,Macrominerals,median G5,PASS,
+table1,Macrominerals,KW H,PASS,diff=9.42e-10
+table1,Macrominerals,Eta2,PASS,
+table1,Macrominerals,Spearman rho,PASS,diff=2.79e-09
+table1,Macrominerals,KW perm P,PASS_MC,"ours=9e-05 range=[8e-05, 0.0001] published=6e-05"
+table1,Macrominerals,Trend perm P,PASS_MC,"ours=4e-05 range=[4e-05, 4e-05] published=2e-05"
+table1,Macrominerals,summary,PASS,
+table1,Trace elements,median G1,PASS,
+table1,Trace elements,median G2,PASS,
+table1,Trace elements,median G3,PASS,
+table1,Trace elements,median G4,PASS,
+table1,Trace elements,median G5,PASS,
+table1,Trace elements,KW H,PASS,diff=4.69e-09
+table1,Trace elements,Eta2,PASS,
+table1,Trace elements,Spearman rho,PASS,diff=1.31e-09
+table1,Trace elements,KW perm P,PASS_MC,"ours=8e-05 range=[8e-05, 8e-05] published=4e-05"
+table1,Trace elements,Trend perm P,PASS_MC,"ours=1e-05 range=[1e-05, 1e-05] published=1e-05"
+table1,Trace elements,summary,PASS,
+table1,Conditional eDIAAS (older child/adult),median G1,PASS,
+table1,Conditional eDIAAS (older child/adult),median G2,PASS,
+table1,Conditional eDIAAS (older child/adult),median G3,PASS,
+table1,Conditional eDIAAS (older child/adult),median G4,PASS,
+table1,Conditional eDIAAS (older child/adult),median G5,PASS,
+table1,Conditional eDIAAS (older child/adult),KW H,PASS_TIE,"published inside tie-variant range [0.2393412391, 0.4584223541]"
+table1,Conditional eDIAAS (older child/adult),Eta2,PASS,
+table1,Conditional eDIAAS (older child/adult),Spearman rho,PASS_TIE,"published inside tie-variant range [0.0393543665, 0.0491601569]"
+table1,Conditional eDIAAS (older child/adult),KW perm P,PASS_MC,"ours=0.98943 range=[0.98796, 0.9922] published=0.98908"
+table1,Conditional eDIAAS (older child/adult),Trend perm P,PASS_MC,"ours=0.66509 range=[0.66563, 0.68969] published=0.66435"
+table1,Conditional eDIAAS (older child/adult),summary,PASS,
+table1,NRF9.2 (adapted scenario),median G1,PASS,
+table1,NRF9.2 (adapted scenario),median G2,PASS,
+table1,NRF9.2 (adapted scenario),median G3,PASS,
+table1,NRF9.2 (adapted scenario),median G4,PASS,
+table1,NRF9.2 (adapted scenario),median G5,PASS,
+table1,NRF9.2 (adapted scenario),KW H,PASS,diff=9.86e-10
+table1,NRF9.2 (adapted scenario),Eta2,PASS,
+table1,NRF9.2 (adapted scenario),Spearman rho,PASS,diff=6.02e-10
+table1,NRF9.2 (adapted scenario),KW perm P,PASS_MC,"ours=0.00761 range=[0.00761, 0.00761] published=0.00757"
+table1,NRF9.2 (adapted scenario),Trend perm P,PASS_MC,"ours=0.00067 range=[0.00067, 0.00067] published=0.00082"
+table1,NRF9.2 (adapted scenario),summary,PASS,
+table1,Omega-6/omega-3,median G1,PASS,
+table1,Omega-6/omega-3,median G2,PASS,
+table1,Omega-6/omega-3,median G3,PASS,
+table1,Omega-6/omega-3,median G4,PASS,
+table1,Omega-6/omega-3,median G5,PASS,
+table1,Omega-6/omega-3,KW H,PASS,diff=1.15e-09
+table1,Omega-6/omega-3,Eta2,PASS,
+table1,Omega-6/omega-3,Spearman rho,PASS,diff=4.74e-09
+table1,Omega-6/omega-3,KW perm P,PASS_MC,"ours=0.00077 range=[0.00077, 0.00077] published=0.00067"
+table1,Omega-6/omega-3,Trend perm P,PASS_MC,"ours=1e-05 range=[1e-05, 1e-05] published=3e-05"
+table1,Omega-6/omega-3,summary,PASS,
+table2,PA03,median G1,PASS,
+table2,PA03,median G2,PASS,
+table2,PA03,median G3,PASS,
+table2,PA03,median G4,PASS,
+table2,PA03,median G5,PASS,
+table2,PA03,KW H,PASS,diff=0.00e+00
+table2,PA03,Eta2,PASS,
+table2,PA03,Spearman rho,PASS,diff=0.00e+00
+table2,PA03,KW perm P,PASS_MC,"ours=1e-05 range=[1e-05, 1e-05] published=2e-05"
+table2,PA03,Trend perm P,PASS_MC,"ours=1e-05 range=[1e-05, 1e-05] published=1e-05"
+table2,PA03,summary,PASS,
+table2,PA04,median G1,PASS,
+table2,PA04,median G2,PASS,
+table2,PA04,median G3,PASS,
+table2,PA04,median G4,PASS,
+table2,PA04,median G5,PASS,
+table2,PA04,KW H,PASS,diff=0.00e+00
+table2,PA04,Eta2,PASS,
+table2,PA04,Spearman rho,PASS,diff=0.00e+00
+table2,PA04,KW perm P,PASS_MC,"ours=1e-05 range=[1e-05, 1e-05] published=1e-05"
+table2,PA04,Trend perm P,PASS_MC,"ours=1e-05 range=[1e-05, 1e-05] published=1e-05"
+table2,PA04,summary,PASS,
+table2,PA11,median G1,PASS,
+table2,PA11,median G2,PASS,
+table2,PA11,median G3,PASS,
+table2,PA11,median G4,PASS,
+table2,PA11,median G5,PASS,
+table2,PA11,KW H,PASS,diff=0.00e+00
+table2,PA11,Eta2,PASS,
+table2,PA11,Spearman rho,PASS,diff=1.11e-16
+table2,PA11,KW perm P,PASS_MC,"ours=0.00039 range=[0.00038, 0.00041] published=0.00049"
+table2,PA11,Trend perm P,PASS_MC,"ours=2e-05 range=[1e-05, 2e-05] published=1e-05"
+table2,PA11,summary,PASS,
+table2,AA01,median G1,PASS,
+table2,AA01,median G2,PASS,
+table2,AA01,median G3,PASS,
+table2,AA01,median G4,PASS,
+table2,AA01,median G5,PASS,
+table2,AA01,KW H,PASS,diff=0.00e+00
+table2,AA01,Eta2,PASS,
+table2,AA01,Spearman rho,PASS,diff=5.55e-17
+table2,AA01,KW perm P,PASS_MC,"ours=0.01713 range=[0.0171, 0.01713] published=0.01676"
+table2,AA01,Trend perm P,PASS_MC,"ours=0.00254 range=[0.00251, 0.00256] published=0.00291"
+table2,AA01,summary,PASS,
+table2,AA02,median G1,PASS,
+table2,AA02,median G2,PASS,
+table2,AA02,median G3,PASS,
+table2,AA02,median G4,PASS,
+table2,AA02,median G5,PASS,
+table2,AA02,KW H,PASS,diff=0.00e+00
+table2,AA02,Eta2,PASS,
+table2,AA02,Spearman rho,PASS,diff=0.00e+00
+table2,AA02,KW perm P,PASS_MC,"ours=0.12479 range=[0.12398, 0.12479] published=0.12626"
+table2,AA02,Trend perm P,PASS_MC,"ours=0.01808 range=[0.01798, 0.01813] published=0.01847"
+table2,AA02,summary,PASS,
+table2,AA03,median G1,PASS,
+table2,AA03,median G2,PASS,
+table2,AA03,median G3,PASS,
+table2,AA03,median G4,PASS,
+table2,AA03,median G5,PASS,
+table2,AA03,KW H,PASS,diff=0.00e+00
+table2,AA03,Eta2,PASS,
+table2,AA03,Spearman rho,PASS,diff=0.00e+00
+table2,AA03,KW perm P,PASS_MC,"ours=0.00043 range=[0.00042, 0.00043] published=0.00058"
+table2,AA03,Trend perm P,PASS_MC,"ours=5e-05 range=[4e-05, 5e-05] published=2e-05"
+table2,AA03,summary,PASS,
+table2,AA04,median G1,PASS,
+table2,AA04,median G2,PASS,
+table2,AA04,median G3,PASS,
+table2,AA04,median G4,PASS,
+table2,AA04,median G5,PASS,
+table2,AA04,KW H,PASS,diff=0.00e+00
+table2,AA04,Eta2,PASS,
+table2,AA04,Spearman rho,PASS,diff=0.00e+00
+table2,AA04,KW perm P,PASS_MC,"ours=0.00703 range=[0.00702, 0.00705] published=0.00709"
+table2,AA04,Trend perm P,PASS_MC,"ours=0.00057 range=[0.00057, 0.00057] published=0.00055"
+table2,AA04,summary,PASS,
+table2,AA05,median G1,PASS,
+table2,AA05,median G2,PASS,
+table2,AA05,median G3,PASS,
+table2,AA05,median G4,PASS,
+table2,AA05,median G5,PASS,
+table2,AA05,KW H,PASS_TIE,"published inside tie-variant range [20.3842558842, 20.4247503266]"
+table2,AA05,Eta2,PASS_TIE,diff=1.29e-06 within tie headroom
+table2,AA05,Spearman rho,PASS_TIE,"published inside tie-variant range [0.4473160701, 0.4482432713]"
+table2,AA05,KW perm P,PASS_MC,"ours=0.00021 range=[0.00021, 0.00021] published=0.00023"
+table2,AA05,Trend perm P,PASS_MC,"ours=2e-05 range=[2e-05, 2e-05] published=2e-05"
+table2,AA05,summary,PASS,
+table2,AA06,median G1,PASS,
+table2,AA06,median G2,PASS,
+table2,AA06,median G3,PASS,
+table2,AA06,median G4,PASS,
+table2,AA06,median G5,PASS,
+table2,AA06,KW H,PASS_TIE,"published inside tie-variant range [18.1197824654, 18.1575223490]"
+table2,AA06,Eta2,PASS_TIE,diff=1.15e-06 within tie headroom
+table2,AA06,Spearman rho,PASS_TIE,"published inside tie-variant range [0.4025307663, 0.4033907481]"
+table2,AA06,KW perm P,PASS_MC,"ours=0.00084 range=[0.00084, 0.00086] published=0.00091"
+table2,AA06,Trend perm P,PASS_MC,"ours=7e-05 range=[7e-05, 7e-05] published=3e-05"
+table2,AA06,summary,PASS,
+table2,AA07,median G1,PASS,
+table2,AA07,median G2,PASS,
+table2,AA07,median G3,PASS,
+table2,AA07,median G4,PASS,
+table2,AA07,median G5,PASS,
+table2,AA07,KW H,PASS,diff=0.00e+00
+table2,AA07,Eta2,PASS,
+table2,AA07,Spearman rho,PASS,diff=5.55e-17
+table2,AA07,KW perm P,PASS_MC,"ours=0.00157 range=[0.00157, 0.00161] published=0.00192"
+table2,AA07,Trend perm P,PASS_MC,"ours=0.00013 range=[0.00013, 0.00013] published=0.00016"
+table2,AA07,summary,PASS,
+table2,AA08,median G1,PASS,
+table2,AA08,median G2,PASS,
+table2,AA08,median G3,PASS,
+table2,AA08,median G4,PASS,
+table2,AA08,median G5,PASS,
+table2,AA08,KW H,PASS,diff=0.00e+00
+table2,AA08,Eta2,PASS,
+table2,AA08,Spearman rho,PASS,diff=5.55e-17
+table2,AA08,KW perm P,PASS_MC,"ours=0.00177 range=[0.00177, 0.0018] published=0.00188"
+table2,AA08,Trend perm P,PASS_MC,"ours=3e-05 range=[3e-05, 4e-05] published=5e-05"
+table2,AA08,summary,PASS,
+table2,AA09,median G1,PASS,
+table2,AA09,median G2,PASS,
+table2,AA09,median G3,PASS,
+table2,AA09,median G4,PASS,
+table2,AA09,median G5,PASS,
+table2,AA09,KW H,PASS_TIE,"published inside tie-variant range [12.7368860412, 12.7896584268]"
+table2,AA09,Eta2,PASS_TIE,diff=1.41e-04 within tie headroom
+table2,AA09,Spearman rho,PASS_TIE,"published inside tie-variant range [0.3387125346, 0.3396627276]"
+table2,AA09,KW perm P,PASS_MC,"ours=0.01037 range=[0.01037, 0.01048] published=0.01086"
+table2,AA09,Trend perm P,PASS_MC,"ours=0.00064 range=[0.00063, 0.00065] published=0.0006"
+table2,AA09,summary,PASS,
+table2,AA10,median G1,PASS,
+table2,AA10,median G2,PASS,
+table2,AA10,median G3,PASS,
+table2,AA10,median G4,PASS,
+table2,AA10,median G5,PASS,
+table2,AA10,KW H,PASS_TIE,"published inside tie-variant range [16.8389491021, 16.8778079581]"
+table2,AA10,Eta2,PASS_TIE,diff=1.06e-06 within tie headroom
+table2,AA10,Spearman rho,PASS_TIE,"published inside tie-variant range [0.3693981614, 0.3702792419]"
+table2,AA10,KW perm P,PASS_MC,"ours=0.00139 range=[0.00136, 0.00141] published=0.0016"
+table2,AA10,Trend perm P,PASS_MC,"ours=0.00023 range=[0.00022, 0.00023] published=0.00022"
+table2,AA10,summary,PASS,
+table2,AA11,median G1,PASS,
+table2,AA11,median G2,PASS,
+table2,AA11,median G3,PASS,
+table2,AA11,median G4,PASS,
+table2,AA11,median G5,PASS,
+table2,AA11,KW H,PASS,diff=0.00e+00
+table2,AA11,Eta2,PASS,
+table2,AA11,Spearman rho,PASS,diff=0.00e+00
+table2,AA11,KW perm P,PASS_MC,"ours=0.13941 range=[0.13783, 0.14018] published=0.13956"
+table2,AA11,Trend perm P,PASS_MC,"ours=0.01213 range=[0.01212, 0.01224] published=0.01275"
+table2,AA11,summary,PASS,
+table2,AA12,median G1,PASS,
+table2,AA12,median G2,PASS,
+table2,AA12,median G3,PASS,
+table2,AA12,median G4,PASS,
+table2,AA12,median G5,PASS,
+table2,AA12,KW H,PASS,diff=0.00e+00
+table2,AA12,Eta2,PASS,
+table2,AA12,Spearman rho,PASS,diff=1.11e-16
+table2,AA12,KW perm P,PASS_MC,"ours=0.00332 range=[0.00331, 0.00333] published=0.00324"
+table2,AA12,Trend perm P,PASS_MC,"ours=0.00019 range=[0.00019, 0.00019] published=0.0001"
+table2,AA12,summary,PASS,
+table2,AA13,median G1,PASS,
+table2,AA13,median G2,PASS,
+table2,AA13,median G3,PASS,
+table2,AA13,median G4,PASS,
+table2,AA13,median G5,PASS,
+table2,AA13,KW H,PASS,diff=0.00e+00
+table2,AA13,Eta2,PASS,
+table2,AA13,Spearman rho,PASS,diff=1.11e-16
+table2,AA13,KW perm P,PASS_MC,"ours=1e-05 range=[1e-05, 1e-05] published=1e-05"
+table2,AA13,Trend perm P,PASS_MC,"ours=1e-05 range=[1e-05, 1e-05] published=1e-05"
+table2,AA13,summary,PASS,
+table2,AA14,median G1,PASS,
+table2,AA14,median G2,PASS,
+table2,AA14,median G3,PASS,
+table2,AA14,median G4,PASS,
+table2,AA14,median G5,PASS,
+table2,AA14,KW H,PASS,diff=0.00e+00
+table2,AA14,Eta2,PASS,
+table2,AA14,Spearman rho,PASS,diff=5.55e-17
+table2,AA14,KW perm P,PASS_MC,"ours=1e-05 range=[1e-05, 1e-05] published=2e-05"
+table2,AA14,Trend perm P,PASS_MC,"ours=1e-05 range=[1e-05, 1e-05] published=1e-05"
+table2,AA14,summary,PASS,
+table2,AA20,median G1,PASS,
+table2,AA20,median G2,PASS,
+table2,AA20,median G3,PASS,
+table2,AA20,median G4,PASS,
+table2,AA20,median G5,PASS,
+table2,AA20,KW H,PASS,diff=0.00e+00
+table2,AA20,Eta2,PASS,
+table2,AA20,Spearman rho,PASS,diff=5.55e-17
+table2,AA20,KW perm P,PASS_MC,"ours=0.00057 range=[0.00056, 0.00057] published=0.0007"
+table2,AA20,Trend perm P,PASS_MC,"ours=3e-05 range=[3e-05, 3e-05] published=4e-05"
+table2,AA20,summary,PASS,
+table2,FA07,median G1,PASS,
+table2,FA07,median G2,PASS,
+table2,FA07,median G3,PASS,
+table2,FA07,median G4,PASS,
+table2,FA07,median G5,PASS,
+table2,FA07,KW H,PASS,diff=0.00e+00
+table2,FA07,Eta2,PASS,
+table2,FA07,Spearman rho,PASS,diff=1.11e-16
+table2,FA07,KW perm P,PASS_MC,"ours=1e-05 range=[1e-05, 1e-05] published=1e-05"
+table2,FA07,Trend perm P,PASS_MC,"ours=1e-05 range=[1e-05, 1e-05] published=1e-05"
+table2,FA07,summary,PASS,
+table2,FA08,median G1,PASS,
+table2,FA08,median G2,PASS,
+table2,FA08,median G3,PASS,
+table2,FA08,median G4,PASS,
+table2,FA08,median G5,PASS,
+table2,FA08,KW H,PASS,diff=0.00e+00
+table2,FA08,Eta2,PASS,
+table2,FA08,Spearman rho,PASS,diff=1.11e-16
+table2,FA08,KW perm P,PASS_MC,"ours=1e-05 range=[1e-05, 1e-05] published=1e-05"
+table2,FA08,Trend perm P,PASS_MC,"ours=1e-05 range=[1e-05, 1e-05] published=1e-05"
+table2,FA08,summary,PASS,
+table2,FA12,median G1,PASS,
+table2,FA12,median G2,PASS,
+table2,FA12,median G3,PASS,
+table2,FA12,median G4,PASS,
+table2,FA12,median G5,PASS,
+table2,FA12,KW H,PASS,diff=0.00e+00
+table2,FA12,Eta2,PASS,
+table2,FA12,Spearman rho,PASS,diff=2.22e-16
+table2,FA12,KW perm P,PASS_MC,"ours=1e-05 range=[1e-05, 1e-05] published=1e-05"
+table2,FA12,Trend perm P,PASS_MC,"ours=1e-05 range=[1e-05, 1e-05] published=1e-05"
+table2,FA12,summary,PASS,
+table2,FA13,median G1,PASS,
+table2,FA13,median G2,PASS,
+table2,FA13,median G3,PASS,
+table2,FA13,median G4,PASS,
+table2,FA13,median G5,PASS,
+table2,FA13,KW H,PASS,diff=0.00e+00
+table2,FA13,Eta2,PASS,
+table2,FA13,Spearman rho,PASS,diff=0.00e+00
+table2,FA13,KW perm P,PASS_MC,"ours=0.95388 range=[0.95388, 0.95645] published=0.95379"
+table2,FA13,Trend perm P,PASS_MC,"ours=0.67364 range=[0.6731, 0.67618] published=0.67484"
+table2,FA13,summary,PASS,
+table2,V02,median G1,PASS,
+table2,V02,median G2,PASS,
+table2,V02,median G3,PASS,
+table2,V02,median G4,PASS,
+table2,V02,median G5,PASS,
+table2,V02,KW H,PASS_TIE,"published inside tie-variant range [5.9393420628, 6.0936338490]"
+table2,V02,Eta2,PASS_TIE,diff=3.80e-07 within tie headroom
+table2,V02,Spearman rho,PASS_TIE,"published inside tie-variant range [-0.0305048942, -0.0292354319]"
+table2,V02,KW perm P,PASS_MC,"ours=0.19756 range=[0.19713, 0.1996] published=0.19993"
+table2,V02,Trend perm P,PASS_MC,"ours=0.7702 range=[0.76975, 0.77171] published=0.7673"
+table2,V02,summary,PASS,
+table2,V03,median G1,PASS,
+table2,V03,median G2,PASS,
+table2,V03,median G3,PASS,
+table2,V03,median G4,PASS,
+table2,V03,median G5,PASS,
+table2,V03,KW H,PASS_TIE,"published inside tie-variant range [6.9077260414, 7.9055952680]"
+table2,V03,Eta2,PASS_TIE,diff=1.27e-03 within tie headroom
+table2,V03,Spearman rho,PASS_TIE,"published inside tie-variant range [0.2269000377, 0.2385418294]"
+table2,V03,KW perm P,PASS_MC,"ours=0.11174 range=[0.10436, 0.11434] published=0.11701"
+table2,V03,Trend perm P,PASS_MC,"ours=0.01931 range=[0.01861, 0.0194] published=0.02144"
+table2,V03,summary,PASS,
+table2,V04,median G1,PASS,
+table2,V04,median G2,PASS,
+table2,V04,median G3,PASS,
+table2,V04,median G4,PASS,
+table2,V04,median G5,PASS,
+table2,V04,KW H,PASS_TIE,"published inside tie-variant range [3.4110607569, 5.2052685564]"
+table2,V04,Eta2,PASS_TIE,diff=5.48e-05 within tie headroom
+table2,V04,Spearman rho,PASS_TIE,"published inside tie-variant range [0.1181995781, 0.1374192132]"
+table2,V04,KW perm P,PASS_MC,"ours=0.37104 range=[0.37104, 0.46344] published=0.37188"
+table2,V04,Trend perm P,PASS_MC,"ours=0.20869 range=[0.20275, 0.22404] published=0.2073"
+table2,V04,summary,PASS,
+table2,V05,median G1,PASS,
+table2,V05,median G2,PASS,
+table2,V05,median G3,PASS,
+table2,V05,median G4,PASS,
+table2,V05,median G5,PASS,
+table2,V05,KW H,PASS_TIE,"published inside tie-variant range [4.4145761719, 5.9248595555]"
+table2,V05,Eta2,PASS_TIE,diff=3.73e-05 within tie headroom
+table2,V05,Spearman rho,PASS_TIE,"published inside tie-variant range [0.1563817843, 0.1730680937]"
+table2,V05,KW perm P,PASS_MC,"ours=0.27122 range=[0.26788, 0.30598] published=0.27172"
+table2,V05,Trend perm P,PASS_MC,"ours=0.10066 range=[0.09168, 0.11514] published=0.09977"
+table2,V05,summary,PASS,
+table2,V06,median G1,PASS,
+table2,V06,median G2,PASS,
+table2,V06,median G3,PASS,
+table2,V06,median G4,PASS,
+table2,V06,median G5,PASS,
+table2,V06,KW H,PASS_TIE,"published inside tie-variant range [3.4334214302, 4.8775652152]"
+table2,V06,Eta2,PASS_TIE,diff=1.48e-03 within tie headroom
+table2,V06,Spearman rho,PASS_TIE,"published inside tie-variant range [0.1315206628, 0.1534421861]"
+table2,V06,KW perm P,PASS_MC,"ours=0.38507 range=[0.37016, 0.47058] published=0.40263"
+table2,V06,Trend perm P,PASS_MC,"ours=0.15905 range=[0.14814, 0.16608] published=0.15588"
+table2,V06,summary,PASS,
+table2,V07,median G1,PASS,
+table2,V07,median G2,PASS,
+table2,V07,median G3,PASS,
+table2,V07,median G4,PASS,
+table2,V07,median G5,PASS,
+table2,V07,KW H,PASS_TIE,"published inside tie-variant range [4.3709834098, 5.0667307446]"
+table2,V07,Eta2,PASS_TIE,diff=3.12e-04 within tie headroom
+table2,V07,Spearman rho,PASS_TIE,"published inside tie-variant range [0.1556186453, 0.1643431893]"
+table2,V07,KW perm P,PASS_MC,"ours=0.31996 range=[0.29157, 0.31996] published=0.31521"
+table2,V07,Trend perm P,PASS_MC,"ours=0.11109 range=[0.10267, 0.11563] published=0.10967"
+table2,V07,summary,PASS,
+table2,V08,median G1,PASS,
+table2,V08,median G2,PASS,
+table2,V08,median G3,PASS,
+table2,V08,median G4,PASS,
+table2,V08,median G5,PASS,
+table2,V08,KW H,PASS_TIE,"published inside tie-variant range [4.4458591618, 6.0397935573]"
+table2,V08,Eta2,PASS_TIE,diff=7.10e-05 within tie headroom
+table2,V08,Spearman rho,PASS_TIE,"published inside tie-variant range [0.1596088583, 0.1769131735]"
+table2,V08,KW perm P,PASS_MC,"ours=0.27261 range=[0.26693, 0.31966] published=0.27274"
+table2,V08,Trend perm P,PASS_MC,"ours=0.11036 range=[0.09324, 0.11169] published=0.10588"
+table2,V08,summary,PASS,
+table2,V10,median G1,PASS,
+table2,V10,median G2,PASS,
+table2,V10,median G3,PASS,
+table2,V10,median G4,PASS,
+table2,V10,median G5,PASS,
+table2,V10,KW H,PASS,diff=0.00e+00
+table2,V10,Eta2,PASS,
+table2,V10,Spearman rho,PASS,diff=0.00e+00
+table2,V10,KW perm P,PASS_MC,"ours=0.26246 range=[0.26046, 0.26436] published=0.26301"
+table2,V10,Trend perm P,PASS_MC,"ours=0.95974 range=[0.95569, 0.95971] published=0.95937"
+table2,V10,summary,PASS,
+table2,V101,median G1,PASS,
+table2,V101,median G2,PASS,
+table2,V101,median G3,PASS,
+table2,V101,median G4,PASS,
+table2,V101,median G5,PASS,
+table2,V101,KW H,PASS_TIE,"published inside tie-variant range [5.2402172543, 5.3079981735]"
+table2,V101,Eta2,PASS_TIE,diff=3.33e-07 within tie headroom
+table2,V101,Spearman rho,PASS_TIE,"published inside tie-variant range [-0.0059172663, -0.0046750005]"
+table2,V101,KW perm P,PASS_MC,"ours=0.26232 range=[0.26046, 0.26436] published=0.26301"
+table2,V101,Trend perm P,PASS_MC,"ours=0.95966 range=[0.95569, 0.95971] published=0.95937"
+table2,V101,summary,PASS,
+table2,V11,median G1,PASS,
+table2,V11,median G2,PASS,
+table2,V11,median G3,PASS,
+table2,V11,median G4,PASS,
+table2,V11,median G5,PASS,
+table2,V11,KW H,PASS,diff=0.00e+00
+table2,V11,Eta2,PASS,
+table2,V11,Spearman rho,PASS,diff=0.00e+00
+table2,V11,KW perm P,PASS_MC,"ours=0.5734 range=[0.57184, 0.57509] published=0.57169"
+table2,V11,Trend perm P,PASS_MC,"ours=0.15043 range=[0.15014, 0.15085] published=0.15044"
+table2,V11,summary,PASS,
+table2,V111,median G1,PASS,
+table2,V111,median G2,PASS,
+table2,V111,median G3,PASS,
+table2,V111,median G4,PASS,
+table2,V111,median G5,PASS,
+table2,V111,KW H,PASS,diff=0.00e+00
+table2,V111,Eta2,PASS,
+table2,V111,Spearman rho,PASS,diff=0.00e+00
+table2,V111,KW perm P,PASS_MC,"ours=0.57353 range=[0.57184, 0.57509] published=0.57181"
+table2,V111,Trend perm P,PASS_MC,"ours=0.15041 range=[0.15014, 0.15085] published=0.15031"
+table2,V111,summary,PASS,
+table2,V12,median G1,PASS,
+table2,V12,median G2,PASS,
+table2,V12,median G3,PASS,
+table2,V12,median G4,PASS,
+table2,V12,median G5,PASS,
+table2,V12,KW H,PASS_TIE,"published inside tie-variant range [11.6008993053, 11.6644466475]"
+table2,V12,Eta2,PASS_TIE,diff=7.35e-07 within tie headroom
+table2,V12,Spearman rho,PASS_TIE,"published inside tie-variant range [0.3140202022, 0.3154624034]"
+table2,V12,KW perm P,PASS_MC,"ours=0.018 range=[0.01776, 0.01805] published=0.0181"
+table2,V12,Trend perm P,PASS_MC,"ours=0.00162 range=[0.0016, 0.00162] published=0.00152"
+table2,V12,summary,PASS,
+table2,M01,median G1,PASS,
+table2,M01,median G2,PASS,
+table2,M01,median G3,PASS,
+table2,M01,median G4,PASS,
+table2,M01,median G5,PASS,
+table2,M01,KW H,PASS,diff=0.00e+00
+table2,M01,Eta2,PASS,
+table2,M01,Spearman rho,PASS,diff=5.55e-17
+table2,M01,KW perm P,PASS_MC,"ours=0.13475 range=[0.13418, 0.13498] published=0.13755"
+table2,M01,Trend perm P,PASS_MC,"ours=0.01893 range=[0.0189, 0.01901] published=0.01953"
+table2,M01,summary,PASS,
+table2,M02,median G1,PASS,
+table2,M02,median G2,PASS,
+table2,M02,median G3,PASS,
+table2,M02,median G4,PASS,
+table2,M02,median G5,PASS,
+table2,M02,KW H,PASS,diff=0.00e+00
+table2,M02,Eta2,PASS,
+table2,M02,Spearman rho,PASS,diff=2.78e-17
+table2,M02,KW perm P,PASS_MC,"ours=0.13422 range=[0.13422, 0.13469] published=0.1369"
+table2,M02,Trend perm P,PASS_MC,"ours=0.01886 range=[0.0188, 0.0189] published=0.01957"
+table2,M02,summary,PASS,
+table2,M03,median G1,PASS,
+table2,M03,median G2,PASS,
+table2,M03,median G3,PASS,
+table2,M03,median G4,PASS,
+table2,M03,median G5,PASS,
+table2,M03,KW H,PASS,diff=0.00e+00
+table2,M03,Eta2,PASS,
+table2,M03,Spearman rho,PASS,diff=0.00e+00
+table2,M03,KW perm P,PASS_MC,"ours=0.04766 range=[0.0476, 0.04794] published=0.04935"
+table2,M03,Trend perm P,PASS_MC,"ours=0.00406 range=[0.00405, 0.00411] published=0.0046"
+table2,M03,summary,PASS,
+table2,M05,median G1,PASS,
+table2,M05,median G2,PASS,
+table2,M05,median G3,PASS,
+table2,M05,median G4,PASS,
+table2,M05,median G5,PASS,
+table2,M05,KW H,PASS,diff=0.00e+00
+table2,M05,Eta2,PASS,
+table2,M05,Spearman rho,PASS,diff=0.00e+00
+table2,M05,KW perm P,PASS_MC,"ours=0.03812 range=[0.03772, 0.03812] published=0.04019"
+table2,M05,Trend perm P,PASS_MC,"ours=0.00381 range=[0.00375, 0.00381] published=0.00408"
+table2,M05,summary,PASS,
+table2,M06,median G1,PASS,
+table2,M06,median G2,PASS,
+table2,M06,median G3,PASS,
+table2,M06,median G4,PASS,
+table2,M06,median G5,PASS,
+table2,M06,KW H,PASS_TIE,"published inside tie-variant range [15.6720602056, 15.7350429662]"
+table2,M06,Eta2,PASS_TIE,diff=9.92e-06 within tie headroom
+table2,M06,Spearman rho,PASS_TIE,"published inside tie-variant range [0.3912576417, 0.3929472717]"
+table2,M06,KW perm P,PASS_MC,"ours=0.0025 range=[0.0025, 0.00257] published=0.00255"
+table2,M06,Trend perm P,PASS_MC,"ours=8e-05 range=[8e-05, 8e-05] published=7e-05"
+table2,M06,summary,PASS,
+table2,M09,median G1,PASS,
+table2,M09,median G2,PASS,
+table2,M09,median G3,PASS,
+table2,M09,median G4,PASS,
+table2,M09,median G5,PASS,
+table2,M09,KW H,PASS,diff=0.00e+00
+table2,M09,Eta2,PASS,
+table2,M09,Spearman rho,PASS,diff=0.00e+00
+table2,M09,KW perm P,PASS_MC,"ours=0.34871 range=[0.34648, 0.35048] published=0.35116"
+table2,M09,Trend perm P,PASS_MC,"ours=0.07837 range=[0.0778, 0.07869] published=0.07833"
+table2,M09,summary,PASS,
+table2,M11,median G1,PASS,
+table2,M11,median G2,PASS,
+table2,M11,median G3,PASS,
+table2,M11,median G4,PASS,
+table2,M11,median G5,PASS,
+table2,M11,KW H,PASS,diff=0.00e+00
+table2,M11,Eta2,PASS,
+table2,M11,Spearman rho,PASS,diff=5.55e-17
+table2,M11,KW perm P,PASS_MC,"ours=0.04052 range=[0.04039, 0.04068] published=0.04174"
+table2,M11,Trend perm P,PASS_MC,"ours=0.00279 range=[0.00278, 0.00282] published=0.00326"
+table2,M11,summary,PASS,
+table2,M12,median G1,PASS,
+table2,M12,median G2,PASS,
+table2,M12,median G3,PASS,
+table2,M12,median G4,PASS,
+table2,M12,median G5,PASS,
+table2,M12,KW H,PASS,diff=0.00e+00
+table2,M12,Eta2,PASS,
+table2,M12,Spearman rho,PASS,diff=1.11e-16
+table2,M12,KW perm P,PASS_MC,"ours=0.00012 range=[0.00012, 0.00012] published=0.00014"
+table2,M12,Trend perm P,PASS_MC,"ours=1e-05 range=[1e-05, 1e-05] published=1e-05"
+table2,M12,summary,PASS,
+table2,EAA10,median G1,PASS,
+table2,EAA10,median G2,PASS,
+table2,EAA10,median G3,PASS,
+table2,EAA10,median G4,PASS,
+table2,EAA10,median G5,PASS,
+table2,EAA10,KW H,PASS,diff=0.00e+00
+table2,EAA10,Eta2,PASS,
+table2,EAA10,Spearman rho,PASS,diff=1.11e-16
+table2,EAA10,KW perm P,PASS_MC,"ours=0.0014 range=[0.00137, 0.00141] published=0.00153"
+table2,EAA10,Trend perm P,PASS_MC,"ours=0.0001 range=[0.0001, 0.0001] published=0.0001"
+table2,EAA10,summary,PASS,
+table2,EPA_DHA,median G1,PASS,
+table2,EPA_DHA,median G2,PASS,
+table2,EPA_DHA,median G3,PASS,
+table2,EPA_DHA,median G4,PASS,
+table2,EPA_DHA,median G5,PASS,
+table2,EPA_DHA,KW H,PASS,diff=0.00e+00
+table2,EPA_DHA,Eta2,PASS,
+table2,EPA_DHA,Spearman rho,PASS,diff=1.11e-16
+table2,EPA_DHA,KW perm P,PASS_MC,"ours=1e-05 range=[1e-05, 1e-05] published=1e-05"
+table2,EPA_DHA,Trend perm P,PASS_MC,"ours=1e-05 range=[1e-05, 1e-05] published=1e-05"
+table2,EPA_DHA,summary,PASS,
+table2,B_SUM,median G1,PASS,
+table2,B_SUM,median G2,PASS,
+table2,B_SUM,median G3,PASS,
+table2,B_SUM,median G4,PASS,
+table2,B_SUM,median G5,PASS,
+table2,B_SUM,KW H,PASS,diff=0.00e+00
+table2,B_SUM,Eta2,PASS,
+table2,B_SUM,Spearman rho,PASS,diff=2.78e-17
+table2,B_SUM,KW perm P,PASS_MC,"ours=0.27956 range=[0.27945, 0.28014] published=0.28215"
+table2,B_SUM,Trend perm P,PASS_MC,"ours=0.07697 range=[0.07674, 0.07735] published=0.07743"
+table2,B_SUM,summary,PASS,
+table2,ADE_SUM,median G1,PASS,
+table2,ADE_SUM,median G2,PASS,
+table2,ADE_SUM,median G3,PASS,
+table2,ADE_SUM,median G4,PASS,
+table2,ADE_SUM,median G5,PASS,
+table2,ADE_SUM,KW H,PASS,diff=0.00e+00
+table2,ADE_SUM,Eta2,PASS,
+table2,ADE_SUM,Spearman rho,PASS,diff=5.55e-17
+table2,ADE_SUM,KW perm P,PASS_MC,"ours=0.01917 range=[0.01913, 0.0193] published=0.01943"
+table2,ADE_SUM,Trend perm P,PASS_MC,"ours=0.00169 range=[0.00169, 0.00172] published=0.00161"
+table2,ADE_SUM,summary,PASS,
+table2,MACRO_SUM,median G1,PASS,
+table2,MACRO_SUM,median G2,PASS,
+table2,MACRO_SUM,median G3,PASS,
+table2,MACRO_SUM,median G4,PASS,
+table2,MACRO_SUM,median G5,PASS,
+table2,MACRO_SUM,KW H,PASS_TIE,"published inside tie-variant range [7.7157572404, 7.7459823196]"
+table2,MACRO_SUM,Eta2,PASS_TIE,diff=4.88e-07 within tie headroom
+table2,MACRO_SUM,Spearman rho,PASS_TIE,"published inside tie-variant range [0.2518806595, 0.2523435169]"
+table2,MACRO_SUM,KW perm P,PASS_MC,"ours=0.09812 range=[0.09803, 0.09814] published=0.10056"
+table2,MACRO_SUM,Trend perm P,PASS_MC,"ours=0.0114 range=[0.01137, 0.01145] published=0.012"
+table2,MACRO_SUM,summary,PASS,
+table2,TRACE_SUM,median G1,PASS,
+table2,TRACE_SUM,median G2,PASS,
+table2,TRACE_SUM,median G3,PASS,
+table2,TRACE_SUM,median G4,PASS,
+table2,TRACE_SUM,median G5,PASS,
+table2,TRACE_SUM,KW H,PASS_TIE,"published inside tie-variant range [13.0262845394, 13.0808810005]"
+table2,TRACE_SUM,Eta2,PASS_TIE,diff=8.25e-07 within tie headroom
+table2,TRACE_SUM,Spearman rho,PASS_TIE,"published inside tie-variant range [0.3505150637, 0.3514341548]"
+table2,TRACE_SUM,KW perm P,PASS_MC,"ours=0.00875 range=[0.00874, 0.00883] published=0.0096"
+table2,TRACE_SUM,Trend perm P,PASS_MC,"ours=0.00038 range=[0.00035, 0.00038] published=0.00035"
+table2,TRACE_SUM,summary,PASS,
+table3,PROTEIN,median G1,PASS,
+table3,PROTEIN,median G2,PASS,
+table3,PROTEIN,median G3,PASS,
+table3,PROTEIN,median G4,PASS,
+table3,PROTEIN,median G5,PASS,
+table3,PROTEIN,KW H,PASS,diff=0.00e+00
+table3,PROTEIN,Eta2,PASS,
+table3,PROTEIN,Spearman rho,PASS,diff=0.00e+00
+table3,PROTEIN,KW perm P,PASS_MC,"ours=0.09457 range=[0.09457, 0.09458] published=0.09591"
+table3,PROTEIN,Trend perm P,PASS_MC,"ours=0.01256 range=[0.01256, 0.01256] published=0.01198"
+table3,PROTEIN,summary,PASS,
+table3,LIPID,median G1,PASS,
+table3,LIPID,median G2,PASS,
+table3,LIPID,median G3,PASS,
+table3,LIPID,median G4,PASS,
+table3,LIPID,median G5,PASS,
+table3,LIPID,KW H,PASS,diff=0.00e+00
+table3,LIPID,Eta2,PASS,
+table3,LIPID,Spearman rho,PASS,diff=0.00e+00
+table3,LIPID,KW perm P,PASS_MC,"ours=0.41139 range=[0.41139, 0.41139] published=0.41234"
+table3,LIPID,Trend perm P,PASS_MC,"ours=0.27124 range=[0.27124, 0.27124] published=0.27009"
+table3,LIPID,summary,PASS,
+table3,ARG,median G1,PASS,
+table3,ARG,median G2,PASS,
+table3,ARG,median G3,PASS,
+table3,ARG,median G4,PASS,
+table3,ARG,median G5,PASS,
+table3,ARG,KW H,PASS,diff=0.00e+00
+table3,ARG,Eta2,PASS,
+table3,ARG,Spearman rho,PASS,diff=2.78e-17
+table3,ARG,KW perm P,PASS_MC,"ours=0.11251 range=[0.11244, 0.11251] published=0.11422"
+table3,ARG,Trend perm P,PASS_MC,"ours=0.03845 range=[0.03841, 0.03845] published=0.03816"
+table3,ARG,summary,PASS,
+table3,HIS,median G1,PASS,
+table3,HIS,median G2,PASS,
+table3,HIS,median G3,PASS,
+table3,HIS,median G4,PASS,
+table3,HIS,median G5,PASS,
+table3,HIS,KW H,PASS,diff=0.00e+00
+table3,HIS,Eta2,PASS,
+table3,HIS,Spearman rho,PASS,diff=6.94e-18
+table3,HIS,KW perm P,PASS_MC,"ours=0.21683 range=[0.21674, 0.21688] published=0.21828"
+table3,HIS,Trend perm P,PASS_MC,"ours=0.79533 range=[0.79528, 0.79534] published=0.79648"
+table3,HIS,summary,PASS,
+table3,ILE,median G1,PASS,
+table3,ILE,median G2,PASS,
+table3,ILE,median G3,PASS,
+table3,ILE,median G4,PASS,
+table3,ILE,median G5,PASS,
+table3,ILE,KW H,PASS,diff=0.00e+00
+table3,ILE,Eta2,PASS,
+table3,ILE,Spearman rho,PASS,diff=5.55e-17
+table3,ILE,KW perm P,PASS_MC,"ours=0.09472 range=[0.09469, 0.09482] published=0.09518"
+table3,ILE,Trend perm P,PASS_MC,"ours=0.00972 range=[0.00972, 0.00976] published=0.00944"
+table3,ILE,summary,PASS,
+table3,LEU,median G1,PASS,
+table3,LEU,median G2,PASS,
+table3,LEU,median G3,PASS,
+table3,LEU,median G4,PASS,
+table3,LEU,median G5,PASS,
+table3,LEU,KW H,PASS,diff=0.00e+00
+table3,LEU,Eta2,PASS,
+table3,LEU,Spearman rho,PASS,diff=2.78e-17
+table3,LEU,KW perm P,PASS_MC,"ours=0.33358 range=[0.33358, 0.33361] published=0.33316"
+table3,LEU,Trend perm P,PASS_MC,"ours=0.08967 range=[0.08964, 0.08969] published=0.08716"
+table3,LEU,summary,PASS,
+table3,LYS,median G1,PASS,
+table3,LYS,median G2,PASS,
+table3,LYS,median G3,PASS,
+table3,LYS,median G4,PASS,
+table3,LYS,median G5,PASS,
+table3,LYS,KW H,PASS,diff=0.00e+00
+table3,LYS,Eta2,PASS,
+table3,LYS,Spearman rho,PASS,diff=5.55e-17
+table3,LYS,KW perm P,PASS_MC,"ours=0.44765 range=[0.44748, 0.44778] published=0.44718"
+table3,LYS,Trend perm P,PASS_MC,"ours=0.08339 range=[0.08333, 0.08339] published=0.08237"
+table3,LYS,summary,PASS,
+table3,MET,median G1,PASS,
+table3,MET,median G2,PASS,
+table3,MET,median G3,PASS,
+table3,MET,median G4,PASS,
+table3,MET,median G5,PASS,
+table3,MET,KW H,PASS,diff=0.00e+00
+table3,MET,Eta2,PASS,
+table3,MET,Spearman rho,PASS,diff=5.55e-17
+table3,MET,KW perm P,PASS_MC,"ours=0.04083 range=[0.04078, 0.04085] published=0.04167"
+table3,MET,Trend perm P,PASS_MC,"ours=0.01813 range=[0.01812, 0.01813] published=0.01749"
+table3,MET,summary,PASS,
+table3,PHE,median G1,PASS,
+table3,PHE,median G2,PASS,
+table3,PHE,median G3,PASS,
+table3,PHE,median G4,PASS,
+table3,PHE,median G5,PASS,
+table3,PHE,KW H,PASS,diff=0.00e+00
+table3,PHE,Eta2,PASS,
+table3,PHE,Spearman rho,PASS,diff=0.00e+00
+table3,PHE,KW perm P,PASS_MC,"ours=0.03915 range=[0.03913, 0.03915] published=0.03964"
+table3,PHE,Trend perm P,PASS_MC,"ours=0.01241 range=[0.01241, 0.01241] published=0.01144"
+table3,PHE,summary,PASS,
+table3,THR,median G1,PASS,
+table3,THR,median G2,PASS,
+table3,THR,median G3,PASS,
+table3,THR,median G4,PASS,
+table3,THR,median G5,PASS,
+table3,THR,KW H,PASS,diff=0.00e+00
+table3,THR,Eta2,PASS,
+table3,THR,Spearman rho,PASS,diff=2.78e-17
+table3,THR,KW perm P,PASS_MC,"ours=0.2182 range=[0.2182, 0.2183] published=0.21828"
+table3,THR,Trend perm P,PASS_MC,"ours=0.05427 range=[0.05427, 0.0543] published=0.05219"
+table3,THR,summary,PASS,
+table3,TRP,median G1,PASS,
+table3,TRP,median G2,PASS,
+table3,TRP,median G3,PASS,
+table3,TRP,median G4,PASS,
+table3,TRP,median G5,PASS,
+table3,TRP,KW H,PASS,diff=0.00e+00
+table3,TRP,Eta2,PASS,
+table3,TRP,Spearman rho,PASS,diff=2.78e-17
+table3,TRP,KW perm P,PASS_MC,"ours=0.45313 range=[0.45306, 0.45313] published=0.45709"
+table3,TRP,Trend perm P,PASS_MC,"ours=0.13409 range=[0.13398, 0.13421] published=0.13336"
+table3,TRP,summary,PASS,
+table3,VAL,median G1,PASS,
+table3,VAL,median G2,PASS,
+table3,VAL,median G3,PASS,
+table3,VAL,median G4,PASS,
+table3,VAL,median G5,PASS,
+table3,VAL,KW H,PASS,diff=0.00e+00
+table3,VAL,Eta2,PASS,
+table3,VAL,Spearman rho,PASS,diff=0.00e+00
+table3,VAL,KW perm P,PASS_MC,"ours=0.42844 range=[0.42836, 0.42844] published=0.43183"
+table3,VAL,Trend perm P,PASS_MC,"ours=0.20059 range=[0.20056, 0.20074] published=0.19928"
+table3,VAL,summary,PASS,
+table3,EPA,median G1,PASS,
+table3,EPA,median G2,PASS,
+table3,EPA,median G3,PASS,
+table3,EPA,median G4,PASS,
+table3,EPA,median G5,PASS,
+table3,EPA,KW H,PASS,diff=0.00e+00
+table3,EPA,Eta2,PASS,
+table3,EPA,Spearman rho,PASS,diff=2.78e-17
+table3,EPA,KW perm P,PASS_MC,"ours=0.23231 range=[0.23221, 0.23231] published=0.22783"
+table3,EPA,Trend perm P,PASS_MC,"ours=0.12538 range=[0.12518, 0.1255] published=0.12348"
+table3,EPA,summary,PASS,
+table3,DHA,median G1,PASS,
+table3,DHA,median G2,PASS,
+table3,DHA,median G3,PASS,
+table3,DHA,median G4,PASS,
+table3,DHA,median G5,PASS,
+table3,DHA,KW H,PASS,diff=0.00e+00
+table3,DHA,Eta2,PASS,
+table3,DHA,Spearman rho,PASS,diff=0.00e+00
+table3,DHA,KW perm P,PASS_MC,"ours=0.00092 range=[0.0009, 0.00092] published=0.00084"
+table3,DHA,Trend perm P,PASS_MC,"ours=7e-05 range=[7e-05, 7e-05] published=0.0001"
+table3,DHA,summary,PASS,
+table3,VIT_A_SRC,median G1,PASS,
+table3,VIT_A_SRC,median G2,PASS,
+table3,VIT_A_SRC,median G3,PASS,
+table3,VIT_A_SRC,median G4,PASS,
+table3,VIT_A_SRC,median G5,PASS,
+table3,VIT_A_SRC,KW H,PASS,diff=0.00e+00
+table3,VIT_A_SRC,Eta2,PASS,
+table3,VIT_A_SRC,Spearman rho,PASS,diff=0.00e+00
+table3,VIT_A_SRC,KW perm P,PASS_MC,"ours=3e-05 range=[3e-05, 3e-05] published=9e-05"
+table3,VIT_A_SRC,Trend perm P,PASS_MC,"ours=1e-05 range=[1e-05, 1e-05] published=1e-05"
+table3,VIT_A_SRC,summary,PASS,
+table3,VIT_D,median G1,PASS,
+table3,VIT_D,median G2,PASS,
+table3,VIT_D,median G3,PASS,
+table3,VIT_D,median G4,PASS,
+table3,VIT_D,median G5,PASS,
+table3,VIT_D,KW H,PASS,diff=0.00e+00
+table3,VIT_D,Eta2,PASS,
+table3,VIT_D,Spearman rho,PASS,diff=3.47e-18
+table3,VIT_D,KW perm P,PASS_MC,"ours=0.33647 range=[0.33428, 0.33887] published=0.33784"
+table3,VIT_D,Trend perm P,PASS_MC,"ours=0.82097 range=[0.82002, 0.82174] published=0.82002"
+table3,VIT_D,summary,PASS,
+table3,VIT_E,median G1,PASS,
+table3,VIT_E,median G2,PASS,
+table3,VIT_E,median G3,PASS,
+table3,VIT_E,median G4,PASS,
+table3,VIT_E,median G5,PASS,
+table3,VIT_E,KW H,PASS,diff=0.00e+00
+table3,VIT_E,Eta2,PASS,
+table3,VIT_E,Spearman rho,PASS,diff=2.78e-17
+table3,VIT_E,KW perm P,PASS_MC,"ours=0.10289 range=[0.10162, 0.10292] published=0.10461"
+table3,VIT_E,Trend perm P,PASS_MC,"ours=0.14149 range=[0.14135, 0.14163] published=0.14355"
+table3,VIT_E,summary,PASS,
+table3,THIAMIN,median G1,PASS,
+table3,THIAMIN,median G2,PASS,
+table3,THIAMIN,median G3,PASS,
+table3,THIAMIN,median G4,PASS,
+table3,THIAMIN,median G5,PASS,
+table3,THIAMIN,KW H,PASS_TIE,"published inside tie-variant range [11.0404645369, 11.1638083628]"
+table3,THIAMIN,Eta2,PASS_TIE,diff=3.65e-06 within tie headroom
+table3,THIAMIN,Spearman rho,PASS_TIE,"published inside tie-variant range [-0.3006942844, -0.2996366233]"
+table3,THIAMIN,KW perm P,PASS_MC,"ours=0.02274 range=[0.02241, 0.02301] published=0.02243"
+table3,THIAMIN,Trend perm P,PASS_MC,"ours=0.00321 range=[0.00317, 0.00322] published=0.00268"
+table3,THIAMIN,summary,PASS,
+table3,RIBOFLAVIN,median G1,PASS,
+table3,RIBOFLAVIN,median G2,PASS,
+table3,RIBOFLAVIN,median G3,PASS,
+table3,RIBOFLAVIN,median G4,PASS,
+table3,RIBOFLAVIN,median G5,PASS,
+table3,RIBOFLAVIN,KW H,PASS_TIE,"published inside tie-variant range [3.9479528332, 4.0248089665]"
+table3,RIBOFLAVIN,Eta2,PASS,
+table3,RIBOFLAVIN,Spearman rho,PASS_TIE,"published inside tie-variant range [-0.1576580762, -0.1567029636]"
+table3,RIBOFLAVIN,KW perm P,PASS_MC,"ours=0.40981 range=[0.40738, 0.41345] published=0.41313"
+table3,RIBOFLAVIN,Trend perm P,PASS_MC,"ours=0.12267 range=[0.12227, 0.12254] published=0.12141"
+table3,RIBOFLAVIN,summary,PASS,
+table3,NIACIN,median G1,PASS,
+table3,NIACIN,median G2,PASS,
+table3,NIACIN,median G3,PASS,
+table3,NIACIN,median G4,PASS,
+table3,NIACIN,median G5,PASS,
+table3,NIACIN,KW H,PASS_TIE,"published inside tie-variant range [6.4878824359, 6.5600338824]"
+table3,NIACIN,Eta2,PASS_TIE,diff=1.29e-04 within tie headroom
+table3,NIACIN,Spearman rho,PASS_TIE,"published inside tie-variant range [0.2081419848, 0.2089423011]"
+table3,NIACIN,KW perm P,PASS_MC,"ours=0.16051 range=[0.16051, 0.16196] published=0.16673"
+table3,NIACIN,Trend perm P,PASS_MC,"ours=0.03732 range=[0.0369, 0.03738] published=0.03976"
+table3,NIACIN,summary,PASS,
+table3,PANTOTHENATE,median G1,PASS,
+table3,PANTOTHENATE,median G2,PASS,
+table3,PANTOTHENATE,median G3,PASS,
+table3,PANTOTHENATE,median G4,PASS,
+table3,PANTOTHENATE,median G5,PASS,
+table3,PANTOTHENATE,KW H,PASS_TIE,"published inside tie-variant range [6.8245640303, 6.9344637283]"
+table3,PANTOTHENATE,Eta2,PASS_TIE,diff=1.25e-04 within tie headroom
+table3,PANTOTHENATE,Spearman rho,PASS_TIE,"published inside tie-variant range [-0.2295329381, -0.2281822129]"
+table3,PANTOTHENATE,KW perm P,PASS_MC,"ours=0.14215 range=[0.14077, 0.14421] published=0.1416"
+table3,PANTOTHENATE,Trend perm P,PASS_MC,"ours=0.02314 range=[0.02315, 0.02333] published=0.02374"
+table3,PANTOTHENATE,summary,PASS,
+table3,VIT_B6,median G1,PASS,
+table3,VIT_B6,median G2,PASS,
+table3,VIT_B6,median G3,PASS,
+table3,VIT_B6,median G4,PASS,
+table3,VIT_B6,median G5,PASS,
+table3,VIT_B6,KW H,PASS,diff=0.00e+00
+table3,VIT_B6,Eta2,PASS,
+table3,VIT_B6,Spearman rho,PASS,diff=1.11e-16
+table3,VIT_B6,KW perm P,PASS_MC,"ours=0.00023 range=[0.00022, 0.00023] published=0.00012"
+table3,VIT_B6,Trend perm P,PASS_MC,"ours=1e-05 range=[1e-05, 1e-05] published=1e-05"
+table3,VIT_B6,summary,PASS,
+table3,FOLATE,median G1,PASS,
+table3,FOLATE,median G2,PASS,
+table3,FOLATE,median G3,PASS,
+table3,FOLATE,median G4,PASS,
+table3,FOLATE,median G5,PASS,
+table3,FOLATE,KW H,PASS,diff=0.00e+00
+table3,FOLATE,Eta2,PASS,
+table3,FOLATE,Spearman rho,PASS,diff=2.78e-17
+table3,FOLATE,KW perm P,PASS_MC,"ours=0.44814 range=[0.43426, 0.4503] published=0.45032"
+table3,FOLATE,Trend perm P,PASS_MC,"ours=0.13331 range=[0.12747, 0.13356] published=0.13393"
+table3,FOLATE,summary,PASS,
+table3,VIT_B12,median G1,PASS,
+table3,VIT_B12,median G2,PASS,
+table3,VIT_B12,median G3,PASS,
+table3,VIT_B12,median G4,PASS,
+table3,VIT_B12,median G5,PASS,
+table3,VIT_B12,KW H,PASS_TIE,"published inside tie-variant range [18.5281527993, 18.6480084990]"
+table3,VIT_B12,Eta2,PASS_TIE,diff=1.22e-04 within tie headroom
+table3,VIT_B12,Spearman rho,PASS_TIE,"published inside tie-variant range [-0.3819512755, -0.3810370596]"
+table3,VIT_B12,KW perm P,PASS_MC,"ours=0.00047 range=[0.00046, 0.00047] published=0.00048"
+table3,VIT_B12,Trend perm P,PASS_MC,"ours=0.0001 range=[0.0001, 0.00011] published=0.00013"
+table3,VIT_B12,summary,PASS,
+table3,CALCIUM,median G1,PASS,
+table3,CALCIUM,median G2,PASS,
+table3,CALCIUM,median G3,PASS,
+table3,CALCIUM,median G4,PASS,
+table3,CALCIUM,median G5,PASS,
+table3,CALCIUM,KW H,PASS,diff=0.00e+00
+table3,CALCIUM,Eta2,PASS,
+table3,CALCIUM,Spearman rho,PASS,diff=1.39e-17
+table3,CALCIUM,KW perm P,PASS_MC,"ours=0.17378 range=[0.17322, 0.17381] published=0.17344"
+table3,CALCIUM,Trend perm P,PASS_MC,"ours=0.31949 range=[0.31914, 0.31949] published=0.31984"
+table3,CALCIUM,summary,PASS,
+table3,PHOSPHORUS,median G1,PASS,
+table3,PHOSPHORUS,median G2,PASS,
+table3,PHOSPHORUS,median G3,PASS,
+table3,PHOSPHORUS,median G4,PASS,
+table3,PHOSPHORUS,median G5,PASS,
+table3,PHOSPHORUS,KW H,PASS,diff=0.00e+00
+table3,PHOSPHORUS,Eta2,PASS,
+table3,PHOSPHORUS,Spearman rho,PASS,diff=0.00e+00
+table3,PHOSPHORUS,KW perm P,PASS_MC,"ours=0.87927 range=[0.87831, 0.88049] published=0.87992"
+table3,PHOSPHORUS,Trend perm P,PASS_MC,"ours=0.58407 range=[0.58361, 0.58476] published=0.57958"
+table3,PHOSPHORUS,summary,PASS,
+table3,SODIUM,median G1,PASS,
+table3,SODIUM,median G2,PASS,
+table3,SODIUM,median G3,PASS,
+table3,SODIUM,median G4,PASS,
+table3,SODIUM,median G5,PASS,
+table3,SODIUM,KW H,PASS,diff=0.00e+00
+table3,SODIUM,Eta2,PASS,
+table3,SODIUM,Spearman rho,PASS,diff=0.00e+00
+table3,SODIUM,KW perm P,PASS_MC,"ours=0.32454 range=[0.32267, 0.32455] published=0.3215"
+table3,SODIUM,Trend perm P,PASS_MC,"ours=0.63076 range=[0.63017, 0.63121] published=0.63223"
+table3,SODIUM,summary,PASS,
+table3,POTASSIUM,median G1,PASS,
+table3,POTASSIUM,median G2,PASS,
+table3,POTASSIUM,median G3,PASS,
+table3,POTASSIUM,median G4,PASS,
+table3,POTASSIUM,median G5,PASS,
+table3,POTASSIUM,KW H,PASS,diff=0.00e+00
+table3,POTASSIUM,Eta2,PASS,
+table3,POTASSIUM,Spearman rho,PASS,diff=6.94e-18
+table3,POTASSIUM,KW perm P,PASS_MC,"ours=0.97241 range=[0.97241, 0.97291] published=0.97329"
+table3,POTASSIUM,Trend perm P,PASS_MC,"ours=0.75178 range=[0.75176, 0.75213] published=0.75228"
+table3,POTASSIUM,summary,PASS,
+table3,MAGNESIUM,median G1,PASS,
+table3,MAGNESIUM,median G2,PASS,
+table3,MAGNESIUM,median G3,PASS,
+table3,MAGNESIUM,median G4,PASS,
+table3,MAGNESIUM,median G5,PASS,
+table3,MAGNESIUM,KW H,PASS,diff=0.00e+00
+table3,MAGNESIUM,Eta2,PASS,
+table3,MAGNESIUM,Spearman rho,PASS,diff=0.00e+00
+table3,MAGNESIUM,KW perm P,PASS_MC,"ours=0.99228 range=[0.99197, 0.99248] published=0.99278"
+table3,MAGNESIUM,Trend perm P,PASS_MC,"ours=0.8886 range=[0.88864, 0.88905] published=0.88655"
+table3,MAGNESIUM,summary,PASS,
+table3,IRON,median G1,PASS,
+table3,IRON,median G2,PASS,
+table3,IRON,median G3,PASS,
+table3,IRON,median G4,PASS,
+table3,IRON,median G5,PASS,
+table3,IRON,KW H,PASS_TIE,"published inside tie-variant range [6.7412492512, 6.7707224611]"
+table3,IRON,Eta2,PASS_TIE,diff=4.44e-07 within tie headroom
+table3,IRON,Spearman rho,PASS_TIE,"published inside tie-variant range [-0.2455375382, -0.2451973642]"
+table3,IRON,KW perm P,PASS_MC,"ours=0.14756 range=[0.14751, 0.14829] published=0.14974"
+table3,IRON,Trend perm P,PASS_MC,"ours=0.01458 range=[0.01458, 0.01466] published=0.01514"
+table3,IRON,summary,PASS,
+table3,ZINC,median G1,PASS,
+table3,ZINC,median G2,PASS,
+table3,ZINC,median G3,PASS,
+table3,ZINC,median G4,PASS,
+table3,ZINC,median G5,PASS,
+table3,ZINC,KW H,PASS,diff=0.00e+00
+table3,ZINC,Eta2,PASS,
+table3,ZINC,Spearman rho,PASS,diff=1.11e-16
+table3,ZINC,KW perm P,PASS_MC,"ours=1e-05 range=[1e-05, 1e-05] published=1e-05"
+table3,ZINC,Trend perm P,PASS_MC,"ours=1e-05 range=[1e-05, 1e-05] published=1e-05"
+table3,ZINC,summary,PASS,
+table3,SELENIUM,median G1,PASS,
+table3,SELENIUM,median G2,PASS,
+table3,SELENIUM,median G3,PASS,
+table3,SELENIUM,median G4,PASS,
+table3,SELENIUM,median G5,PASS,
+table3,SELENIUM,KW H,PASS,diff=0.00e+00
+table3,SELENIUM,Eta2,PASS,
+table3,SELENIUM,Spearman rho,PASS,diff=0.00e+00
+table3,SELENIUM,KW perm P,PASS_MC,"ours=0.95275 range=[0.95275, 0.95275] published=0.95135"
+table3,SELENIUM,Trend perm P,PASS_MC,"ours=0.72524 range=[0.72524, 0.72524] published=0.72266"
+table3,SELENIUM,summary,PASS,
+table3,EAA10_SUM,median G1,PASS,
+table3,EAA10_SUM,median G2,PASS,
+table3,EAA10_SUM,median G3,PASS,
+table3,EAA10_SUM,median G4,PASS,
+table3,EAA10_SUM,median G5,PASS,
+table3,EAA10_SUM,KW H,PASS,diff=0.00e+00
+table3,EAA10_SUM,Eta2,PASS,
+table3,EAA10_SUM,Spearman rho,PASS,diff=2.78e-17
+table3,EAA10_SUM,KW perm P,PASS_MC,"ours=0.17489 range=[0.1748, 0.17493] published=0.1758"
+table3,EAA10_SUM,Trend perm P,PASS_MC,"ours=0.04681 range=[0.0468, 0.04682] published=0.04554"
+table3,EAA10_SUM,summary,PASS,
+table3,EPA_DHA,median G1,PASS,
+table3,EPA_DHA,median G2,PASS,
+table3,EPA_DHA,median G3,PASS,
+table3,EPA_DHA,median G4,PASS,
+table3,EPA_DHA,median G5,PASS,
+table3,EPA_DHA,KW H,PASS,diff=0.00e+00
+table3,EPA_DHA,Eta2,PASS,
+table3,EPA_DHA,Spearman rho,PASS,diff=5.55e-17
+table3,EPA_DHA,KW perm P,PASS_MC,"ours=0.00844 range=[0.00844, 0.00847] published=0.00763"
+table3,EPA_DHA,Trend perm P,PASS_MC,"ours=0.00165 range=[0.00165, 0.00165] published=0.00171"
+table3,EPA_DHA,summary,PASS,
+table3,ADE_SUM,median G1,PASS,
+table3,ADE_SUM,median G2,PASS,
+table3,ADE_SUM,median G3,PASS,
+table3,ADE_SUM,median G4,PASS,
+table3,ADE_SUM,median G5,PASS,
+table3,ADE_SUM,KW H,PASS,diff=0.00e+00
+table3,ADE_SUM,Eta2,PASS,
+table3,ADE_SUM,Spearman rho,PASS,diff=2.78e-17
+table3,ADE_SUM,KW perm P,PASS_MC,"ours=0.10735 range=[0.10735, 0.10735] published=0.10709"
+table3,ADE_SUM,Trend perm P,PASS_MC,"ours=0.16128 range=[0.16119, 0.16128] published=0.1617"
+table3,ADE_SUM,summary,PASS,
+table3,B_SUM,median G1,PASS,
+table3,B_SUM,median G2,PASS,
+table3,B_SUM,median G3,PASS,
+table3,B_SUM,median G4,PASS,
+table3,B_SUM,median G5,PASS,
+table3,B_SUM,KW H,PASS,diff=0.00e+00
+table3,B_SUM,Eta2,PASS,
+table3,B_SUM,Spearman rho,PASS,diff=1.39e-17
+table3,B_SUM,KW perm P,PASS_MC,"ours=0.68496 range=[0.68489, 0.68533] published=0.68678"
+table3,B_SUM,Trend perm P,PASS_MC,"ours=0.24654 range=[0.24644, 0.24669] published=0.24434"
+table3,B_SUM,summary,PASS,
+table3,MACRO_SUM,median G1,PASS,
+table3,MACRO_SUM,median G2,PASS,
+table3,MACRO_SUM,median G3,PASS,
+table3,MACRO_SUM,median G4,PASS,
+table3,MACRO_SUM,median G5,PASS,
+table3,MACRO_SUM,KW H,PASS,diff=0.00e+00
+table3,MACRO_SUM,Eta2,PASS,
+table3,MACRO_SUM,Spearman rho,PASS,diff=1.39e-17
+table3,MACRO_SUM,KW perm P,PASS_MC,"ours=0.91802 range=[0.91799, 0.91877] published=0.91845"
+table3,MACRO_SUM,Trend perm P,PASS_MC,"ours=0.56373 range=[0.56373, 0.56418] published=0.56282"
+table3,MACRO_SUM,summary,PASS,
+table3,TRACE_SUM,median G1,PASS,
+table3,TRACE_SUM,median G2,PASS,
+table3,TRACE_SUM,median G3,PASS,
+table3,TRACE_SUM,median G4,PASS,
+table3,TRACE_SUM,median G5,PASS,
+table3,TRACE_SUM,KW H,PASS,diff=0.00e+00
+table3,TRACE_SUM,Eta2,PASS,
+table3,TRACE_SUM,Spearman rho,PASS,diff=0.00e+00
+table3,TRACE_SUM,KW perm P,PASS_MC,"ours=0.00046 range=[0.00046, 0.00046] published=0.00052"
+table3,TRACE_SUM,Trend perm P,PASS_MC,"ours=3e-05 range=[3e-05, 3e-05] published=1e-05"
+table3,TRACE_SUM,summary,PASS,
+table4,Protein,KW H,PASS_RAW_CONVENTION,workbook records H without tie correction; raw variant reproduces exactly
+table4,Protein,Eta2,PASS_RAW_CONVENTION,eta squared derived from uncorrected H
+table4,Protein,Spearman rho,PASS,diff=0.00e+00
+table4,Protein,KW perm P,PASS_MC,"ours=0.09532 range=[0.09532, 0.09532] published=0.09549"
+table4,Protein,Trend perm P,PASS_MC,"ours=0.01262 range=[0.01261, 0.01262] published=0.01173"
+table4,Ten essential amino acids,KW H,PASS_RAW_CONVENTION,workbook records H without tie correction; raw variant reproduces exactly
+table4,Ten essential amino acids,Eta2,PASS_RAW_CONVENTION,eta squared derived from uncorrected H
+table4,Ten essential amino acids,Spearman rho,PASS,diff=2.78e-17
+table4,Ten essential amino acids,KW perm P,PASS_MC,"ours=0.17384 range=[0.17384, 0.17396] published=0.17587"
+table4,Ten essential amino acids,Trend perm P,PASS_MC,"ours=0.0457 range=[0.04564, 0.04571] published=0.04572"
+table4,Total lipid,KW H,PASS,
+table4,Total lipid,Eta2,PASS_RAW_CONVENTION,eta squared derived from uncorrected H
+table4,Total lipid,Spearman rho,PASS,diff=0.00e+00
+table4,Total lipid,KW perm P,PASS_MC,"ours=0.41301 range=[0.41301, 0.41301] published=0.41345"
+table4,Total lipid,Trend perm P,PASS_MC,"ours=0.27246 range=[0.27246, 0.27246] published=0.27318"
+table4,EPA + DHA,KW H,PASS_RAW_CONVENTION,workbook records H without tie correction; raw variant reproduces exactly
+table4,EPA + DHA,Eta2,PASS_RAW_CONVENTION,eta squared derived from uncorrected H
+table4,EPA + DHA,Spearman rho,PASS,diff=5.55e-17
+table4,EPA + DHA,KW perm P,PASS_MC,"ours=0.00815 range=[0.00815, 0.00817] published=0.00863"
+table4,EPA + DHA,Trend perm P,PASS_MC,"ours=0.00157 range=[0.00157, 0.00159] published=0.00162"
+table4,Vitamins A + D + E,KW H,PASS_RAW_CONVENTION,workbook records H without tie correction; raw variant reproduces exactly
+table4,Vitamins A + D + E,Eta2,PASS_RAW_CONVENTION,eta squared derived from uncorrected H
+table4,Vitamins A + D + E,Spearman rho,PASS,diff=2.78e-17
+table4,Vitamins A + D + E,KW perm P,PASS_MC,"ours=0.10563 range=[0.10554, 0.10563] published=0.10772"
+table4,Vitamins A + D + E,Trend perm P,PASS_MC,"ours=0.15946 range=[0.1594, 0.15946] published=0.15973"
+table4,B vitamins,KW H,PASS_RAW_CONVENTION,workbook records H without tie correction; raw variant reproduces exactly
+table4,B vitamins,Eta2,PASS_RAW_CONVENTION,eta squared derived from uncorrected H
+table4,B vitamins,Spearman rho,PASS,diff=1.39e-17
+table4,B vitamins,KW perm P,PASS_MC,"ours=0.68979 range=[0.68937, 0.68987] published=0.68511"
+table4,B vitamins,Trend perm P,PASS_MC,"ours=0.24359 range=[0.24349, 0.24379] published=0.2445"
+table4,Macrominerals,KW H,PASS_RAW_CONVENTION,workbook records H without tie correction; raw variant reproduces exactly
+table4,Macrominerals,Eta2,PASS_RAW_CONVENTION,eta squared derived from uncorrected H
+table4,Macrominerals,Spearman rho,PASS,diff=1.39e-17
+table4,Macrominerals,KW perm P,PASS_MC,"ours=0.91907 range=[0.91846, 0.91925] published=0.91755"
+table4,Macrominerals,Trend perm P,PASS_MC,"ours=0.56405 range=[0.56342, 0.5643] published=0.56269"
+table4,Trace elements,KW H,PASS,
+table4,Trace elements,Eta2,PASS_RAW_CONVENTION,eta squared derived from uncorrected H
+table4,Trace elements,Spearman rho,PASS,diff=0.00e+00
+table4,Trace elements,KW perm P,PASS_MC,"ours=0.00035 range=[0.00035, 0.00035] published=0.00048"
+table4,Trace elements,Trend perm P,PASS_MC,"ours=2e-05 range=[2e-05, 2e-05] published=2e-05"
+table5,Reference input|PROTEIN,Spearman rho,PASS,diff=5.55e-17
+table5,Reference input|PROTEIN,Theil-Sen slope,PASS,
+table5,Reference input|PROTEIN,Trend perm P,PASS_MC,"ours=0.01209 range=[0.01204, 0.01209] published=0.01173"
+table5,Reference input|PROTEIN,CI low,PASS_MC,ours=3.1097 published=3.1097 tol=4.9
+table5,Reference input|PROTEIN,CI high,PASS_MC,ours=27.5992 published=27.5992 tol=4.9
+table5,Reference input|PROTEIN,summary,PASS,
+table5,Apparent recovery|PROTEIN,Spearman rho,PASS,diff=5.55e-17
+table5,Apparent recovery|PROTEIN,Theil-Sen slope,PASS,
+table5,Apparent recovery|PROTEIN,Trend perm P,PASS_MC,"ours=0.01223 range=[0.0122, 0.01223] published=0.01198"
+table5,Apparent recovery|PROTEIN,CI low,PASS_MC,ours=-0.0359691 published=-0.0359691 tol=0.00653
+table5,Apparent recovery|PROTEIN,CI high,PASS_MC,ours=-0.00331398 published=-0.00331398 tol=0.00653
+table5,Apparent recovery|PROTEIN,summary,PASS,
+table5,Reference input|EAA10,Spearman rho,PASS,diff=3.61e-16
+table5,Reference input|EAA10,Theil-Sen slope,PASS,
+table5,Reference input|EAA10,Trend perm P,PASS_MC,"ours=0.04531 range=[0.04531, 0.04536] published=0.04572"
+table5,Reference input|EAA10,CI low,PASS_MC,ours=-0.67357 published=-0.67357 tol=1.73
+table5,Reference input|EAA10,CI high,PASS_MC,ours=7.9632 published=7.9632 tol=1.73
+table5,Reference input|EAA10,summary,PASS,
+table5,Apparent recovery|EAA10,Spearman rho,PASS,diff=3.61e-16
+table5,Apparent recovery|EAA10,Theil-Sen slope,PASS,
+table5,Apparent recovery|EAA10,Trend perm P,PASS_MC,"ours=0.04609 range=[0.04609, 0.04614] published=0.04554"
+table5,Apparent recovery|EAA10,CI low,PASS_MC,ours=-0.0456916 published=-0.0456916 tol=0.0097
+table5,Apparent recovery|EAA10,CI high,PASS_MC,ours=0.00283305 published=0.00283305 tol=0.0097
+table5,Apparent recovery|EAA10,summary,PASS,
+table5,Reference input|LIPID,Spearman rho,PASS,diff=4.44e-16
+table5,Reference input|LIPID,Theil-Sen slope,PASS,
+table5,Reference input|LIPID,Trend perm P,PASS_MC,"ours=0.27028 range=[0.27028, 0.27028] published=0.27318"
+table5,Reference input|LIPID,CI low,PASS_MC,ours=-3.23021 published=-3.23021 tol=3.31
+table5,Reference input|LIPID,CI high,PASS_MC,ours=13.3383 published=13.3383 tol=3.31
+table5,Reference input|LIPID,summary,PASS,
+table5,Apparent recovery|LIPID,Spearman rho,PASS,diff=4.44e-16
+table5,Apparent recovery|LIPID,Theil-Sen slope,PASS,
+table5,Apparent recovery|LIPID,Trend perm P,PASS_MC,"ours=0.2741 range=[0.2741, 0.2741] published=0.27009"
+table5,Apparent recovery|LIPID,CI low,PASS_MC,ours=-0.0268132 published=-0.0268132 tol=0.00688
+table5,Apparent recovery|LIPID,CI high,PASS_MC,ours=0.00757281 published=0.00757281 tol=0.00688
+table5,Apparent recovery|LIPID,summary,PASS,
+table5,Reference input|EPA_DHA,Spearman rho,PASS,diff=5.55e-16
+table5,Reference input|EPA_DHA,Theil-Sen slope,PASS,
+table5,Reference input|EPA_DHA,Trend perm P,PASS_MC,"ours=0.00158 range=[0.00158, 0.00159] published=0.00162"
+table5,Reference input|EPA_DHA,CI low,PASS_MC,ours=146.041 published=146.041 tol=170
+table5,Reference input|EPA_DHA,CI high,PASS_MC,ours=997.772 published=997.772 tol=170
+table5,Reference input|EPA_DHA,summary,PASS,
+table5,Apparent recovery|EPA_DHA,Spearman rho,PASS,diff=5.55e-16
+table5,Apparent recovery|EPA_DHA,Theil-Sen slope,PASS,
+table5,Apparent recovery|EPA_DHA,Trend perm P,PASS_MC,"ours=0.00174 range=[0.00172, 0.00174] published=0.00171"
+table5,Apparent recovery|EPA_DHA,CI low,PASS_MC,ours=-0.173 published=-0.173 tol=0.028
+table5,Apparent recovery|EPA_DHA,CI high,PASS_MC,ours=-0.0328382 published=-0.0328382 tol=0.028
+table5,Apparent recovery|EPA_DHA,summary,PASS,
+table5,Reference input|ADE,Spearman rho,PASS,diff=3.33e-16
+table5,Reference input|ADE,Theil-Sen slope,PASS,
+table5,Reference input|ADE,Trend perm P,PASS_MC,"ours=0.16112 range=[0.16109, 0.16112] published=0.15973"
+table5,Reference input|ADE,CI low,PASS_MC,ours=-2.60883 published=-2.60883 tol=3.59
+table5,Reference input|ADE,CI high,PASS_MC,ours=15.354 published=15.354 tol=3.59
+table5,Reference input|ADE,summary,PASS,
+table5,Apparent recovery|ADE,Spearman rho,PASS,diff=3.33e-16
+table5,Apparent recovery|ADE,Theil-Sen slope,PASS,
+table5,Apparent recovery|ADE,Trend perm P,PASS_MC,"ours=0.15783 range=[0.15783, 0.15813] published=0.1617"
+table5,Apparent recovery|ADE,CI low,PASS_MC,ours=-0.00972413 published=-0.00972413 tol=0.00222
+table5,Apparent recovery|ADE,CI high,PASS_MC,ours=0.00135244 published=0.00135244 tol=0.00222
+table5,Apparent recovery|ADE,summary,PASS,
+table5,Reference input|B_VITAMINS,Spearman rho,PASS,diff=3.19e-16
+table5,Reference input|B_VITAMINS,Theil-Sen slope,PASS,
+table5,Reference input|B_VITAMINS,Trend perm P,PASS_MC,"ours=0.24315 range=[0.2429, 0.24315] published=0.2445"
+table5,Reference input|B_VITAMINS,CI low,PASS_MC,ours=-3.65223 published=-3.65223 tol=0.951
+table5,Reference input|B_VITAMINS,CI high,PASS_MC,ours=1.10076 published=1.10076 tol=0.951
+table5,Reference input|B_VITAMINS,summary,PASS,
+table5,Apparent recovery|B_VITAMINS,Spearman rho,PASS,diff=3.19e-16
+table5,Apparent recovery|B_VITAMINS,Theil-Sen slope,PASS,
+table5,Apparent recovery|B_VITAMINS,Trend perm P,PASS_MC,"ours=0.24762 range=[0.2474, 0.24829] published=0.24434"
+table5,Apparent recovery|B_VITAMINS,CI low,PASS_MC,ours=-0.0149574 published=-0.0149574 tol=0.0141
+table5,Apparent recovery|B_VITAMINS,CI high,PASS_MC,ours=0.0554233 published=0.0554233 tol=0.0141
+table5,Apparent recovery|B_VITAMINS,summary,PASS,
+table5,Reference input|MACRO,Spearman rho,PASS,diff=2.08e-17
+table5,Reference input|MACRO,Theil-Sen slope,PASS,
+table5,Reference input|MACRO,Trend perm P,PASS_MC,"ours=0.56426 range=[0.56368, 0.56472] published=0.56269"
+table5,Reference input|MACRO,CI low,PASS_MC,ours=-1044.55 published=-1044.55 tol=336
+table5,Reference input|MACRO,CI high,PASS_MC,ours=637.933 published=637.933 tol=336
+table5,Reference input|MACRO,summary,PASS,
+table5,Apparent recovery|MACRO,Spearman rho,PASS,diff=2.08e-17
+table5,Apparent recovery|MACRO,Theil-Sen slope,PASS,
+table5,Apparent recovery|MACRO,Trend perm P,PASS_MC,"ours=0.56431 range=[0.56367, 0.56443] published=0.56282"
+table5,Apparent recovery|MACRO,CI low,PASS_MC,ours=-0.00636149 published=-0.00636149 tol=0.0038
+table5,Apparent recovery|MACRO,CI high,PASS_MC,ours=0.0126514 published=0.0126514 tol=0.0038
+table5,Apparent recovery|MACRO,summary,PASS,
+table5,Reference input|TRACE,Spearman rho,PASS,diff=0.00e+00
+table5,Reference input|TRACE,Theil-Sen slope,PASS,
+table5,Reference input|TRACE,Trend perm P,PASS_MC,"ours=2e-05 range=[2e-05, 2e-05] published=2e-05"
+table5,Reference input|TRACE,CI low,PASS_MC,ours=8.27406 published=8.27406 tol=3.67
+table5,Reference input|TRACE,CI high,PASS_MC,ours=26.6249 published=26.6249 tol=3.67
+table5,Reference input|TRACE,summary,PASS,
+table5,Apparent recovery|TRACE,Spearman rho,PASS,diff=0.00e+00
+table5,Apparent recovery|TRACE,Theil-Sen slope,PASS,
+table5,Apparent recovery|TRACE,Trend perm P,PASS_MC,"ours=2e-05 range=[2e-05, 2e-05] published=1e-05"
+table5,Apparent recovery|TRACE,CI low,PASS_MC,ours=-0.0129923 published=-0.0129923 tol=0.00159
+table5,Apparent recovery|TRACE,CI high,PASS_MC,ours=-0.00503909 published=-0.00503909 tol=0.00159
+table5,Apparent recovery|TRACE,summary,PASS,

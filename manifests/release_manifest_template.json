@@ -1,0 +1,36 @@
+{
+  "repository_url_or_doi": "PENDING_GITHUB_URL_THEN_ZENODO_DOI",
+  "release_tag_or_commit": "PENDING_AT_FIRST_TAGGED_RELEASE",
+  "licence": "MIT",
+  "licence_file": "LICENSE",
+  "release_route": "GitHub repository linked to Zenodo for a citable DOI",
+  "workbook_versions": "FINAL_SUPPLEMENTARY_DATA_1_TO_6_AND_TABLES_1_TO_5",
+  "software": {
+    "python": "3.12",
+    "numpy": "2.0.2",
+    "pandas": "2.2.3",
+    "scipy": "1.14.1",
+    "statsmodels": "0.14.4",
+    "openpyxl": "3.1.5",
+    "solver": "HiGHS through scipy.optimize.linprog"
+  },
+  "validation_environment": {
+    "python": "3.13.14",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scipy": "1.18.1",
+    "statsmodels": "0.15.0",
+    "solver": "HiGHS through scipy.optimize.linprog"
+  },
+  "validation_summary": {
+    "input_structure": "38 checks, 0 failed",
+    "deterministic_and_quality": "191 checks: 153 PASS, 0 FAIL, 38 KNOWN_LIMITATION (quality LP documented)",
+    "statistical": "1203 checks: 856 PASS, 258 PASS_MC, 75 PASS_TIE, 14 PASS_RAW_CONVENTION",
+    "dunn_followup": "1536 checks: 1391 PASS, 145 PASS_TIE",
+    "omnibus_q_families": "313 checks: 312 PASS, 1 DOCUMENTED_NOT_REPRODUCIBLE"
+  },
+  "input_hashes_file": "manifests/input_hashes.json",
+  "environment_file": "reports/environment_manifest.json",
+  "final_validation_report": "reports/FINAL_VALIDATION_REPORT.md",
+  "seeds_file": "config/statistical_seeds.csv"
+}

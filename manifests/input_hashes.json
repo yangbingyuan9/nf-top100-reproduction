@@ -1,0 +1,17 @@
+{
+  "algorithm": "sha256",
+  "note": "Final Supplementary Data 1-6 and Tables 1-5; hashes recomputed at every validation run and recorded in reports/input_validation.json.",
+  "files": {
+    "data1": "9741c5feb2287a301b69c1e36e87966261f2ca09e4fa44f598071b1e301f696f",
+    "data2": "2e299d76112dd962fb215964b2bb527988cd7e0c62f4706d8313b9aa6cd884c3",
+    "data3": "82499e82fb9a262d8b6e94f6414591b7608783ddc517a3851149a51c02e62cbc",
+    "data4": "ac26bd2816dc5ad0148e209d356dabc295055a46327c456563a9bcc55a96fbe7",
+    "data5": "f38a71f96c006da80416b2bebc361cffe9b7a3f480b76b23df0015b702cd34fa",
+    "data6": "e8c1a59269c65b7b14f765dd01cd89210a0562fbab9ac844facb0f13e7ce0c8a",
+    "table1": "efed85d5339a549652411e54a60fa0496c5543e2ef24e477ffa1b411dbd549de",
+    "table2": "5b291a7e233f25ba396ee0be931f18225953e8361d7f7f1dcc7f53f97d397121",
+    "table3": "fc6363e4a9b236669efa0cd813f44ac12c7adb7cf610297879eb465b0cb02a7f",
+    "table4": "bd1d9780835968c5ff2f208e5ef670d0df6423a2aa0c809404e8a8d6685f8872",
+    "table5": "c000ed998235641114cacd3124cc39c6900f00a4d875ed5616eb430c3ad139b0"
+  }
+}

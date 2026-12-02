@@ -1,0 +1,38 @@
+# ----------------------------------------------------------
+# nf-top100-reproduction .gitignore
+# ----------------------------------------------------------
+
+# Virtual environments (355 MB, rebuilt from environment.yml / requirements.txt)
+.venv/
+venv/
+env/
+
+# Python caches and build artefacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# OS and editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Third-party reference material (copyright, never publish)
+references/
+
+# Working extracts of the unpublished Supplementary Information
+# (intermediate artefacts, not part of the reproduction package)
+reports/si_methods_extract.txt
+reports/si_methods_extract_with_math.txt
+
+# Real input data must never enter the repository.
+# Supplementary Data 1-6 and Tables 1-5 are published with the manuscript.
+*.xlsx
+*.xlsm
+Data/

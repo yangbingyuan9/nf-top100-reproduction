@@ -1,0 +1,1537 @@
+section,outcome,check,status,detail
+table1,table1|EPA+DHA|G1-G2|median1,median1,PASS,ours=87.414453 published=87.414453 diff=2.52e-09
+table1,table1|EPA+DHA|G1-G2|median2,median2,PASS,ours=100.87734 published=100.87734 diff=2.03e-09
+table1,table1|EPA+DHA|G1-G2|median_difference,median_difference,PASS,ours=-13.462884 published=-13.462884 diff=4.55e-09
+table1,table1|EPA+DHA|G1-G2|dunn_z,dunn_z,PASS_TIE,"ours=0.065496456 published=0.065497045 range=[0.065496063, 0.065497045]"
+table1,table1|EPA+DHA|G1-G2|p_unadjusted,p_unadjusted,PASS_TIE,"ours=0.94777873 published=0.94777826 range=[0.94777826, 0.94777904]"
+table1,table1|EPA+DHA|G1-G2|holm_p,holm_p,PASS,"ours=1 published=1 range=[1, 1]"
+table1,table1|EPA+DHA|G1-G2|cliff_delta,cliff_delta,PASS,"ours=0.072368421 published=0.072368421 range=[0.072368421, 0.072368421]"
+table1,table1|EPA+DHA|G1-G2|bh_q_pool90,bh_q_pool90,PASS_TIE,"ours=0.99642198 published=0.994627 range=[0.96283588, 0.99986663]"
+table1,table1|EPA+DHA|G1-G3|median1,median1,PASS,ours=87.414453 published=87.414453 diff=2.52e-09
+table1,table1|EPA+DHA|G1-G3|median2,median2,PASS,ours=114.38845 published=114.38845 diff=4.10e-09
+table1,table1|EPA+DHA|G1-G3|median_difference,median_difference,PASS,ours=-26.974002 published=-26.974002 diff=1.58e-09
+table1,table1|EPA+DHA|G1-G3|dunn_z,dunn_z,PASS_TIE,"ours=-1.1131948 published=-1.1162415 range=[-1.1223015, -1.1101514]"
+table1,table1|EPA+DHA|G1-G3|p_unadjusted,p_unadjusted,PASS_TIE,"ours=0.26562479 published=0.26431876 range=[0.26173425, 0.26693379]"
+table1,table1|EPA+DHA|G1-G3|holm_p,holm_p,PASS,"ours=1 published=1 range=[1, 1]"
+table1,table1|EPA+DHA|G1-G3|cliff_delta,cliff_delta,PASS,"ours=-0.2755418 published=-0.2755418 range=[-0.2755418, -0.2755418]"
+table1,table1|EPA+DHA|G1-G3|bh_q_pool90,bh_q_pool90,PASS_TIE,"ours=0.48788227 published=0.48548344 range=[0.47112423, 0.49405904]"
+table1,table1|EPA+DHA|G1-G4|median1,median1,PASS,ours=87.414453 published=87.414453 diff=2.52e-09
+table1,table1|EPA+DHA|G1-G4|median2,median2,PASS,ours=190.53706 published=190.53706 diff=4.79e-09
+table1,table1|EPA+DHA|G1-G4|median_difference,median_difference,PASS,ours=-103.1226 published=-103.1226 diff=2.26e-09
+table1,table1|EPA+DHA|G1-G4|dunn_z,dunn_z,PASS_TIE,"ours=-2.2430225 published=-2.2453078 range=[-2.249811, -2.240744]"
+table1,table1|EPA+DHA|G1-G4|p_unadjusted,p_unadjusted,PASS_TIE,"ours=0.024895365 published=0.024748382 range=[0.024460948, 0.025042665]"
+table1,table1|EPA+DHA|G1-G4|holm_p,holm_p,PASS_TIE,"ours=0.19916292 published=0.19798705 range=[0.19568758, 0.20034132]"
+table1,table1|EPA+DHA|G1-G4|cliff_delta,cliff_delta,PASS,"ours=-0.40631579 published=-0.40631579 range=[-0.40631579, -0.40631579]"
+table1,table1|EPA+DHA|G1-G4|bh_q_pool90,bh_q_pool90,PASS_TIE,"ours=0.10669442 published=0.10606449 range=[0.10124338, 0.11269199]"
+table1,table1|EPA+DHA|G1-G5|median1,median1,PASS,ours=87.414453 published=87.414453 diff=2.52e-09
+table1,table1|EPA+DHA|G1-G5|median2,median2,PASS,ours=298.45825 published=298.45825 diff=1.50e-09
+table1,table1|EPA+DHA|G1-G5|median_difference,median_difference,PASS,ours=-211.0438 published=-211.0438 diff=4.02e-09
+table1,table1|EPA+DHA|G1-G5|dunn_z,dunn_z,PASS_TIE,"ours=-3.3472723 published=-3.3424682 range=[-3.3472723, -3.337584]"
+table1,table1|EPA+DHA|G1-G5|p_unadjusted,p_unadjusted,PASS_TIE,"ours=0.00081611003 published=0.00083036861 range=[0.00081611003, 0.00084510186]"
+table1,table1|EPA+DHA|G1-G5|holm_p,holm_p,PASS_TIE,"ours=0.0081611003 published=0.0083036861 range=[0.0081611003, 0.0084510186]"
+table1,table1|EPA+DHA|G1-G5|cliff_delta,cliff_delta,PASS,"ours=-0.58810069 published=-0.58810069 range=[-0.58810069, -0.58810069]"
+table1,table1|EPA+DHA|G1-G5|bh_q_pool90,bh_q_pool90,PASS_TIE,"ours=0.0091812378 published=0.0093416469 range=[0.0091812378, 0.010599874]"
+table1,table1|EPA+DHA|G2-G3|median1,median1,PASS,ours=100.87734 published=100.87734 diff=2.03e-09
+table1,table1|EPA+DHA|G2-G3|median2,median2,PASS,ours=114.38845 published=114.38845 diff=4.10e-09
+table1,table1|EPA+DHA|G2-G3|median_difference,median_difference,PASS,ours=-13.511118 published=-13.511118 diff=6.13e-09
+table1,table1|EPA+DHA|G2-G3|dunn_z,dunn_z,PASS_TIE,"ours=-1.1307644 published=-1.1336852 range=[-1.1394928, -1.1278471]"
+table1,table1|EPA+DHA|G2-G3|p_unadjusted,p_unadjusted,PASS_TIE,"ours=0.25815426 published=0.25692662 range=[0.25449769, 0.25938452]"
+table1,table1|EPA+DHA|G2-G3|holm_p,holm_p,PASS,"ours=1 published=1 range=[1, 1]"
+table1,table1|EPA+DHA|G2-G3|cliff_delta,cliff_delta,PASS,"ours=-0.25 published=-0.25 range=[-0.25, -0.25]"
+table1,table1|EPA+DHA|G2-G3|bh_q_pool90,bh_q_pool90,PASS_TIE,"ours=0.48788227 published=0.48548344 range=[0.47112423, 0.49405904]"
+table1,table1|EPA+DHA|G2-G4|median1,median1,PASS,ours=100.87734 published=100.87734 diff=2.03e-09
+table1,table1|EPA+DHA|G2-G4|median2,median2,PASS,ours=190.53706 published=190.53706 diff=4.79e-09
+table1,table1|EPA+DHA|G2-G4|median_difference,median_difference,PASS,ours=-89.659718 published=-89.659718 diff=6.81e-09
+table1,table1|EPA+DHA|G2-G4|dunn_z,dunn_z,PASS_TIE,"ours=-2.2017293 published=-2.2039024 range=[-2.2081825, -2.1995628]"
+table1,table1|EPA+DHA|G2-G4|p_unadjusted,p_unadjusted,PASS_TIE,"ours=0.027684436 published=0.027531208 range=[0.027231553, 0.027837928]"
+table1,table1|EPA+DHA|G2-G4|holm_p,holm_p,PASS_TIE,"ours=0.19916292 published=0.19798705 range=[0.19568758, 0.20034132]"
+table1,table1|EPA+DHA|G2-G4|cliff_delta,cliff_delta,PASS,"ours=-0.39 published=-0.39 range=[-0.39, -0.39]"
+table1,table1|EPA+DHA|G2-G4|bh_q_pool90,bh_q_pool90,PASS_TIE,"ours=0.11325451 published=0.11262767 range=[0.10655825, 0.11799288]"
+table1,table1|EPA+DHA|G2-G5|median1,median1,PASS,ours=100.87734 published=100.87734 diff=2.03e-09
+table1,table1|EPA+DHA|G2-G5|median2,median2,PASS,ours=298.45825 published=298.45825 diff=1.50e-09
+table1,table1|EPA+DHA|G2-G5|median_difference,median_difference,PASS,ours=-197.58091 published=-197.58091 diff=5.29e-10
+table1,table1|EPA+DHA|G2-G5|dunn_z,dunn_z,PASS_TIE,"ours=-3.2558866 published=-3.2513123 range=[-3.2558866, -3.2466599]"
+table1,table1|EPA+DHA|G2-G5|p_unadjusted,p_unadjusted,PASS_TIE,"ours=0.001130389 published=0.0011487361 range=[0.001130389, 0.0011676782]"
+table1,table1|EPA+DHA|G2-G5|holm_p,holm_p,PASS_TIE,"ours=0.010173501 published=0.010338625 range=[0.010173501, 0.010509104]"
+table1,table1|EPA+DHA|G2-G5|cliff_delta,cliff_delta,PASS,"ours=-0.57065217 published=-0.57065217 range=[-0.57065217, -0.57065217]"
+table1,table1|EPA+DHA|G2-G5|bh_q_pool90,bh_q_pool90,PASS,"ours=0.0097937379 published=0.0097937379 range=[0.0097937379, 0.010599874]"
+table1,table1|EPA+DHA|G3-G4|median1,median1,PASS,ours=114.38845 published=114.38845 diff=4.10e-09
+table1,table1|EPA+DHA|G3-G4|median2,median2,PASS,ours=190.53706 published=190.53706 diff=4.79e-09
+table1,table1|EPA+DHA|G3-G4|median_difference,median_difference,PASS,ours=-76.148601 published=-76.148601 diff=6.85e-10
+table1,table1|EPA+DHA|G3-G4|dunn_z,dunn_z,PASS_TIE,"ours=-0.98941571 published=-0.98839262 range=[-0.99921657, -0.97754201]"
+table1,table1|EPA+DHA|G3-G4|p_unadjusted,p_unadjusted,PASS_TIE,"ours=0.32245979 published=0.3229604 range=[0.31768979, 0.32830089]"
+table1,table1|EPA+DHA|G3-G4|holm_p,holm_p,PASS,"ours=1 published=1 range=[1, 1]"
+table1,table1|EPA+DHA|G3-G4|cliff_delta,cliff_delta,PASS,"ours=-0.21176471 published=-0.21176471 range=[-0.21411765, -0.20941176]"
+table1,table1|EPA+DHA|G3-G4|bh_q_pool90,bh_q_pool90,PASS_TIE,"ours=0.53971044 published=0.5415653 range=[0.53025328, 0.55897244]"
+table1,table1|EPA+DHA|G3-G5|median1,median1,PASS,ours=114.38845 published=114.38845 diff=4.10e-09
+table1,table1|EPA+DHA|G3-G5|median2,median2,PASS,ours=298.45825 published=298.45825 diff=1.50e-09
+table1,table1|EPA+DHA|G3-G5|median_difference,median_difference,PASS,ours=-184.0698 published=-184.0698 diff=5.60e-09
+table1,table1|EPA+DHA|G3-G5|dunn_z,dunn_z,PASS_TIE,"ours=-2.0824634 published=-2.0746268 range=[-2.0856268, -2.0635709]"
+table1,table1|EPA+DHA|G3-G5|p_unadjusted,p_unadjusted,PASS_TIE,"ours=0.037300162 published=0.038021132 range=[0.037012442, 0.039058419]"
+table1,table1|EPA+DHA|G3-G5|holm_p,holm_p,PASS_TIE,"ours=0.22380097 published=0.22812679 range=[0.22207465, 0.23435051]"
+table1,table1|EPA+DHA|G3-G5|cliff_delta,cliff_delta,PASS_TIE,"ours=-0.4168798 published=-0.41432225 range=[-0.4168798, -0.41176471]"
+table1,table1|EPA+DHA|G3-G5|bh_q_pool90,bh_q_pool90,PASS_TIE,"ours=0.12911595 published=0.13161161 range=[0.12811999, 0.13520019]"
+table1,table1|EPA+DHA|G4-G5|median1,median1,PASS,ours=190.53706 published=190.53706 diff=4.79e-09
+table1,table1|EPA+DHA|G4-G5|median2,median2,PASS,ours=298.45825 published=298.45825 diff=1.50e-09
+table1,table1|EPA+DHA|G4-G5|median_difference,median_difference,PASS,ours=-107.92119 published=-107.92119 diff=6.28e-09
+table1,table1|EPA+DHA|G4-G5|dunn_z,dunn_z,PASS_TIE,"ours=-1.2288053 published=-1.2212432 range=[-1.2311876, -1.2112659]"
+table1,table1|EPA+DHA|G4-G5|p_unadjusted,p_unadjusted,PASS_TIE,"ours=0.21914482 published=0.22199394 range=[0.2182527, 0.22579352]"
+table1,table1|EPA+DHA|G4-G5|holm_p,holm_p,PASS,"ours=1 published=1 range=[1, 1]"
+table1,table1|EPA+DHA|G4-G5|cliff_delta,cliff_delta,PASS_TIE,"ours=-0.22434783 published=-0.2226087 range=[-0.22434783, -0.22086957]"
+table1,table1|EPA+DHA|G4-G5|bh_q_pool90,bh_q_pool90,PASS_TIE,"ours=0.4586752 published=0.46463848 range=[0.45680798, 0.47993376]"
+table1,table1|Macrominerals|G1-G2|median1,median1,PASS,ours=571.30167 published=571.30167 diff=3.33e-09
+table1,table1|Macrominerals|G1-G2|median2,median2,PASS,ours=600 published=600 diff=0.00e+00
+table1,table1|Macrominerals|G1-G2|median_difference,median_difference,PASS,ours=-28.698333 published=-28.698333 diff=3.33e-09
+table1,table1|Macrominerals|G1-G2|dunn_z,dunn_z,PASS,"ours=-1.9814452 published=-1.9814452 range=[-2.1675021, -1.7968246]"
+table1,table1|Macrominerals|G1-G2|p_unadjusted,p_unadjusted,PASS,"ours=0.047541373 published=0.047541373 range=[0.030196592, 0.072363477]"
+table1,table1|Macrominerals|G1-G2|holm_p,holm_p,PASS,"ours=0.28524824 published=0.28524824 range=[0.21137614, 0.43418086]"
+table1,table1|Macrominerals|G1-G2|cliff_delta,cliff_delta,PASS,"ours=-0.42763158 published=-0.42763158 range=[-0.42763158, -0.42763158]"
+table1,table1|Macrominerals|G1-G2|bh_q_pool90,bh_q_pool90,PASS,"ours=0.14754219 published=0.14754219 range=[0.11453954, 0.30891892]"
+table1,table1|Macrominerals|G1-G3|median1,median1,PASS,ours=571.30167 published=571.30167 diff=3.33e-09
+table1,table1|Macrominerals|G1-G3|median2,median2,PASS,ours=647.29956 published=647.29956 diff=3.33e-09
+table1,table1|Macrominerals|G1-G3|median_difference,median_difference,PASS,ours=-75.99789 published=-75.99789 diff=6.67e-09
+table1,table1|Macrominerals|G1-G3|dunn_z,dunn_z,PASS,"ours=-3.4206721 published=-3.4206721 range=[-3.5871993, -3.071382]"
+table1,table1|Macrominerals|G1-G3|p_unadjusted,p_unadjusted,PASS,"ours=0.00062466598 published=0.00062466598 range=[0.00033424884, 0.0021307033]"
+table1,table1|Macrominerals|G1-G3|holm_p,holm_p,PASS,"ours=0.0049973278 published=0.0049973278 range=[0.0026739907, 0.017045626]"
+table1,table1|Macrominerals|G1-G3|cliff_delta,cliff_delta,PASS,"ours=-0.625387 published=-0.625387 range=[-0.625387, -0.625387]"
+table1,table1|Macrominerals|G1-G3|bh_q_pool90,bh_q_pool90,PASS_TIE,"ours=0.0091812378 published=0.0093416469 range=[0.0050863969, 0.010599874]"
+table1,table1|Macrominerals|G1-G4|median1,median1,PASS,ours=571.30167 published=571.30167 diff=3.33e-09
+table1,table1|Macrominerals|G1-G4|median2,median2,PASS,ours=683.50978 published=683.50978 diff=2.22e-09
+table1,table1|Macrominerals|G1-G4|median_difference,median_difference,PASS,ours=-112.20811 published=-112.20811 diff=1.11e-09
+table1,table1|Macrominerals|G1-G4|dunn_z,dunn_z,PASS,"ours=-3.7735735 published=-3.7735735 range=[-3.8589325, -3.5961399]"
+table1,table1|Macrominerals|G1-G4|p_unadjusted,p_unadjusted,PASS,"ours=0.00016092577 published=0.00016092577 range=[0.00011388337, 0.00032297415]"
+table1,table1|Macrominerals|G1-G4|holm_p,holm_p,PASS,"ours=0.0014483319 published=0.0014483319 range=[0.0010249504, 0.0029067673]"
+table1,table1|Macrominerals|G1-G4|cliff_delta,cliff_delta,PASS,"ours=-0.64631579 published=-0.64631579 range=[-0.64631579, -0.64631579]"
+table1,table1|Macrominerals|G1-G4|bh_q_pool90,bh_q_pool90,PASS,"ours=0.004827773 published=0.004827773 range=[0.0035143098, 0.0072963914]"
+table1,table1|Macrominerals|G1-G5|median1,median1,PASS,ours=571.30167 published=571.30167 diff=3.33e-09
+table1,table1|Macrominerals|G1-G5|median2,median2,PASS,ours=733.52333 published=733.52333 diff=0.00e+00
+table1,table1|Macrominerals|G1-G5|median_difference,median_difference,PASS,ours=-162.22167 published=-162.22167 diff=3.33e-09
+table1,table1|Macrominerals|G1-G5|dunn_z,dunn_z,PASS,"ours=-4.4022739 published=-4.4022739 range=[-4.481026, -4.2108551]"
+table1,table1|Macrominerals|G1-G5|p_unadjusted,p_unadjusted,PASS,"ours=1.0712222e-05 published=1.0712222e-05 range=[7.4285071e-06, 2.5440587e-05]"
+table1,table1|Macrominerals|G1-G5|holm_p,holm_p,PASS,"ours=0.00010712222 published=0.00010712222 range=[7.4285071e-05, 0.00025440587]"
+table1,table1|Macrominerals|G1-G5|cliff_delta,cliff_delta,PASS,"ours=-0.80549199 published=-0.80549199 range=[-0.80549199, -0.80549199]"
+table1,table1|Macrominerals|G1-G5|bh_q_pool90,bh_q_pool90,PASS,"ours=0.00096409998 published=0.00096409998 range=[0.00053275085, 0.0021597203]"
+table1,table1|Macrominerals|G2-G3|median1,median1,PASS,ours=600 published=600 diff=0.00e+00
+table1,table1|Macrominerals|G2-G3|median2,median2,PASS,ours=647.29956 published=647.29956 diff=3.33e-09
+table1,table1|Macrominerals|G2-G3|median_difference,median_difference,PASS,ours=-47.299556 published=-47.299556 diff=3.33e-09
+table1,table1|Macrominerals|G2-G3|dunn_z,dunn_z,PASS,"ours=-1.3483838 published=-1.3483838 range=[-1.5240717, -1.0467528]"
+table1,table1|Macrominerals|G2-G3|p_unadjusted,p_unadjusted,PASS,"ours=0.17753496 published=0.17753496 range=[0.12749081, 0.29521361]"
+table1,table1|Macrominerals|G2-G3|holm_p,holm_p,PASS,"ours=0.71013986 published=0.71013986 range=[0.54185946, 1]"
+table1,table1|Macrominerals|G2-G3|cliff_delta,cliff_delta,PASS,"ours=-0.23529412 published=-0.23529412 range=[-0.23529412, -0.23529412]"
+table1,table1|Macrominerals|G2-G3|bh_q_pool90,bh_q_pool90,PASS,"ours=0.42047755 published=0.42047755 range=[0.24038405, 0.480009]"
+table1,table1|Macrominerals|G2-G4|median1,median1,PASS,ours=600 published=600 diff=0.00e+00
+table1,table1|Macrominerals|G2-G4|median2,median2,PASS,ours=683.50978 published=683.50978 diff=2.22e-09
+table1,table1|Macrominerals|G2-G4|median_difference,median_difference,PASS,ours=-83.509778 published=-83.509778 diff=2.22e-09
+table1,table1|Macrominerals|G2-G4|dunn_z,dunn_z,PASS,"ours=-1.4873318 published=-1.4873318 range=[-1.6055542, -1.3419257]"
+table1,table1|Macrominerals|G2-G4|p_unadjusted,p_unadjusted,PASS,"ours=0.13692719 published=0.13692719 range=[0.10837189, 0.1796201]"
+table1,table1|Macrominerals|G2-G4|holm_p,holm_p,PASS,"ours=0.68463596 published=0.68463596 range=[0.54185946, 0.89810049]"
+table1,table1|Macrominerals|G2-G4|cliff_delta,cliff_delta,PASS,"ours=-0.295 published=-0.295 range=[-0.295, -0.295]"
+table1,table1|Macrominerals|G2-G4|bh_q_pool90,bh_q_pool90,PASS,"ours=0.34231798 published=0.34231798 range=[0.22690415, 0.41770419]"
+table1,table1|Macrominerals|G2-G5|median1,median1,PASS,ours=600 published=600 diff=0.00e+00
+table1,table1|Macrominerals|G2-G5|median2,median2,PASS,ours=733.52333 published=733.52333 diff=0.00e+00
+table1,table1|Macrominerals|G2-G5|median_difference,median_difference,PASS,ours=-133.52333 published=-133.52333 diff=0.00e+00
+table1,table1|Macrominerals|G2-G5|dunn_z,dunn_z,PASS,"ours=-2.1270605 published=-2.1270605 range=[-2.2409518, -1.9745485]"
+table1,table1|Macrominerals|G2-G5|p_unadjusted,p_unadjusted,PASS,"ours=0.033415054 published=0.033415054 range=[0.025029196, 0.048319407]"
+table1,table1|Macrominerals|G2-G5|holm_p,holm_p,PASS,"ours=0.23390538 published=0.23390538 range=[0.17520437, 0.29848714]"
+table1,table1|Macrominerals|G2-G5|cliff_delta,cliff_delta,PASS,"ours=-0.4375 published=-0.4375 range=[-0.4375, -0.4375]"
+table1,table1|Macrominerals|G2-G5|bh_q_pool90,bh_q_pool90,PASS,"ours=0.12246394 published=0.12246394 range=[0.069089711, 0.14352184]"
+table1,table1|Macrominerals|G3-G4|median1,median1,PASS,ours=647.29956 published=647.29956 diff=3.33e-09
+table1,table1|Macrominerals|G3-G4|median2,median2,PASS,ours=683.50978 published=683.50978 diff=2.22e-09
+table1,table1|Macrominerals|G3-G4|median_difference,median_difference,PASS,ours=-36.210221 published=-36.210221 diff=5.56e-09
+table1,table1|Macrominerals|G3-G4|dunn_z,dunn_z,PASS,"ours=-0.020727199 published=-0.020727199 range=[-0.25069453, 0.11171373]"
+table1,table1|Macrominerals|G3-G4|p_unadjusted,p_unadjusted,PASS,"ours=0.98346327 published=0.98346327 range=[0.80205029, 0.99897054]"
+table1,table1|Macrominerals|G3-G4|holm_p,holm_p,PASS,"ours=1 published=1 range=[1, 1]"
+table1,table1|Macrominerals|G3-G4|cliff_delta,cliff_delta,PASS,"ours=0.0094117647 published=0.0094117647 range=[0.0094117647, 0.0094117647]"
+table1,table1|Macrominerals|G3-G4|bh_q_pool90,bh_q_pool90,PASS,"ours=0.99694686 published=0.99694686 range=[0.95603976, 0.99986663]"
+table1,table1|Macrominerals|G3-G5|median1,median1,PASS,ours=647.29956 published=647.29956 diff=3.33e-09
+table1,table1|Macrominerals|G3-G5|median2,median2,PASS,ours=733.52333 published=733.52333 diff=0.00e+00
+table1,table1|Macrominerals|G3-G5|median_difference,median_difference,PASS,ours=-86.223778 published=-86.223778 diff=3.33e-09
+table1,table1|Macrominerals|G3-G5|dunn_z,dunn_z,PASS,"ours=-0.6965436 published=-0.6965436 range=[-0.92669305, -0.57233633]"
+table1,table1|Macrominerals|G3-G5|p_unadjusted,p_unadjusted,PASS,"ours=0.48608846 published=0.48608846 range=[0.35408593, 0.56709414]"
+table1,table1|Macrominerals|G3-G5|holm_p,holm_p,PASS,"ours=1 published=1 range=[1, 1]"
+table1,table1|Macrominerals|G3-G5|cliff_delta,cliff_delta,PASS,"ours=-0.089514066 published=-0.089514066 range=[-0.089514066, -0.089514066]"
+table1,table1|Macrominerals|G3-G5|bh_q_pool90,bh_q_pool90,PASS,"ours=0.6835619 published=0.6835619 range=[0.630575, 0.79895624]"
+table1,table1|Macrominerals|G4-G5|median1,median1,PASS,ours=683.50978 published=683.50978 diff=2.22e-09
+table1,table1|Macrominerals|G4-G5|median2,median2,PASS,ours=733.52333 published=733.52333 diff=0.00e+00
+table1,table1|Macrominerals|G4-G5|median_difference,median_difference,PASS,ours=-50.013556 published=-50.013556 diff=2.22e-09
+table1,table1|Macrominerals|G4-G5|dunn_z,dunn_z,PASS,"ours=-0.74853477 published=-0.74853477 range=[-0.78345941, -0.72463336]"
+table1,table1|Macrominerals|G4-G5|p_unadjusted,p_unadjusted,PASS,"ours=0.45413766 published=0.45413766 range=[0.43335738, 0.46867699]"
+table1,table1|Macrominerals|G4-G5|holm_p,holm_p,PASS,"ours=1 published=1 range=[1, 1]"
+table1,table1|Macrominerals|G4-G5|cliff_delta,cliff_delta,PASS,"ours=-0.11478261 published=-0.11478261 range=[-0.11478261, -0.11478261]"
+table1,table1|Macrominerals|G4-G5|bh_q_pool90,bh_q_pool90,PASS,"ours=0.64876808 published=0.64876808 range=[0.63781805, 0.67811548]"
+table1,table1|Trace elements|G1-G2|median1,median1,PASS,ours=1.5138861 published=1.5138861 diff=1.74e-09
+table1,table1|Trace elements|G1-G2|median2,median2,PASS,ours=1.7209518 published=1.7209518 diff=2.62e-09
+table1,table1|Trace elements|G1-G2|median_difference,median_difference,PASS,ours=-0.20706574 published=-0.20706575 diff=4.35e-09
+table1,table1|Trace elements|G1-G2|dunn_z,dunn_z,PASS,"ours=-0.61352434 published=-0.61352434 range=[-0.61352434, -0.61352434]"
+table1,table1|Trace elements|G1-G2|p_unadjusted,p_unadjusted,PASS,"ours=0.53952969 published=0.53952969 range=[0.53952969, 0.53952969]"
+table1,table1|Trace elements|G1-G2|holm_p,holm_p,PASS,"ours=1 published=1 range=[1, 1]"
+table1,table1|Trace elements|G1-G2|cliff_delta,cliff_delta,PASS,"ours=-0.24342105 published=-0.24342105 range=[-0.24342105, -0.24342105]"
+table1,table1|Trace elements|G1-G2|bh_q_pool90,bh_q_pool90,PASS,"ours=0.74704111 published=0.74704111 range=[0.74704111, 0.75871363]"
+table1,table1|Trace elements|G1-G3|median1,median1,PASS,ours=1.5138861 published=1.5138861 diff=1.74e-09
+table1,table1|Trace elements|G1-G3|median2,median2,PASS,ours=1.181 published=1.181 diff=2.22e-16
+table1,table1|Trace elements|G1-G3|median_difference,median_difference,PASS,ours=0.33288608 published=0.33288608 diff=1.74e-09
+table1,table1|Trace elements|G1-G3|dunn_z,dunn_z,PASS,"ours=1.6311842 published=1.6311842 range=[1.6311842, 1.6311842]"
+table1,table1|Trace elements|G1-G3|p_unadjusted,p_unadjusted,PASS,"ours=0.10285147 published=0.10285147 range=[0.10285147, 0.10285147]"
+table1,table1|Trace elements|G1-G3|holm_p,holm_p,PASS,"ours=0.51425734 published=0.51425734 range=[0.51425734, 0.51425734]"
+table1,table1|Trace elements|G1-G3|cliff_delta,cliff_delta,PASS,"ours=0.22600619 published=0.22600619 range=[0.22600619, 0.22600619]"
+table1,table1|Trace elements|G1-G3|bh_q_pool90,bh_q_pool90,PASS,"ours=0.28926976 published=0.28926976 range=[0.28050401, 0.29860104]"
+table1,table1|Trace elements|G1-G4|median1,median1,PASS,ours=1.5138861 published=1.5138861 diff=1.74e-09
+table1,table1|Trace elements|G1-G4|median2,median2,PASS,ours=1.07 published=1.07 diff=2.22e-16
+table1,table1|Trace elements|G1-G4|median_difference,median_difference,PASS,ours=0.44388608 published=0.44388608 diff=1.74e-09
+table1,table1|Trace elements|G1-G4|dunn_z,dunn_z,PASS,"ours=2.7237986 published=2.7237986 range=[2.7237986, 2.7237986]"
+table1,table1|Trace elements|G1-G4|p_unadjusted,p_unadjusted,PASS,"ours=0.0064535854 published=0.0064535854 range=[0.0064535854, 0.0064535854]"
+table1,table1|Trace elements|G1-G4|holm_p,holm_p,PASS,"ours=0.045175098 published=0.045175098 range=[0.045175098, 0.045175098]"
+table1,table1|Trace elements|G1-G4|cliff_delta,cliff_delta,PASS,"ours=0.54526316 published=0.54526316 range=[0.54526316, 0.54526316]"
+table1,table1|Trace elements|G1-G4|bh_q_pool90,bh_q_pool90,PASS,"ours=0.036301418 published=0.036301418 range=[0.034990641, 0.036301418]"
+table1,table1|Trace elements|G1-G5|median1,median1,PASS,ours=1.5138861 published=1.5138861 diff=1.74e-09
+table1,table1|Trace elements|G1-G5|median2,median2,PASS,ours=0.7573 published=0.7573 diff=0.00e+00
+table1,table1|Trace elements|G1-G5|median_difference,median_difference,PASS,ours=0.75658608 published=0.75658608 diff=1.74e-09
+table1,table1|Trace elements|G1-G5|dunn_z,dunn_z,PASS,"ours=3.3734583 published=3.3734583 range=[3.3734583, 3.3734583]"
+table1,table1|Trace elements|G1-G5|p_unadjusted,p_unadjusted,PASS,"ours=0.00074230295 published=0.00074230295 range=[0.00074230295, 0.00074230295]"
+table1,table1|Trace elements|G1-G5|holm_p,holm_p,PASS,"ours=0.0066807266 published=0.0066807266 range=[0.0066807266, 0.0066807266]"
+table1,table1|Trace elements|G1-G5|cliff_delta,cliff_delta,PASS,"ours=0.68878719 published=0.68878719 range=[0.68878719, 0.68878719]"
+table1,table1|Trace elements|G1-G5|bh_q_pool90,bh_q_pool90,PASS_TIE,"ours=0.0091812378 published=0.0093416469 range=[0.0091812378, 0.010599874]"
+table1,table1|Trace elements|G2-G3|median1,median1,PASS,ours=1.7209518 published=1.7209518 diff=2.62e-09
+table1,table1|Trace elements|G2-G3|median2,median2,PASS,ours=1.181 published=1.181 diff=2.22e-16
+table1,table1|Trace elements|G2-G3|median_difference,median_difference,PASS,ours=0.53995182 published=0.53995183 diff=2.62e-09
+table1,table1|Trace elements|G2-G3|dunn_z,dunn_z,PASS,"ours=2.1611005 published=2.1611005 range=[2.1611005, 2.1611005]"
+table1,table1|Trace elements|G2-G3|p_unadjusted,p_unadjusted,PASS,"ours=0.030687579 published=0.030687579 range=[0.030687579, 0.030687579]"
+table1,table1|Trace elements|G2-G3|holm_p,holm_p,PASS,"ours=0.18412547 published=0.18412547 range=[0.18412547, 0.18412547]"
+table1,table1|Trace elements|G2-G3|cliff_delta,cliff_delta,PASS,"ours=0.35294118 published=0.35294118 range=[0.35294118, 0.35294118]"
+table1,table1|Trace elements|G2-G3|bh_q_pool90,bh_q_pool90,PASS,"ours=0.12008183 published=0.12008183 range=[0.11507842, 0.12008183]"
+table1,table1|Trace elements|G2-G4|median1,median1,PASS,ours=1.7209518 published=1.7209518 diff=2.62e-09
+table1,table1|Trace elements|G2-G4|median2,median2,PASS,ours=1.07 published=1.07 diff=2.22e-16
+table1,table1|Trace elements|G2-G4|median_difference,median_difference,PASS,ours=0.65095182 published=0.65095183 diff=2.62e-09
+table1,table1|Trace elements|G2-G4|dunn_z,dunn_z,PASS,"ours=3.2395911 published=3.2395911 range=[3.2395911, 3.2395911]"
+table1,table1|Trace elements|G2-G4|p_unadjusted,p_unadjusted,PASS,"ours=0.0011970124 published=0.0011970124 range=[0.0011970124, 0.0011970124]"
+table1,table1|Trace elements|G2-G4|holm_p,holm_p,PASS,"ours=0.0095760992 published=0.0095760992 range=[0.0095760992, 0.0095760992]"
+table1,table1|Trace elements|G2-G4|cliff_delta,cliff_delta,PASS,"ours=0.58 published=0.58 range=[0.58, 0.58]"
+table1,table1|Trace elements|G2-G4|bh_q_pool90,bh_q_pool90,PASS,"ours=0.0097937379 published=0.0097937379 range=[0.0097937379, 0.010599874]"
+table1,table1|Trace elements|G2-G5|median1,median1,PASS,ours=1.7209518 published=1.7209518 diff=2.62e-09
+table1,table1|Trace elements|G2-G5|median2,median2,PASS,ours=0.7573 published=0.7573 diff=0.00e+00
+table1,table1|Trace elements|G2-G5|median_difference,median_difference,PASS,ours=0.96365182 published=0.96365183 diff=2.62e-09
+table1,table1|Trace elements|G2-G5|dunn_z,dunn_z,PASS,"ours=3.8520279 published=3.8520279 range=[3.8520279, 3.8520279]"
+table1,table1|Trace elements|G2-G5|p_unadjusted,p_unadjusted,PASS,"ours=0.00011714366 published=0.00011714366 range=[0.00011714366, 0.00011714366]"
+table1,table1|Trace elements|G2-G5|holm_p,holm_p,PASS,"ours=0.0011714366 published=0.0011714366 range=[0.0011714366, 0.0011714366]"
+table1,table1|Trace elements|G2-G5|cliff_delta,cliff_delta,PASS,"ours=0.71195652 published=0.71195652 range=[0.71195652, 0.71195652]"
+table1,table1|Trace elements|G2-G5|bh_q_pool90,bh_q_pool90,PASS,"ours=0.004827773 published=0.004827773 range=[0.0035143098, 0.0052714647]"
+table1,table1|Trace elements|G3-G4|median1,median1,PASS,ours=1.181 published=1.181 diff=2.22e-16
+table1,table1|Trace elements|G3-G4|median2,median2,PASS,ours=1.07 published=1.07 diff=2.22e-16
+table1,table1|Trace elements|G3-G4|median_difference,median_difference,PASS,ours=0.111 published=0.111 diff=0.00e+00
+table1,table1|Trace elements|G3-G4|dunn_z,dunn_z,PASS,"ours=0.9047875 published=0.9047875 range=[0.9047875, 0.9047875]"
+table1,table1|Trace elements|G3-G4|p_unadjusted,p_unadjusted,PASS,"ours=0.36557798 published=0.36557798 range=[0.36557798, 0.36557798]"
+table1,table1|Trace elements|G3-G4|holm_p,holm_p,PASS,"ours=1 published=1 range=[1, 1]"
+table1,table1|Trace elements|G3-G4|cliff_delta,cliff_delta,PASS,"ours=0.10588235 published=0.10588235 range=[0.10588235, 0.10588235]"
+table1,table1|Trace elements|G3-G4|bh_q_pool90,bh_q_pool90,PASS,"ours=0.56727617 published=0.56727617 range=[0.56727617, 0.58753603]"
+table1,table1|Trace elements|G3-G5|median1,median1,PASS,ours=1.181 published=1.181 diff=2.22e-16
+table1,table1|Trace elements|G3-G5|median2,median2,PASS,ours=0.7573 published=0.7573 diff=0.00e+00
+table1,table1|Trace elements|G3-G5|median_difference,median_difference,PASS,ours=0.4237 published=0.4237 diff=2.22e-16
+table1,table1|Trace elements|G3-G5|dunn_z,dunn_z,PASS,"ours=1.5671783 published=1.5671783 range=[1.5671783, 1.5671783]"
+table1,table1|Trace elements|G3-G5|p_unadjusted,p_unadjusted,PASS,"ours=0.11707301 published=0.11707301 range=[0.11707301, 0.11707301]"
+table1,table1|Trace elements|G3-G5|holm_p,holm_p,PASS,"ours=0.51425734 published=0.51425734 range=[0.51425734, 0.51425734]"
+table1,table1|Trace elements|G3-G5|cliff_delta,cliff_delta,PASS,"ours=0.22250639 published=0.22250639 range=[0.22250639, 0.22250639]"
+table1,table1|Trace elements|G3-G5|bh_q_pool90,bh_q_pool90,PASS,"ours=0.30989916 published=0.30989916 range=[0.29268254, 0.31021762]"
+table1,table1|Trace elements|G4-G5|median1,median1,PASS,ours=1.07 published=1.07 diff=2.22e-16
+table1,table1|Trace elements|G4-G5|median2,median2,PASS,ours=0.7573 published=0.7573 diff=0.00e+00
+table1,table1|Trace elements|G4-G5|median_difference,median_difference,PASS,ours=0.3127 published=0.3127 diff=2.22e-16
+table1,table1|Trace elements|G4-G5|dunn_z,dunn_z,PASS,"ours=0.7504537 published=0.7504537 range=[0.7504537, 0.7504537]"
+table1,table1|Trace elements|G4-G5|p_unadjusted,p_unadjusted,PASS,"ours=0.4529815 published=0.4529815 range=[0.4529815, 0.4529815]"
+table1,table1|Trace elements|G4-G5|holm_p,holm_p,PASS,"ours=1 published=1 range=[1, 1]"
+table1,table1|Trace elements|G4-G5|cliff_delta,cliff_delta,PASS,"ours=0.12 published=0.12 range=[0.12, 0.12]"
+table1,table1|Trace elements|G4-G5|bh_q_pool90,bh_q_pool90,PASS,"ours=0.64876808 published=0.64876808 range=[0.63781805, 0.66918615]"
+table1,table1|NRF9.2 (adapted scenario)|G1-G2|median1,median1,PASS,ours=110.64599 published=110.64599 diff=1.17e-09
+table1,table1|NRF9.2 (adapted scenario)|G1-G2|median2,median2,PASS,ours=112.57862 published=112.57862 diff=7.34e-10
+table1,table1|NRF9.2 (adapted scenario)|G1-G2|median_difference,median_difference,PASS,ours=-1.93263 published=-1.93263 diff=4.33e-10
+table1,table1|NRF9.2 (adapted scenario)|G1-G2|dunn_z,dunn_z,PASS,"ours=0.01771067 published=0.01771067 range=[0.01771067, 0.01771067]"
+table1,table1|NRF9.2 (adapted scenario)|G1-G2|p_unadjusted,p_unadjusted,PASS,"ours=0.98586967 published=0.98586967 range=[0.98586967, 0.98586967]"
+table1,table1|NRF9.2 (adapted scenario)|G1-G2|holm_p,holm_p,PASS,"ours=1 published=1 range=[1, 1]"
+table1,table1|NRF9.2 (adapted scenario)|G1-G2|cliff_delta,cliff_delta,PASS,"ours=-0.039473684 published=-0.039473684 range=[-0.039473684, -0.039473684]"
+table1,table1|NRF9.2 (adapted scenario)|G1-G2|bh_q_pool90,bh_q_pool90,PASS,"ours=0.99694686 published=0.99694686 range=[0.98586967, 0.99986663]"
+table1,table1|NRF9.2 (adapted scenario)|G1-G3|median1,median1,PASS,ours=110.64599 published=110.64599 diff=1.17e-09
+table1,table1|NRF9.2 (adapted scenario)|G1-G3|median2,median2,PASS,ours=114.56665 published=114.56665 diff=4.98e-09
+table1,table1|NRF9.2 (adapted scenario)|G1-G3|median_difference,median_difference,PASS,ours=-3.9206577 published=-3.9206577 diff=6.15e-09
+table1,table1|NRF9.2 (adapted scenario)|G1-G3|dunn_z,dunn_z,PASS,"ours=0.2157651 published=0.2157651 range=[0.2157651, 0.2157651]"
+table1,table1|NRF9.2 (adapted scenario)|G1-G3|p_unadjusted,p_unadjusted,PASS,"ours=0.82917085 published=0.82917085 range=[0.82917085, 0.82917085]"
+table1,table1|NRF9.2 (adapted scenario)|G1-G3|holm_p,holm_p,PASS,"ours=1 published=1 range=[1, 1]"
+table1,table1|NRF9.2 (adapted scenario)|G1-G3|cliff_delta,cliff_delta,PASS,"ours=0.095975232 published=0.095975232 range=[0.095975232, 0.095975232]"
+table1,table1|NRF9.2 (adapted scenario)|G1-G3|bh_q_pool90,bh_q_pool90,PASS,"ours=0.94462502 published=0.94462502 range=[0.92917331, 0.95586855]"
+table1,table1|NRF9.2 (adapted scenario)|G1-G4|median1,median1,PASS,ours=110.64599 published=110.64599 diff=1.17e-09
+table1,table1|NRF9.2 (adapted scenario)|G1-G4|median2,median2,PASS,ours=131.10231 published=131.10231 diff=2.65e-09
+table1,table1|NRF9.2 (adapted scenario)|G1-G4|median_difference,median_difference,PASS,ours=-20.456319 published=-20.456319 diff=1.48e-09
+table1,table1|NRF9.2 (adapted scenario)|G1-G4|dunn_z,dunn_z,PASS,"ours=-0.99472056 published=-0.99472056 range=[-0.99472056, -0.99472056]"
+table1,table1|NRF9.2 (adapted scenario)|G1-G4|p_unadjusted,p_unadjusted,PASS,"ours=0.31987219 published=0.31987219 range=[0.31987219, 0.31987219]"
+table1,table1|NRF9.2 (adapted scenario)|G1-G4|holm_p,holm_p,PASS,"ours=1 published=1 range=[1, 1]"
+table1,table1|NRF9.2 (adapted scenario)|G1-G4|cliff_delta,cliff_delta,PASS,"ours=-0.15789474 published=-0.15789474 range=[-0.15789474, -0.15789474]"
+table1,table1|NRF9.2 (adapted scenario)|G1-G4|bh_q_pool90,bh_q_pool90,PASS_TIE,"ours=0.53971044 published=0.5415653 range=[0.53025328, 0.55897244]"
+table1,table1|NRF9.2 (adapted scenario)|G1-G5|median1,median1,PASS,ours=110.64599 published=110.64599 diff=1.17e-09
+table1,table1|NRF9.2 (adapted scenario)|G1-G5|median2,median2,PASS,ours=151.81087 published=151.81087 diff=5.03e-10
+table1,table1|NRF9.2 (adapted scenario)|G1-G5|median_difference,median_difference,PASS,ours=-41.164874 published=-41.164874 diff=6.63e-10
+table1,table1|NRF9.2 (adapted scenario)|G1-G5|dunn_z,dunn_z,PASS,"ours=-2.8765608 published=-2.8765608 range=[-2.8765608, -2.8765608]"
+table1,table1|NRF9.2 (adapted scenario)|G1-G5|p_unadjusted,p_unadjusted,PASS,"ours=0.0040203477 published=0.0040203477 range=[0.0040203477, 0.0040203477]"
+table1,table1|NRF9.2 (adapted scenario)|G1-G5|holm_p,holm_p,PASS,"ours=0.036183129 published=0.036183129 range=[0.036183129, 0.036183129]"
+table1,table1|NRF9.2 (adapted scenario)|G1-G5|cliff_delta,cliff_delta,PASS,"ours=-0.54691076 published=-0.54691076 range=[-0.54691076, -0.54691076]"
+table1,table1|NRF9.2 (adapted scenario)|G1-G5|bh_q_pool90,bh_q_pool90,PASS,"ours=0.027833177 published=0.027833177 range=[0.027833177, 0.027833177]"
+table1,table1|NRF9.2 (adapted scenario)|G2-G3|median1,median1,PASS,ours=112.57862 published=112.57862 diff=7.34e-10
+table1,table1|NRF9.2 (adapted scenario)|G2-G3|median2,median2,PASS,ours=114.56665 published=114.56665 diff=4.98e-09
+table1,table1|NRF9.2 (adapted scenario)|G2-G3|median_difference,median_difference,PASS,ours=-1.9880277 published=-1.9880277 diff=5.71e-09
+table1,table1|NRF9.2 (adapted scenario)|G2-G3|dunn_z,dunn_z,PASS,"ours=0.18955107 published=0.18955107 range=[0.18955107, 0.18955107]"
+table1,table1|NRF9.2 (adapted scenario)|G2-G3|p_unadjusted,p_unadjusted,PASS,"ours=0.84966093 published=0.84966093 range=[0.84966093, 0.84966093]"
+table1,table1|NRF9.2 (adapted scenario)|G2-G3|holm_p,holm_p,PASS,"ours=1 published=1 range=[1, 1]"
+table1,table1|NRF9.2 (adapted scenario)|G2-G3|cliff_delta,cliff_delta,PASS,"ours=0.044117647 published=0.044117647 range=[0.044117647, 0.044117647]"
+table1,table1|NRF9.2 (adapted scenario)|G2-G3|bh_q_pool90,bh_q_pool90,PASS,"ours=0.95586855 published=0.95586855 range=[0.92917331, 0.95586855]"
+table1,table1|NRF9.2 (adapted scenario)|G2-G4|median1,median1,PASS,ours=112.57862 published=112.57862 diff=7.34e-10
+table1,table1|NRF9.2 (adapted scenario)|G2-G4|median2,median2,PASS,ours=131.10231 published=131.10231 diff=2.65e-09
+table1,table1|NRF9.2 (adapted scenario)|G2-G4|median_difference,median_difference,PASS,ours=-18.523689 published=-18.523689 diff=1.91e-09
+table1,table1|NRF9.2 (adapted scenario)|G2-G4|dunn_z,dunn_z,PASS,"ours=-0.96439471 published=-0.96439471 range=[-0.96439471, -0.96439471]"
+table1,table1|NRF9.2 (adapted scenario)|G2-G4|p_unadjusted,p_unadjusted,PASS,"ours=0.33484807 published=0.33484807 range=[0.33484807, 0.33484807]"
+table1,table1|NRF9.2 (adapted scenario)|G2-G4|holm_p,holm_p,PASS,"ours=1 published=1 range=[1, 1]"
+table1,table1|NRF9.2 (adapted scenario)|G2-G4|cliff_delta,cliff_delta,PASS,"ours=-0.175 published=-0.175 range=[-0.175, -0.175]"
+table1,table1|NRF9.2 (adapted scenario)|G2-G4|bh_q_pool90,bh_q_pool90,PASS_TIE,"ours=0.53971044 published=0.5415653 range=[0.53025328, 0.5597118]"
+table1,table1|NRF9.2 (adapted scenario)|G2-G5|median1,median1,PASS,ours=112.57862 published=112.57862 diff=7.34e-10
+table1,table1|NRF9.2 (adapted scenario)|G2-G5|median2,median2,PASS,ours=151.81087 published=151.81087 diff=5.03e-10
+table1,table1|NRF9.2 (adapted scenario)|G2-G5|median_difference,median_difference,PASS,ours=-39.232244 published=-39.232244 diff=2.30e-10
+table1,table1|NRF9.2 (adapted scenario)|G2-G5|dunn_z,dunn_z,PASS,"ours=-2.7578195 published=-2.7578195 range=[-2.7578195, -2.7578195]"
+table1,table1|NRF9.2 (adapted scenario)|G2-G5|p_unadjusted,p_unadjusted,PASS,"ours=0.0058188316 published=0.0058188316 range=[0.0058188316, 0.0058188316]"
+table1,table1|NRF9.2 (adapted scenario)|G2-G5|holm_p,holm_p,PASS,"ours=0.046550652 published=0.046550652 range=[0.046550652, 0.046550652]"
+table1,table1|NRF9.2 (adapted scenario)|G2-G5|cliff_delta,cliff_delta,PASS,"ours=-0.56521739 published=-0.56521739 range=[-0.56521739, -0.56521739]"
+table1,table1|NRF9.2 (adapted scenario)|G2-G5|bh_q_pool90,bh_q_pool90,PASS,"ours=0.034912989 published=0.034912989 range=[0.034912989, 0.034912989]"
+table1,table1|NRF9.2 (adapted scenario)|G3-G4|median1,median1,PASS,ours=114.56665 published=114.56665 diff=4.98e-09
+table1,table1|NRF9.2 (adapted scenario)|G3-G4|median2,median2,PASS,ours=131.10231 published=131.10231 diff=2.65e-09
+table1,table1|NRF9.2 (adapted scenario)|G3-G4|median_difference,median_difference,PASS,ours=-16.535662 published=-16.535662 diff=7.63e-09
+table1,table1|NRF9.2 (adapted scenario)|G3-G4|dunn_z,dunn_z,PASS,"ours=-1.1921936 published=-1.1921936 range=[-1.1921936, -1.1921936]"
+table1,table1|NRF9.2 (adapted scenario)|G3-G4|p_unadjusted,p_unadjusted,PASS,"ours=0.23318533 published=0.23318533 range=[0.23318533, 0.23318533]"
+table1,table1|NRF9.2 (adapted scenario)|G3-G4|holm_p,holm_p,PASS,"ours=1 published=1 range=[1, 1]"
+table1,table1|NRF9.2 (adapted scenario)|G3-G4|cliff_delta,cliff_delta,PASS,"ours=-0.20470588 published=-0.20470588 range=[-0.20470588, -0.20470588]"
+table1,table1|NRF9.2 (adapted scenario)|G3-G4|bh_q_pool90,bh_q_pool90,PASS,"ours=0.47697 published=0.47697 range=[0.46716199, 0.48806233]"
+table1,table1|NRF9.2 (adapted scenario)|G3-G5|median1,median1,PASS,ours=114.56665 published=114.56665 diff=4.98e-09
+table1,table1|NRF9.2 (adapted scenario)|G3-G5|median2,median2,PASS,ours=151.81087 published=151.81087 diff=5.03e-10
+table1,table1|NRF9.2 (adapted scenario)|G3-G5|median_difference,median_difference,PASS,ours=-37.244217 published=-37.244217 diff=5.48e-09
+table1,table1|NRF9.2 (adapted scenario)|G3-G5|dunn_z,dunn_z,PASS,"ours=-3.0133592 published=-3.0133592 range=[-3.0133592, -3.0133592]"
+table1,table1|NRF9.2 (adapted scenario)|G3-G5|p_unadjusted,p_unadjusted,PASS,"ours=0.0025837287 published=0.0025837287 range=[0.0025837287, 0.0025837287]"
+table1,table1|NRF9.2 (adapted scenario)|G3-G5|holm_p,holm_p,PASS,"ours=0.025837287 published=0.025837287 range=[0.025837287, 0.025837287]"
+table1,table1|NRF9.2 (adapted scenario)|G3-G5|cliff_delta,cliff_delta,PASS,"ours=-0.52429668 published=-0.52429668 range=[-0.52429668, -0.52429668]"
+table1,table1|NRF9.2 (adapted scenario)|G3-G5|bh_q_pool90,bh_q_pool90,PASS,"ours=0.019377965 published=0.019377965 range=[0.019377965, 0.019377965]"
+table1,table1|NRF9.2 (adapted scenario)|G4-G5|median1,median1,PASS,ours=131.10231 published=131.10231 diff=2.65e-09
+table1,table1|NRF9.2 (adapted scenario)|G4-G5|median2,median2,PASS,ours=151.81087 published=151.81087 diff=5.03e-10
+table1,table1|NRF9.2 (adapted scenario)|G4-G5|median_difference,median_difference,PASS,ours=-20.708555 published=-20.708555 diff=2.14e-09
+table1,table1|NRF9.2 (adapted scenario)|G4-G5|dunn_z,dunn_z,PASS,"ours=-2.0386945 published=-2.0386945 range=[-2.0386945, -2.0386945]"
+table1,table1|NRF9.2 (adapted scenario)|G4-G5|p_unadjusted,p_unadjusted,PASS,"ours=0.041480525 published=0.041480525 range=[0.041480525, 0.041480525]"
+table1,table1|NRF9.2 (adapted scenario)|G4-G5|holm_p,holm_p,PASS,"ours=0.29036368 published=0.29036368 range=[0.29036368, 0.29036368]"
+table1,table1|NRF9.2 (adapted scenario)|G4-G5|cliff_delta,cliff_delta,PASS,"ours=-0.31478261 published=-0.31478261 range=[-0.31478261, -0.31478261]"
+table1,table1|NRF9.2 (adapted scenario)|G4-G5|bh_q_pool90,bh_q_pool90,PASS,"ours=0.13826842 published=0.13826842 range=[0.13333026, 0.13826842]"
+table1,table1|Omega-6/omega-3|G1-G2|median1,median1,PASS,ours=1.3229199 published=1.3229199 diff=3.18e-09
+table1,table1|Omega-6/omega-3|G1-G2|median2,median2,PASS,ours=1.3585588 published=1.3585588 diff=1.79e-09
+table1,table1|Omega-6/omega-3|G1-G2|median_difference,median_difference,PASS,ours=-0.035638825 published=-0.03563882 diff=4.98e-09
+table1,table1|Omega-6/omega-3|G1-G2|dunn_z,dunn_z,PASS,"ours=-0.47284147 published=-0.47284147 range=[-0.47284147, -0.47284147]"
+table1,table1|Omega-6/omega-3|G1-G2|p_unadjusted,p_unadjusted,PASS,"ours=0.63632628 published=0.63632628 range=[0.63632628, 0.63632628]"
+table1,table1|Omega-6/omega-3|G1-G2|holm_p,holm_p,PASS,"ours=0.82159936 published=0.82159936 range=[0.82159936, 0.82159936]"
+table1,table1|Omega-6/omega-3|G1-G2|cliff_delta,cliff_delta,PASS,"ours=-0.13157895 published=-0.13157895 range=[-0.13157895, -0.13157895]"
+table1,table1|Omega-6/omega-3|G1-G2|bh_q_pool90,bh_q_pool90,PASS_TIE,"ours=0.83173117 published=0.84203632 range=[0.81813379, 0.84219655]"
+table1,table1|Omega-6/omega-3|G1-G3|median1,median1,PASS,ours=1.3229199 published=1.3229199 diff=3.18e-09
+table1,table1|Omega-6/omega-3|G1-G3|median2,median2,PASS,ours=1.2177829 published=1.2177829 diff=1.66e-09
+table1,table1|Omega-6/omega-3|G1-G3|median_difference,median_difference,PASS,ours=0.10513704 published=0.10513704 diff=4.84e-09
+table1,table1|Omega-6/omega-3|G1-G3|dunn_z,dunn_z,PASS,"ours=1.1580992 published=1.1580992 range=[1.1580992, 1.1580992]"
+table1,table1|Omega-6/omega-3|G1-G3|p_unadjusted,p_unadjusted,PASS,"ours=0.24682356 published=0.24682356 range=[0.24682356, 0.24682356]"
+table1,table1|Omega-6/omega-3|G1-G3|holm_p,holm_p,PASS,"ours=0.77090431 published=0.77090431 range=[0.77090431, 0.77090431]"
+table1,table1|Omega-6/omega-3|G1-G3|cliff_delta,cliff_delta,PASS,"ours=0.20743034 published=0.20743034 range=[0.20743034, 0.20743034]"
+table1,table1|Omega-6/omega-3|G1-G3|bh_q_pool90,bh_q_pool90,PASS,"ours=0.48291566 published=0.48291566 range=[0.47112423, 0.49364712]"
+table1,table1|Omega-6/omega-3|G1-G4|median1,median1,PASS,ours=1.3229199 published=1.3229199 diff=3.18e-09
+table1,table1|Omega-6/omega-3|G1-G4|median2,median2,PASS,ours=0.65107492 published=0.65107492 diff=5.76e-10
+table1,table1|Omega-6/omega-3|G1-G4|median_difference,median_difference,PASS,ours=0.67184501 published=0.67184501 diff=3.76e-09
+table1,table1|Omega-6/omega-3|G1-G4|dunn_z,dunn_z,PASS,"ours=2.1198611 published=2.1198611 range=[2.1198611, 2.1198611]"
+table1,table1|Omega-6/omega-3|G1-G4|p_unadjusted,p_unadjusted,PASS,"ours=0.034017762 published=0.034017762 range=[0.034017762, 0.034017762]"
+table1,table1|Omega-6/omega-3|G1-G4|holm_p,holm_p,PASS,"ours=0.23812433 published=0.23812433 range=[0.23812433, 0.23812433]"
+table1,table1|Omega-6/omega-3|G1-G4|cliff_delta,cliff_delta,PASS,"ours=0.37263158 published=0.37263158 range=[0.37263158, 0.37263158]"
+table1,table1|Omega-6/omega-3|G1-G4|bh_q_pool90,bh_q_pool90,PASS,"ours=0.12246394 published=0.12246394 range=[0.12246394, 0.12756661]"
+table1,table1|Omega-6/omega-3|G1-G5|median1,median1,PASS,ours=1.3229199 published=1.3229199 diff=3.18e-09
+table1,table1|Omega-6/omega-3|G1-G5|median2,median2,PASS,ours=0.4922428 published=0.4922428 diff=1.39e-09
+table1,table1|Omega-6/omega-3|G1-G5|median_difference,median_difference,PASS,ours=0.83067713 published=0.83067713 diff=1.80e-09
+table1,table1|Omega-6/omega-3|G1-G5|dunn_z,dunn_z,PASS,"ours=3.2950945 published=3.2950945 range=[3.2950945, 3.2950945]"
+table1,table1|Omega-6/omega-3|G1-G5|p_unadjusted,p_unadjusted,PASS,"ours=0.00098388583 published=0.00098388583 range=[0.00098388583, 0.00098388583]"
+table1,table1|Omega-6/omega-3|G1-G5|holm_p,holm_p,PASS,"ours=0.0088549725 published=0.0088549725 range=[0.0088549725, 0.0088549725]"
+table1,table1|Omega-6/omega-3|G1-G5|cliff_delta,cliff_delta,PASS,"ours=0.63386728 published=0.63386728 range=[0.63386728, 0.63386728]"
+table1,table1|Omega-6/omega-3|G1-G5|bh_q_pool90,bh_q_pool90,PASS,"ours=0.0097937379 published=0.0097937379 range=[0.0097937379, 0.010599874]"
+table1,table1|Omega-6/omega-3|G2-G3|median1,median1,PASS,ours=1.3585588 published=1.3585588 diff=1.79e-09
+table1,table1|Omega-6/omega-3|G2-G3|median2,median2,PASS,ours=1.2177829 published=1.2177829 diff=1.66e-09
+table1,table1|Omega-6/omega-3|G2-G3|median_difference,median_difference,PASS,ours=0.14077586 published=0.14077586 diff=1.34e-10
+table1,table1|Omega-6/omega-3|G2-G3|dunn_z,dunn_z,PASS,"ours=1.570618 published=1.570618 range=[1.570618, 1.570618]"
+table1,table1|Omega-6/omega-3|G2-G3|p_unadjusted,p_unadjusted,PASS,"ours=0.11627141 published=0.11627141 range=[0.11627141, 0.11627141]"
+table1,table1|Omega-6/omega-3|G2-G3|holm_p,holm_p,PASS,"ours=0.58135706 published=0.58135706 range=[0.58135706, 0.58135706]"
+table1,table1|Omega-6/omega-3|G2-G3|cliff_delta,cliff_delta,PASS,"ours=0.29411765 published=0.29411765 range=[0.29411765, 0.29411765]"
+table1,table1|Omega-6/omega-3|G2-G3|bh_q_pool90,bh_q_pool90,PASS,"ours=0.30989916 published=0.30989916 range=[0.29268254, 0.31021762]"
+table1,table1|Omega-6/omega-3|G2-G4|median1,median1,PASS,ours=1.3585588 published=1.3585588 diff=1.79e-09
+table1,table1|Omega-6/omega-3|G2-G4|median2,median2,PASS,ours=0.65107492 published=0.65107492 diff=5.76e-10
+table1,table1|Omega-6/omega-3|G2-G4|median_difference,median_difference,PASS,ours=0.70748383 published=0.70748383 diff=1.22e-09
+table1,table1|Omega-6/omega-3|G2-G4|dunn_z,dunn_z,PASS,"ours=2.5163623 published=2.5163623 range=[2.5163623, 2.5163623]"
+table1,table1|Omega-6/omega-3|G2-G4|p_unadjusted,p_unadjusted,PASS,"ours=0.011857322 published=0.011857322 range=[0.011857322, 0.011857322]"
+table1,table1|Omega-6/omega-3|G2-G4|holm_p,holm_p,PASS,"ours=0.094858576 published=0.094858576 range=[0.094858576, 0.094858576]"
+table1,table1|Omega-6/omega-3|G2-G4|cliff_delta,cliff_delta,PASS,"ours=0.455 published=0.455 range=[0.455, 0.455]"
+table1,table1|Omega-6/omega-3|G2-G4|bh_q_pool90,bh_q_pool90,PASS,"ours=0.056166262 published=0.056166262 range=[0.056166262, 0.05928661]"
+table1,table1|Omega-6/omega-3|G2-G5|median1,median1,PASS,ours=1.3585588 published=1.3585588 diff=1.79e-09
+table1,table1|Omega-6/omega-3|G2-G5|median2,median2,PASS,ours=0.4922428 published=0.4922428 diff=1.39e-09
+table1,table1|Omega-6/omega-3|G2-G5|median_difference,median_difference,PASS,ours=0.86631595 published=0.86631595 diff=3.18e-09
+table1,table1|Omega-6/omega-3|G2-G5|dunn_z,dunn_z,PASS,"ours=3.6307694 published=3.6307694 range=[3.6307694, 3.6307694]"
+table1,table1|Omega-6/omega-3|G2-G5|p_unadjusted,p_unadjusted,PASS,"ours=0.0002825776 published=0.0002825776 range=[0.0002825776, 0.0002825776]"
+table1,table1|Omega-6/omega-3|G2-G5|holm_p,holm_p,PASS,"ours=0.002825776 published=0.002825776 range=[0.002825776, 0.002825776]"
+table1,table1|Omega-6/omega-3|G2-G5|cliff_delta,cliff_delta,PASS,"ours=0.68478261 published=0.68478261 range=[0.68478261, 0.68478261]"
+table1,table1|Omega-6/omega-3|G2-G5|bh_q_pool90,bh_q_pool90,PASS,"ours=0.0063579961 published=0.0063579961 range=[0.0050863969, 0.0072963914]"
+table1,table1|Omega-6/omega-3|G3-G4|median1,median1,PASS,ours=1.2177829 published=1.2177829 diff=1.66e-09
+table1,table1|Omega-6/omega-3|G3-G4|median2,median2,PASS,ours=0.65107492 published=0.65107492 diff=5.76e-10
+table1,table1|Omega-6/omega-3|G3-G4|median_difference,median_difference,PASS,ours=0.56670797 published=0.56670797 diff=1.08e-09
+table1,table1|Omega-6/omega-3|G3-G4|dunn_z,dunn_z,PASS,"ours=0.82248718 published=0.82248718 range=[0.82248718, 0.82248718]"
+table1,table1|Omega-6/omega-3|G3-G4|p_unadjusted,p_unadjusted,PASS,"ours=0.41079968 published=0.41079968 range=[0.41079968, 0.41079968]"
+table1,table1|Omega-6/omega-3|G3-G4|holm_p,holm_p,PASS,"ours=0.82159936 published=0.82159936 range=[0.82159936, 0.82159936]"
+table1,table1|Omega-6/omega-3|G3-G4|cliff_delta,cliff_delta,PASS,"ours=0.12 published=0.12 range=[0.12, 0.12]"
+table1,table1|Omega-6/omega-3|G3-G4|bh_q_pool90,bh_q_pool90,PASS,"ours=0.61619952 published=0.61619952 range=[0.61619952, 0.62664358]"
+table1,table1|Omega-6/omega-3|G3-G5|median1,median1,PASS,ours=1.2177829 published=1.2177829 diff=1.66e-09
+table1,table1|Omega-6/omega-3|G3-G5|median2,median2,PASS,ours=0.4922428 published=0.4922428 diff=1.39e-09
+table1,table1|Omega-6/omega-3|G3-G5|median_difference,median_difference,PASS,ours=0.72554009 published=0.72554009 diff=3.04e-09
+table1,table1|Omega-6/omega-3|G3-G5|dunn_z,dunn_z,PASS,"ours=1.985019 published=1.985019 range=[1.985019, 1.985019]"
+table1,table1|Omega-6/omega-3|G3-G5|p_unadjusted,p_unadjusted,PASS,"ours=0.047142352 published=0.047142352 range=[0.047142352, 0.047142352]"
+table1,table1|Omega-6/omega-3|G3-G5|holm_p,holm_p,PASS,"ours=0.28285411 published=0.28285411 range=[0.28285411, 0.28285411]"
+table1,table1|Omega-6/omega-3|G3-G5|cliff_delta,cliff_delta,PASS,"ours=0.37084399 published=0.37084399 range=[0.37084399, 0.37084399]"
+table1,table1|Omega-6/omega-3|G3-G5|bh_q_pool90,bh_q_pool90,PASS,"ours=0.14754219 published=0.14754219 range=[0.14630385, 0.15152899]"
+table1,table1|Omega-6/omega-3|G4-G5|median1,median1,PASS,ours=0.65107492 published=0.65107492 diff=5.76e-10
+table1,table1|Omega-6/omega-3|G4-G5|median2,median2,PASS,ours=0.4922428 published=0.4922428 diff=1.39e-09
+table1,table1|Omega-6/omega-3|G4-G5|median_difference,median_difference,PASS,ours=0.15883212 published=0.15883212 diff=1.96e-09
+table1,table1|Omega-6/omega-3|G4-G5|dunn_z,dunn_z,PASS,"ours=1.3025569 published=1.3025569 range=[1.3025569, 1.3025569]"
+table1,table1|Omega-6/omega-3|G4-G5|p_unadjusted,p_unadjusted,PASS,"ours=0.19272608 published=0.19272608 range=[0.19272608, 0.19272608]"
+table1,table1|Omega-6/omega-3|G4-G5|holm_p,holm_p,PASS,"ours=0.77090431 published=0.77090431 range=[0.77090431, 0.77090431]"
+table1,table1|Omega-6/omega-3|G4-G5|cliff_delta,cliff_delta,PASS,"ours=0.18608696 published=0.18608696 range=[0.18608696, 0.18608696]"
+table1,table1|Omega-6/omega-3|G4-G5|bh_q_pool90,bh_q_pool90,PASS,"ours=0.42305724 published=0.42305724 range=[0.41298445, 0.44475249]"
+table3,table3|VIT_A_SRC|G1-G2|median1,median1,PASS,ours=0.0073451203 published=0.0073451203 diff=0.00e+00
+table3,table3|VIT_A_SRC|G1-G2|median2,median2,PASS,ours=0.0081496132 published=0.0081496132 diff=0.00e+00
+table3,table3|VIT_A_SRC|G1-G2|median_difference_pp,median_difference_pp,PASS,ours=-0.080449291 published=-0.080449291 diff=0.00e+00
+table3,table3|VIT_A_SRC|G1-G2|dunn_z,dunn_z,PASS,"ours=-0.12556318 published=-0.12556318 range=[-0.14500946, -0.10610416]"
+table3,table3|VIT_A_SRC|G1-G2|p_unadjusted,p_unadjusted,PASS,"ours=0.90007771 published=0.90007771 range=[0.8847034, 0.91549971]"
+table3,table3|VIT_A_SRC|G1-G2|holm_p,holm_p,PASS,"ours=1 published=1 range=[1, 1]"
+table3,table3|VIT_A_SRC|G1-G2|cliff_delta,cliff_delta,PASS,"ours=0.014035088 published=0.014035088 range=[0.014035088, 0.014035088]"
+table3,table3|VIT_A_SRC|G1-G2|bh_q_380,bh_q_380,PASS_TIE,"ours=0.97175056 published=0.97288037 range=[0.96735693, 0.97721768]"
+table3,table3|VIT_A_SRC|G1-G3|median1,median1,PASS,ours=0.0073451203 published=0.0073451203 diff=0.00e+00
+table3,table3|VIT_A_SRC|G1-G3|median2,median2,PASS,ours=0.01936051 published=0.01936051 diff=0.00e+00
+table3,table3|VIT_A_SRC|G1-G3|median_difference_pp,median_difference_pp,PASS,ours=-1.201539 published=-1.201539 diff=0.00e+00
+table3,table3|VIT_A_SRC|G1-G3|dunn_z,dunn_z,PASS,"ours=-2.4345275 published=-2.4345275 range=[-2.4402866, -2.428588]"
+table3,table3|VIT_A_SRC|G1-G3|p_unadjusted,p_unadjusted,PASS,"ours=0.014911245 published=0.014911245 range=[0.014675615, 0.015157746]"
+table3,table3|VIT_A_SRC|G1-G3|holm_p,holm_p,PASS,"ours=0.089467472 published=0.089467472 range=[0.088053688, 0.090946479]"
+table3,table3|VIT_A_SRC|G1-G3|cliff_delta,cliff_delta,PASS,"ours=-0.55417957 published=-0.55417957 range=[-0.55417957, -0.55417957]"
+table3,table3|VIT_A_SRC|G1-G3|bh_q_380,bh_q_380,PASS,"ours=0.20178576 published=0.20178576 range=[0.19889391, 0.20476878]"
+table3,table3|VIT_A_SRC|G1-G4|median1,median1,PASS,ours=0.0073451203 published=0.0073451203 diff=0.00e+00
+table3,table3|VIT_A_SRC|G1-G4|median2,median2,PASS,ours=0.021113169 published=0.021113169 diff=0.00e+00
+table3,table3|VIT_A_SRC|G1-G4|median_difference_pp,median_difference_pp,PASS,ours=-1.3768049 published=-1.3768049 diff=0.00e+00
+table3,table3|VIT_A_SRC|G1-G4|dunn_z,dunn_z,PASS,"ours=-3.4066355 published=-3.4066355 range=[-3.4163724, -3.3965931]"
+table3,table3|VIT_A_SRC|G1-G4|p_unadjusted,p_unadjusted,PASS,"ours=0.00065768901 published=0.00065768901 range=[0.00063461387, 0.00068230339]"
+table3,table3|VIT_A_SRC|G1-G4|holm_p,holm_p,PASS,"ours=0.0059192011 published=0.0059192011 range=[0.0057115249, 0.0061407305]"
+table3,table3|VIT_A_SRC|G1-G4|cliff_delta,cliff_delta,PASS,"ours=-0.59578947 published=-0.59578947 range=[-0.59578947, -0.59578947]"
+table3,table3|VIT_A_SRC|G1-G4|bh_q_380,bh_q_380,PASS,"ours=0.022720166 published=0.022720166 range=[0.021922174, 0.023565958]"
+table3,table3|VIT_A_SRC|G1-G5|median1,median1,PASS,ours=0.0073451203 published=0.0073451203 diff=0.00e+00
+table3,table3|VIT_A_SRC|G1-G5|median2,median2,PASS,ours=0.025061628 published=0.025061628 diff=0.00e+00
+table3,table3|VIT_A_SRC|G1-G5|median_difference_pp,median_difference_pp,PASS,ours=-1.7716507 published=-1.7716507 diff=0.00e+00
+table3,table3|VIT_A_SRC|G1-G5|dunn_z,dunn_z,PASS,"ours=-3.5587859 published=-3.5587859 range=[-3.5683753, -3.5488444]"
+table3,table3|VIT_A_SRC|G1-G5|p_unadjusted,p_unadjusted,PASS,"ours=0.00037257302 published=0.00037257302 range=[0.0003592017, 0.00038692563]"
+table3,table3|VIT_A_SRC|G1-G5|holm_p,holm_p,PASS,"ours=0.0037257302 published=0.0037257302 range=[0.003592017, 0.0038692563]"
+table3,table3|VIT_A_SRC|G1-G5|cliff_delta,cliff_delta,PASS,"ours=-0.61098398 published=-0.61098398 range=[-0.61098398, -0.61098398]"
+table3,table3|VIT_A_SRC|G1-G5|bh_q_380,bh_q_380,PASS,"ours=0.016682725 published=0.016682725 range=[0.016682725, 0.016730355]"
+table3,table3|VIT_A_SRC|G2-G3|median1,median1,PASS,ours=0.0081496132 published=0.0081496132 diff=0.00e+00
+table3,table3|VIT_A_SRC|G2-G3|median2,median2,PASS,ours=0.01936051 published=0.01936051 diff=0.00e+00
+table3,table3|VIT_A_SRC|G2-G3|median_difference_pp,median_difference_pp,PASS,ours=-1.1210897 published=-1.1210897 diff=0.00e+00
+table3,table3|VIT_A_SRC|G2-G3|dunn_z,dunn_z,PASS,"ours=-2.1719244 published=-2.1719244 range=[-2.1910809, -2.1525395]"
+table3,table3|VIT_A_SRC|G2-G3|p_unadjusted,p_unadjusted,PASS,"ours=0.029861368 published=0.029861368 range=[0.028445938, 0.03135489]"
+table3,table3|VIT_A_SRC|G2-G3|holm_p,holm_p,PASS,"ours=0.14930684 published=0.14930684 range=[0.14222969, 0.15677445]"
+table3,table3|VIT_A_SRC|G2-G3|cliff_delta,cliff_delta,PASS,"ours=-0.5254902 published=-0.5254902 range=[-0.5254902, -0.5254902]"
+table3,table3|VIT_A_SRC|G2-G3|bh_q_380,bh_q_380,PASS,"ours=0.24720298 published=0.24720298 range=[0.24019358, 0.2472115]"
+table3,table3|VIT_A_SRC|G2-G4|median1,median1,PASS,ours=0.0081496132 published=0.0081496132 diff=0.00e+00
+table3,table3|VIT_A_SRC|G2-G4|median2,median2,PASS,ours=0.021113169 published=0.021113169 diff=0.00e+00
+table3,table3|VIT_A_SRC|G2-G4|median_difference_pp,median_difference_pp,PASS,ours=-1.2963556 published=-1.2963556 diff=0.00e+00
+table3,table3|VIT_A_SRC|G2-G4|dunn_z,dunn_z,PASS,"ours=-3.0418235 published=-3.0418235 range=[-3.0580562, -3.0175101]"
+table3,table3|VIT_A_SRC|G2-G4|p_unadjusted,p_unadjusted,PASS,"ours=0.0023514977 published=0.0023514977 range=[0.0022277778, 0.0025486052]"
+table3,table3|VIT_A_SRC|G2-G4|holm_p,holm_p,PASS,"ours=0.016460484 published=0.016460484 range=[0.015594444, 0.017840236]"
+table3,table3|VIT_A_SRC|G2-G4|cliff_delta,cliff_delta,PASS,"ours=-0.57066667 published=-0.57066667 range=[-0.57066667, -0.57066667]"
+table3,table3|VIT_A_SRC|G2-G4|bh_q_380,bh_q_380,PASS,"ours=0.052562889 published=0.052562889 range=[0.048515237, 0.056295811]"
+table3,table3|VIT_A_SRC|G2-G5|median1,median1,PASS,ours=0.0081496132 published=0.0081496132 diff=0.00e+00
+table3,table3|VIT_A_SRC|G2-G5|median2,median2,PASS,ours=0.025061628 published=0.025061628 diff=0.00e+00
+table3,table3|VIT_A_SRC|G2-G5|median_difference_pp,median_difference_pp,PASS,ours=-1.6912014 published=-1.6912014 diff=0.00e+00
+table3,table3|VIT_A_SRC|G2-G5|dunn_z,dunn_z,PASS,"ours=-3.1936491 published=-3.1936491 range=[-3.2200873, -3.1714363]"
+table3,table3|VIT_A_SRC|G2-G5|p_unadjusted,p_unadjusted,PASS,"ours=0.0014048675 published=0.0014048675 range=[0.0012815158, 0.0015168715]"
+table3,table3|VIT_A_SRC|G2-G5|holm_p,holm_p,PASS,"ours=0.01123894 published=0.01123894 range=[0.010252127, 0.012134972]"
+table3,table3|VIT_A_SRC|G2-G5|cliff_delta,cliff_delta,PASS,"ours=-0.53043478 published=-0.53043478 range=[-0.53043478, -0.53043478]"
+table3,table3|VIT_A_SRC|G2-G5|bh_q_380,bh_q_380,PASS_TIE,"ours=0.037357131 published=0.037812655 range=[0.037025819, 0.039045316]"
+table3,table3|VIT_A_SRC|G3-G4|median1,median1,PASS,ours=0.01936051 published=0.01936051 diff=0.00e+00
+table3,table3|VIT_A_SRC|G3-G4|median2,median2,PASS,ours=0.021113169 published=0.021113169 diff=0.00e+00
+table3,table3|VIT_A_SRC|G3-G4|median_difference_pp,median_difference_pp,PASS,ours=-0.17526594 published=-0.17526594 diff=0.00e+00
+table3,table3|VIT_A_SRC|G3-G4|dunn_z,dunn_z,PASS,"ours=-0.71274483 published=-0.71274483 range=[-0.72261863, -0.70281372]"
+table3,table3|VIT_A_SRC|G3-G4|p_unadjusted,p_unadjusted,PASS,"ours=0.47600367 published=0.47600367 range=[0.46991422, 0.48217184]"
+table3,table3|VIT_A_SRC|G3-G4|holm_p,holm_p,PASS,"ours=1 published=1 range=[1, 1]"
+table3,table3|VIT_A_SRC|G3-G4|cliff_delta,cliff_delta,PASS,"ours=-0.17176471 published=-0.17176471 range=[-0.17176471, -0.17176471]"
+table3,table3|VIT_A_SRC|G3-G4|bh_q_380,bh_q_380,PASS,"ours=0.776315 published=0.776315 range=[0.772738, 0.78534903]"
+table3,table3|VIT_A_SRC|G3-G5|median1,median1,PASS,ours=0.01936051 published=0.01936051 diff=0.00e+00
+table3,table3|VIT_A_SRC|G3-G5|median2,median2,PASS,ours=0.025061628 published=0.025061628 diff=0.00e+00
+table3,table3|VIT_A_SRC|G3-G5|median_difference_pp,median_difference_pp,PASS,ours=-0.57011176 published=-0.57011176 diff=0.00e+00
+table3,table3|VIT_A_SRC|G3-G5|dunn_z,dunn_z,PASS,"ours=-0.90829726 published=-0.90829726 range=[-0.92092767, -0.89559381]"
+table3,table3|VIT_A_SRC|G3-G5|p_unadjusted,p_unadjusted,PASS,"ours=0.36372119 published=0.36372119 range=[0.35708819, 0.37046974]"
+table3,table3|VIT_A_SRC|G3-G5|holm_p,holm_p,PASS,"ours=1 published=1 range=[1, 1]"
+table3,table3|VIT_A_SRC|G3-G5|cliff_delta,cliff_delta,PASS,"ours=-0.24296675 published=-0.24296675 range=[-0.24296675, -0.24296675]"
+table3,table3|VIT_A_SRC|G3-G5|bh_q_380,bh_q_380,PASS,"ours=0.7168015 published=0.7168015 range=[0.70673116, 0.72232249]"
+table3,table3|VIT_A_SRC|G4-G5|median1,median1,PASS,ours=0.021113169 published=0.021113169 diff=0.00e+00
+table3,table3|VIT_A_SRC|G4-G5|median2,median2,PASS,ours=0.025061628 published=0.025061628 diff=0.00e+00
+table3,table3|VIT_A_SRC|G4-G5|median_difference_pp,median_difference_pp,PASS,ours=-0.39484582 published=-0.39484582 diff=0.00e+00
+table3,table3|VIT_A_SRC|G4-G5|dunn_z,dunn_z,PASS,"ours=-0.23000954 published=-0.23000954 range=[-0.24770874, -0.21228987]"
+table3,table3|VIT_A_SRC|G4-G5|p_unadjusted,p_unadjusted,PASS,"ours=0.81808436 published=0.81808436 range=[0.80435977, 0.8318809]"
+table3,table3|VIT_A_SRC|G4-G5|holm_p,holm_p,PASS,"ours=1 published=1 range=[1, 1]"
+table3,table3|VIT_A_SRC|G4-G5|cliff_delta,cliff_delta,PASS,"ours=-0.060869565 published=-0.060869565 range=[-0.060869565, -0.060869565]"
+table3,table3|VIT_A_SRC|G4-G5|bh_q_380,bh_q_380,PASS,"ours=0.95370142 published=0.95370142 range=[0.94510062, 0.96244652]"
+table3,table3|VIT_B6|G1-G2|median1,median1,PASS,ours=0.049605263 published=0.049605263 diff=0.00e+00
+table3,table3|VIT_B6|G1-G2|median2,median2,PASS,ours=0.047802371 published=0.047802371 diff=0.00e+00
+table3,table3|VIT_B6|G1-G2|median_difference_pp,median_difference_pp,PASS,ours=0.18028919 published=0.18028919 diff=0.00e+00
+table3,table3|VIT_B6|G1-G2|dunn_z,dunn_z,PASS,"ours=0.34962725 published=0.34962725 range=[0.33157856, 0.36500394]"
+table3,table3|VIT_B6|G1-G2|p_unadjusted,p_unadjusted,PASS,"ours=0.72661846 published=0.72661846 range=[0.71510847, 0.74020751]"
+table3,table3|VIT_B6|G1-G2|holm_p,holm_p,PASS,"ours=1 published=1 range=[1, 1]"
+table3,table3|VIT_B6|G1-G2|cliff_delta,cliff_delta,PASS,"ours=0.028070175 published=0.028070175 range=[0.028070175, 0.028070175]"
+table3,table3|VIT_B6|G1-G2|bh_q_380,bh_q_380,PASS,"ours=0.93831601 published=0.93831601 range=[0.93704089, 0.9383176]"
+table3,table3|VIT_B6|G1-G3|median1,median1,PASS,ours=0.049605263 published=0.049605263 diff=0.00e+00
+table3,table3|VIT_B6|G1-G3|median2,median2,PASS,ours=0.057602739 published=0.057602739 diff=0.00e+00
+table3,table3|VIT_B6|G1-G3|median_difference_pp,median_difference_pp,PASS,ours=-0.79974761 published=-0.79974761 diff=0.00e+00
+table3,table3|VIT_B6|G1-G3|dunn_z,dunn_z,PASS,"ours=-0.63945917 published=-0.63945917 range=[-0.65073976, -0.62782004]"
+table3,table3|VIT_B6|G1-G3|p_unadjusted,p_unadjusted,PASS,"ours=0.52252427 published=0.52252427 range=[0.51521449, 0.53012183]"
+table3,table3|VIT_B6|G1-G3|holm_p,holm_p,PASS,"ours=1 published=1 range=[1, 1]"
+table3,table3|VIT_B6|G1-G3|cliff_delta,cliff_delta,PASS,"ours=-0.077399381 published=-0.077399381 range=[-0.077399381, -0.077399381]"
+table3,table3|VIT_B6|G1-G3|bh_q_380,bh_q_380,PASS,"ours=0.8014629 published=0.8014629 range=[0.79553179, 0.80952884]"
+table3,table3|VIT_B6|G1-G4|median1,median1,PASS,ours=0.049605263 published=0.049605263 diff=0.00e+00
+table3,table3|VIT_B6|G1-G4|median2,median2,PASS,ours=0.065720929 published=0.065720929 diff=0.00e+00
+table3,table3|VIT_B6|G1-G4|median_difference_pp,median_difference_pp,PASS,ours=-1.6115666 published=-1.6115666 diff=0.00e+00
+table3,table3|VIT_B6|G1-G4|dunn_z,dunn_z,PASS,"ours=-2.410505 published=-2.410505 range=[-2.4194539, -2.4021368]"
+table3,table3|VIT_B6|G1-G4|p_unadjusted,p_unadjusted,PASS,"ours=0.015930454 published=0.015930454 range=[0.01554383, 0.016299613]"
+table3,table3|VIT_B6|G1-G4|holm_p,holm_p,PASS,"ours=0.095582727 published=0.095582727 range=[0.093262977, 0.097797677]"
+table3,table3|VIT_B6|G1-G4|cliff_delta,cliff_delta,PASS,"ours=-0.46526316 published=-0.46526316 range=[-0.46526316, -0.46526316]"
+table3,table3|VIT_B6|G1-G4|bh_q_380,bh_q_380,PASS,"ours=0.20178576 published=0.20178576 range=[0.19889391, 0.20647015]"
+table3,table3|VIT_B6|G1-G5|median1,median1,PASS,ours=0.049605263 published=0.049605263 diff=0.00e+00
+table3,table3|VIT_B6|G1-G5|median2,median2,PASS,ours=0.1002744 published=0.1002744 diff=0.00e+00
+table3,table3|VIT_B6|G1-G5|median_difference_pp,median_difference_pp,PASS,ours=-5.0669133 published=-5.0669133 diff=0.00e+00
+table3,table3|VIT_B6|G1-G5|dunn_z,dunn_z,PASS,"ours=-3.5207066 published=-3.5207066 range=[-3.5294638, -3.514687]"
+table3,table3|VIT_B6|G1-G5|p_unadjusted,p_unadjusted,PASS,"ours=0.00043039852 published=0.00043039852 range=[0.00041640264, 0.0004402725]"
+table3,table3|VIT_B6|G1-G5|holm_p,holm_p,PASS,"ours=0.0038735867 published=0.0038735867 range=[0.0037476238, 0.0039624525]"
+table3,table3|VIT_B6|G1-G5|cliff_delta,cliff_delta,PASS,"ours=-0.597254 published=-0.597254 range=[-0.597254, -0.597254]"
+table3,table3|VIT_B6|G1-G5|bh_q_380,bh_q_380,PASS,"ours=0.016682725 published=0.016682725 range=[0.016682725, 0.016730355]"
+table3,table3|VIT_B6|G2-G3|median1,median1,PASS,ours=0.047802371 published=0.047802371 diff=0.00e+00
+table3,table3|VIT_B6|G2-G3|median2,median2,PASS,ours=0.057602739 published=0.057602739 diff=0.00e+00
+table3,table3|VIT_B6|G2-G3|median_difference_pp,median_difference_pp,PASS,ours=-0.98003679 published=-0.98003679 diff=0.00e+00
+table3,table3|VIT_B6|G2-G3|dunn_z,dunn_z,PASS,"ours=-0.9435324 published=-0.9435324 range=[-0.95911858, -0.9279024]"
+table3,table3|VIT_B6|G2-G3|p_unadjusted,p_unadjusted,PASS,"ours=0.34540865 published=0.34540865 range=[0.33749901, 0.3534582]"
+table3,table3|VIT_B6|G2-G3|holm_p,holm_p,PASS,"ours=1 published=1 range=[1, 1]"
+table3,table3|VIT_B6|G2-G3|cliff_delta,cliff_delta,PASS,"ours=-0.21176471 published=-0.21176471 range=[-0.21176471, -0.21176471]"
+table3,table3|VIT_B6|G2-G3|bh_q_380,bh_q_380,PASS,"ours=0.69816642 published=0.69816642 range=[0.68757933, 0.7081577]"
+table3,table3|VIT_B6|G2-G4|median1,median1,PASS,ours=0.047802371 published=0.047802371 diff=0.00e+00
+table3,table3|VIT_B6|G2-G4|median2,median2,PASS,ours=0.065720929 published=0.065720929 diff=0.00e+00
+table3,table3|VIT_B6|G2-G4|median_difference_pp,median_difference_pp,PASS,ours=-1.7918558 published=-1.7918558 diff=0.00e+00
+table3,table3|VIT_B6|G2-G4|dunn_z,dunn_z,PASS,"ours=-2.616078 published=-2.616078 range=[-2.6287892, -2.6032049]"
+table3,table3|VIT_B6|G2-G4|p_unadjusted,p_unadjusted,PASS,"ours=0.0088946249 published=0.0088946249 range=[0.0085689455, 0.0092356739]"
+table3,table3|VIT_B6|G2-G4|holm_p,holm_p,PASS,"ours=0.062262374 published=0.062262374 range=[0.059982619, 0.064649718]"
+table3,table3|VIT_B6|G2-G4|cliff_delta,cliff_delta,PASS,"ours=-0.53066667 published=-0.53066667 range=[-0.53066667, -0.53066667]"
+table3,table3|VIT_B6|G2-G4|bh_q_380,bh_q_380,PASS,"ours=0.14695467 published=0.14695467 range=[0.14305321, 0.15100797]"
+table3,table3|VIT_B6|G2-G5|median1,median1,PASS,ours=0.047802371 published=0.047802371 diff=0.00e+00
+table3,table3|VIT_B6|G2-G5|median2,median2,PASS,ours=0.1002744 published=0.1002744 diff=0.00e+00
+table3,table3|VIT_B6|G2-G5|median_difference_pp,median_difference_pp,PASS,ours=-5.2472025 published=-5.2472025 diff=0.00e+00
+table3,table3|VIT_B6|G2-G5|dunn_z,dunn_z,PASS,"ours=-3.6526197 published=-3.6526197 range=[-3.6630199, -3.6420163]"
+table3,table3|VIT_B6|G2-G5|p_unadjusted,p_unadjusted,PASS,"ours=0.00025957849 published=0.00025957849 range=[0.00024925915, 0.00027051091]"
+table3,table3|VIT_B6|G2-G5|holm_p,holm_p,PASS,"ours=0.0025957849 published=0.0025957849 range=[0.0024925915, 0.0027051091]"
+table3,table3|VIT_B6|G2-G5|cliff_delta,cliff_delta,PASS,"ours=-0.68695652 published=-0.68695652 range=[-0.68695652, -0.68695652]"
+table3,table3|VIT_B6|G2-G5|bh_q_380,bh_q_380,PASS,"ours=0.016682725 published=0.016682725 range=[0.016682725, 0.016730355]"
+table3,table3|VIT_B6|G3-G4|median1,median1,PASS,ours=0.057602739 published=0.057602739 diff=0.00e+00
+table3,table3|VIT_B6|G3-G4|median2,median2,PASS,ours=0.065720929 published=0.065720929 diff=0.00e+00
+table3,table3|VIT_B6|G3-G4|median_difference_pp,median_difference_pp,PASS,ours=-0.811819 published=-0.811819 diff=0.00e+00
+table3,table3|VIT_B6|G3-G4|dunn_z,dunn_z,PASS,"ours=-1.6546681 published=-1.6546681 range=[-1.6633673, -1.6458923]"
+table3,table3|VIT_B6|G3-G4|p_unadjusted,p_unadjusted,PASS,"ours=0.097991836 published=0.097991836 range=[0.096238934, 0.099785938]"
+table3,table3|VIT_B6|G3-G4|holm_p,holm_p,PASS,"ours=0.48995918 published=0.48995918 range=[0.48119467, 0.49892969]"
+table3,table3|VIT_B6|G3-G4|cliff_delta,cliff_delta,PASS,"ours=-0.29647059 published=-0.29647059 range=[-0.29647059, -0.29647059]"
+table3,table3|VIT_B6|G3-G4|bh_q_380,bh_q_380,PASS_TIE,"ours=0.40255731 published=0.40255306 range=[0.39750439, 0.40771893]"
+table3,table3|VIT_B6|G3-G5|median1,median1,PASS,ours=0.057602739 published=0.057602739 diff=0.00e+00
+table3,table3|VIT_B6|G3-G5|median2,median2,PASS,ours=0.1002744 published=0.1002744 diff=0.00e+00
+table3,table3|VIT_B6|G3-G5|median_difference_pp,median_difference_pp,PASS,ours=-4.2671657 published=-4.2671657 diff=0.00e+00
+table3,table3|VIT_B6|G3-G5|dunn_z,dunn_z,PASS,"ours=-2.7450422 published=-2.7450422 range=[-2.7513944, -2.7385627]"
+table3,table3|VIT_B6|G3-G5|p_unadjusted,p_unadjusted,PASS,"ours=0.0060503118 published=0.0060503118 range=[0.0059342151, 0.0061708386]"
+table3,table3|VIT_B6|G3-G5|holm_p,holm_p,PASS,"ours=0.048402494 published=0.048402494 range=[0.047473721, 0.049366709]"
+table3,table3|VIT_B6|G3-G5|cliff_delta,cliff_delta,PASS,"ours=-0.48849105 published=-0.48849105 range=[-0.48849105, -0.48849105]"
+table3,table3|VIT_B6|G3-G5|bh_q_380,bh_q_380,PASS,"ours=0.11495592 published=0.11495592 range=[0.11274716, 0.11724895]"
+table3,table3|VIT_B6|G4-G5|median1,median1,PASS,ours=0.065720929 published=0.065720929 diff=0.00e+00
+table3,table3|VIT_B6|G4-G5|median2,median2,PASS,ours=0.1002744 published=0.1002744 diff=0.00e+00
+table3,table3|VIT_B6|G4-G5|median_difference_pp,median_difference_pp,PASS,ours=-3.4553467 published=-3.4553467 diff=0.00e+00
+table3,table3|VIT_B6|G4-G5|dunn_z,dunn_z,PASS,"ours=-1.2384734 published=-1.2384734 range=[-1.2408643, -1.2360251]"
+table3,table3|VIT_B6|G4-G5|p_unadjusted,p_unadjusted,PASS,"ours=0.21554058 published=0.21554058 range=[0.21465588, 0.21644924]"
+table3,table3|VIT_B6|G4-G5|holm_p,holm_p,PASS,"ours=0.86216233 published=0.86216233 range=[0.85862353, 0.86579697]"
+table3,table3|VIT_B6|G4-G5|cliff_delta,cliff_delta,PASS,"ours=-0.25913043 published=-0.25913043 range=[-0.25913043, -0.25913043]"
+table3,table3|VIT_B6|G4-G5|bh_q_380,bh_q_380,PASS,"ours=0.58503872 published=0.58503872 range=[0.58245868, 0.58659726]"
+table3,table3|VIT_B12|G1-G2|median1,median1,PASS,ours=1.7140299 published=1.7140299 diff=0.00e+00
+table3,table3|VIT_B12|G1-G2|median2,median2,PASS,ours=2.8467913 published=2.8467913 diff=0.00e+00
+table3,table3|VIT_B12|G1-G2|median_difference_pp,median_difference_pp,PASS,ours=-113.27615 published=-113.27615 diff=0.00e+00
+table3,table3|VIT_B12|G1-G2|dunn_z,dunn_z,PASS_TIE,"ours=-0.99617198 published=-0.99017147 range=[-1.0081944, -0.96874591]"
+table3,table3|VIT_B12|G1-G2|p_unadjusted,p_unadjusted,PASS_TIE,"ours=0.31916659 published=0.32209031 range=[0.31336116, 0.33267198]"
+table3,table3|VIT_B12|G1-G2|holm_p,holm_p,PASS_TIE,"ours=0.95749977 published=0.96627094 range=[0.94008348, 0.99801593]"
+table3,table3|VIT_B12|G1-G2|cliff_delta,cliff_delta,PASS_TIE,"ours=-0.14385965 published=-0.14035088 range=[-0.14385965, -0.13684211]"
+table3,table3|VIT_B12|G1-G2|bh_q_380,bh_q_380,PASS_TIE,"ours=0.67007351 published=0.67621171 range=[0.66748366, 0.68906347]"
+table3,table3|VIT_B12|G1-G3|median1,median1,PASS,ours=1.7140299 published=1.7140299 diff=0.00e+00
+table3,table3|VIT_B12|G1-G3|median2,median2,PASS,ours=0.80194741 published=0.80194741 diff=0.00e+00
+table3,table3|VIT_B12|G1-G3|median_difference_pp,median_difference_pp,PASS,ours=91.208245 published=91.208245 diff=0.00e+00
+table3,table3|VIT_B12|G1-G3|dunn_z,dunn_z,PASS_TIE,"ours=1.4393752 published=1.4421374 range=[1.4332184, 1.4506623]"
+table3,table3|VIT_B12|G1-G3|p_unadjusted,p_unadjusted,PASS_TIE,"ours=0.15004425 published=0.1492636 range=[0.14687391, 0.15179543]"
+table3,table3|VIT_B12|G1-G3|holm_p,holm_p,PASS_TIE,"ours=0.75022127 published=0.74631801 range=[0.73436955, 0.75897717]"
+table3,table3|VIT_B12|G1-G3|cliff_delta,cliff_delta,PASS,"ours=0.21981424 published=0.21981424 range=[0.21981424, 0.21981424]"
+table3,table3|VIT_B12|G1-G3|bh_q_380,bh_q_380,PASS_TIE,"ours=0.47514014 published=0.47266808 range=[0.47215233, 0.48067752]"
+table3,table3|VIT_B12|G1-G4|median1,median1,PASS,ours=1.7140299 published=1.7140299 diff=0.00e+00
+table3,table3|VIT_B12|G1-G4|median2,median2,PASS,ours=0.80208333 published=0.80208333 diff=4.44e-16
+table3,table3|VIT_B12|G1-G4|median_difference_pp,median_difference_pp,PASS,ours=91.194652 published=91.194652 diff=4.26e-14
+table3,table3|VIT_B12|G1-G4|dunn_z,dunn_z,PASS_TIE,"ours=2.2815173 published=2.284556 range=[2.2754895, 2.2935234]"
+table3,table3|VIT_B12|G1-G4|p_unadjusted,p_unadjusted,PASS_TIE,"ours=0.022517853 published=0.022338877 range=[0.021817887, 0.022876582]"
+table3,table3|VIT_B12|G1-G4|holm_p,holm_p,PASS_TIE,"ours=0.13946567 published=0.14067789 range=[0.13614576, 0.14680901]"
+table3,table3|VIT_B12|G1-G4|cliff_delta,cliff_delta,PASS,"ours=0.39789474 published=0.39789474 range=[0.39789474, 0.39789474]"
+table3,table3|VIT_B12|G1-G4|bh_q_380,bh_q_380,PASS,"ours=0.22024253 published=0.22024253 range=[0.21955193, 0.22025062]"
+table3,table3|VIT_B12|G1-G5|median1,median1,PASS,ours=1.7140299 published=1.7140299 diff=0.00e+00
+table3,table3|VIT_B12|G1-G5|median2,median2,PASS,ours=0.63900965 published=0.63900965 diff=0.00e+00
+table3,table3|VIT_B12|G1-G5|median_difference_pp,median_difference_pp,PASS,ours=107.50202 published=107.50202 diff=0.00e+00
+table3,table3|VIT_B12|G1-G5|dunn_z,dunn_z,PASS_TIE,"ours=2.7917137 published=2.7947036 range=[2.7857942, 2.803492]"
+table3,table3|VIT_B12|G1-G5|p_unadjusted,p_unadjusted,PASS_TIE,"ours=0.0052429731 published=0.0051947312 range=[0.0050552489, 0.005339676]"
+table3,table3|VIT_B12|G1-G5|holm_p,holm_p,PASS_TIE,"ours=0.041943785 published=0.041557849 range=[0.040441991, 0.042717408]"
+table3,table3|VIT_B12|G1-G5|cliff_delta,cliff_delta,PASS,"ours=0.51487414 published=0.51487414 range=[0.51487414, 0.51487414]"
+table3,table3|VIT_B12|G1-G5|bh_q_380,bh_q_380,PASS_TIE,"ours=0.10485946 published=0.10389462 range=[0.10110498, 0.105838]"
+table3,table3|VIT_B12|G2-G3|median1,median1,PASS,ours=2.8467913 published=2.8467913 diff=0.00e+00
+table3,table3|VIT_B12|G2-G3|median2,median2,PASS,ours=0.80194741 published=0.80194741 diff=0.00e+00
+table3,table3|VIT_B12|G2-G3|median_difference_pp,median_difference_pp,PASS,ours=204.48439 published=204.48439 diff=0.00e+00
+table3,table3|VIT_B12|G2-G3|dunn_z,dunn_z,PASS_TIE,"ours=2.3277823 published=2.3245349 range=[2.3084753, 2.3368037]"
+table3,table3|VIT_B12|G2-G3|p_unadjusted,p_unadjusted,PASS_TIE,"ours=0.019923666 published=0.020096842 range=[0.019449394, 0.020972716]"
+table3,table3|VIT_B12|G2-G3|holm_p,holm_p,PASS_TIE,"ours=0.13946567 published=0.14067789 range=[0.13614576, 0.14680901]"
+table3,table3|VIT_B12|G2-G3|cliff_delta,cliff_delta,PASS,"ours=0.37647059 published=0.37647059 range=[0.37647059, 0.37647059]"
+table3,table3|VIT_B12|G2-G3|bh_q_380,bh_q_380,PASS,"ours=0.22024253 published=0.22024253 range=[0.21955193, 0.22025062]"
+table3,table3|VIT_B12|G2-G4|median1,median1,PASS,ours=2.8467913 published=2.8467913 diff=0.00e+00
+table3,table3|VIT_B12|G2-G4|median2,median2,PASS,ours=0.80208333 published=0.80208333 diff=4.44e-16
+table3,table3|VIT_B12|G2-G4|median_difference_pp,median_difference_pp,PASS,ours=204.4708 published=204.4708 diff=5.68e-14
+table3,table3|VIT_B12|G2-G4|dunn_z,dunn_z,PASS_TIE,"ours=3.1796317 published=3.1761175 range=[3.1618155, 3.1867287]"
+table3,table3|VIT_B12|G2-G4|p_unadjusted,p_unadjusted,PASS_TIE,"ours=0.0014746236 published=0.0014926048 range=[0.0014389166, 0.0015678887]"
+table3,table3|VIT_B12|G2-G4|holm_p,holm_p,PASS_TIE,"ours=0.013271612 published=0.013433443 range=[0.01295025, 0.014110998]"
+table3,table3|VIT_B12|G2-G4|cliff_delta,cliff_delta,PASS,"ours=0.70133333 published=0.70133333 range=[0.70133333, 0.70133333]"
+table3,table3|VIT_B12|G2-G4|bh_q_380,bh_q_380,PASS_TIE,"ours=0.037357131 published=0.037812655 range=[0.037025819, 0.039045316]"
+table3,table3|VIT_B12|G2-G5|median1,median1,PASS,ours=2.8467913 published=2.8467913 diff=0.00e+00
+table3,table3|VIT_B12|G2-G5|median2,median2,PASS,ours=0.63900965 published=0.63900965 diff=0.00e+00
+table3,table3|VIT_B12|G2-G5|median_difference_pp,median_difference_pp,PASS,ours=220.77817 published=220.77817 diff=0.00e+00
+table3,table3|VIT_B12|G2-G5|dunn_z,dunn_z,PASS_TIE,"ours=3.6445278 published=3.6410759 range=[3.6269872, 3.6515103]"
+table3,table3|VIT_B12|G2-G5|p_unadjusted,p_unadjusted,PASS_TIE,"ours=0.0002678832 published=0.00027150105 range=[0.00026070265, 0.00028674748]"
+table3,table3|VIT_B12|G2-G5|holm_p,holm_p,PASS_TIE,"ours=0.002678832 published=0.0027150105 range=[0.0026070265, 0.0028674748]"
+table3,table3|VIT_B12|G2-G5|cliff_delta,cliff_delta,PASS,"ours=0.71594203 published=0.71594203 range=[0.71594203, 0.71594203]"
+table3,table3|VIT_B12|G2-G5|bh_q_380,bh_q_380,PASS,"ours=0.016682725 published=0.016682725 range=[0.016682725, 0.016730355]"
+table3,table3|VIT_B12|G3-G4|median1,median1,PASS,ours=0.80194741 published=0.80194741 diff=0.00e+00
+table3,table3|VIT_B12|G3-G4|median2,median2,PASS,ours=0.80208333 published=0.80208333 diff=4.44e-16
+table3,table3|VIT_B12|G3-G4|median_difference_pp,median_difference_pp,PASS,ours=-0.013592781 published=-0.013592781 diff=4.44e-14
+table3,table3|VIT_B12|G3-G4|dunn_z,dunn_z,PASS_TIE,"ours=0.68028523 published=0.68029365 range=[0.67154489, 0.68900454]"
+table3,table3|VIT_B12|G3-G4|p_unadjusted,p_unadjusted,PASS_TIE,"ours=0.49632387 published=0.49631855 range=[0.49082041, 0.50187347]"
+table3,table3|VIT_B12|G3-G4|holm_p,holm_p,PASS_TIE,"ours=0.99264775 published=0.99263709 range=[0.98164083, 1]"
+table3,table3|VIT_B12|G3-G4|cliff_delta,cliff_delta,PASS,"ours=0.070588235 published=0.070588235 range=[0.070588235, 0.070588235]"
+table3,table3|VIT_B12|G3-G4|bh_q_380,bh_q_380,PASS,"ours=0.78534695 published=0.78534695 range=[0.78526126, 0.78807201]"
+table3,table3|VIT_B12|G3-G5|median1,median1,PASS,ours=0.80194741 published=0.80194741 diff=0.00e+00
+table3,table3|VIT_B12|G3-G5|median2,median2,PASS,ours=0.63900965 published=0.63900965 diff=0.00e+00
+table3,table3|VIT_B12|G3-G5|median_difference_pp,median_difference_pp,PASS,ours=16.293776 published=16.293776 diff=0.00e+00
+table3,table3|VIT_B12|G3-G5|dunn_z,dunn_z,PASS_TIE,"ours=1.20352 published=1.2035349 range=[1.1970983, 1.2099045]"
+table3,table3|VIT_B12|G3-G5|p_unadjusted,p_unadjusted,PASS_TIE,"ours=0.22877515 published=0.22876939 range=[0.22631554, 0.23126823]"
+table3,table3|VIT_B12|G3-G5|holm_p,holm_p,PASS_TIE,"ours=0.91510061 published=0.91507758 range=[0.90526218, 0.92507294]"
+table3,table3|VIT_B12|G3-G5|cliff_delta,cliff_delta,PASS,"ours=0.16624041 published=0.16624041 range=[0.16624041, 0.16624041]"
+table3,table3|VIT_B12|G3-G5|bh_q_380,bh_q_380,PASS_TIE,"ours=0.59139155 published=0.59137667 range=[0.58880001, 0.59275549]"
+table3,table3|VIT_B12|G4-G5|median1,median1,PASS,ours=0.80208333 published=0.80208333 diff=4.44e-16
+table3,table3|VIT_B12|G4-G5|median2,median2,PASS,ours=0.63900965 published=0.63900965 diff=0.00e+00
+table3,table3|VIT_B12|G4-G5|median_difference_pp,median_difference_pp,PASS,ours=16.307368 published=16.307368 diff=4.26e-14
+table3,table3|VIT_B12|G4-G5|dunn_z,dunn_z,PASS_TIE,"ours=0.59214385 published=0.59215118 range=[0.58972284, 0.59455209]"
+table3,table3|VIT_B12|G4-G5|p_unadjusted,p_unadjusted,PASS_TIE,"ours=0.55375426 published=0.55374936 range=[0.55214292, 0.55537648]"
+table3,table3|VIT_B12|G4-G5|holm_p,holm_p,PASS_TIE,"ours=0.99264775 published=0.99263709 range=[0.98164083, 1]"
+table3,table3|VIT_B12|G4-G5|cliff_delta,cliff_delta,PASS,"ours=0.12 published=0.12 range=[0.12, 0.12]"
+table3,table3|VIT_B12|G4-G5|bh_q_380,bh_q_380,PASS_TIE,"ours=0.83172577 published=0.8317184 range=[0.82930557, 0.83277863]"
+table3,table3|ZINC|G1-G2|median1,median1,PASS,ours=0.059430663 published=0.059430663 diff=0.00e+00
+table3,table3|ZINC|G1-G2|median2,median2,PASS,ours=0.094530135 published=0.094530135 diff=0.00e+00
+table3,table3|ZINC|G1-G2|median_difference_pp,median_difference_pp,PASS,ours=-3.5099472 published=-3.5099472 diff=0.00e+00
+table3,table3|ZINC|G1-G2|dunn_z,dunn_z,PASS,"ours=-1.2172028 published=-1.2172028 range=[-1.220559, -1.2138315]"
+table3,table3|ZINC|G1-G2|p_unadjusted,p_unadjusted,PASS,"ours=0.22352707 published=0.22352707 range=[0.22225303, 0.22481206]"
+table3,table3|ZINC|G1-G2|holm_p,holm_p,PASS,"ours=0.6915016 published=0.6915016 range=[0.6915016, 0.69151753]"
+table3,table3|ZINC|G1-G2|cliff_delta,cliff_delta,PASS,"ours=-0.27719298 published=-0.27719298 range=[-0.27719298, -0.27719298]"
+table3,table3|ZINC|G1-G2|bh_q_380,bh_q_380,PASS_TIE,"ours=0.59139155 published=0.59137667 range=[0.58880001, 0.59275549]"
+table3,table3|ZINC|G1-G3|median1,median1,PASS,ours=0.059430663 published=0.059430663 diff=0.00e+00
+table3,table3|ZINC|G1-G3|median2,median2,PASS,ours=0.038026697 published=0.038026697 diff=0.00e+00
+table3,table3|ZINC|G1-G3|median_difference_pp,median_difference_pp,PASS,ours=2.1403966 published=2.1403966 diff=0.00e+00
+table3,table3|ZINC|G1-G3|dunn_z,dunn_z,PASS,"ours=1.2525651 published=1.2525651 range=[1.2494862, 1.2556284]"
+table3,table3|ZINC|G1-G3|p_unadjusted,p_unadjusted,PASS,"ours=0.21036403 published=0.21036403 range=[0.20925072, 0.21148728]"
+table3,table3|ZINC|G1-G3|holm_p,holm_p,PASS,"ours=0.6915016 published=0.6915016 range=[0.6915016, 0.69151753]"
+table3,table3|ZINC|G1-G3|cliff_delta,cliff_delta,PASS,"ours=0.26934985 published=0.26934985 range=[0.26934985, 0.26934985]"
+table3,table3|ZINC|G1-G3|bh_q_380,bh_q_380,PASS,"ours=0.58501902 published=0.58501902 range=[0.58245868, 0.58543106]"
+table3,table3|ZINC|G1-G4|median1,median1,PASS,ours=0.059430663 published=0.059430663 diff=0.00e+00
+table3,table3|ZINC|G1-G4|median2,median2,PASS,ours=0.041814411 published=0.041814411 diff=0.00e+00
+table3,table3|ZINC|G1-G4|median_difference_pp,median_difference_pp,PASS,ours=1.7616252 published=1.7616252 diff=0.00e+00
+table3,table3|ZINC|G1-G4|dunn_z,dunn_z,PASS,"ours=2.4294557 published=2.4294557 range=[2.4294332, 2.4294557]"
+table3,table3|ZINC|G1-G4|p_unadjusted,p_unadjusted,PASS,"ours=0.015121513 published=0.015121513 range=[0.015121513, 0.015122453]"
+table3,table3|ZINC|G1-G4|holm_p,holm_p,PASS,"ours=0.10585059 published=0.10585059 range=[0.10585059, 0.10585717]"
+table3,table3|ZINC|G1-G4|cliff_delta,cliff_delta,PASS,"ours=0.43157895 published=0.43157895 range=[0.43157895, 0.43157895]"
+table3,table3|ZINC|G1-G4|bh_q_380,bh_q_380,PASS,"ours=0.20178576 published=0.20178576 range=[0.19889391, 0.20476878]"
+table3,table3|ZINC|G1-G5|median1,median1,PASS,ours=0.059430663 published=0.059430663 diff=0.00e+00
+table3,table3|ZINC|G1-G5|median2,median2,PASS,ours=0.028361765 published=0.028361765 diff=0.00e+00
+table3,table3|ZINC|G1-G5|median_difference_pp,median_difference_pp,PASS,ours=3.1068898 published=3.1068898 diff=0.00e+00
+table3,table3|ZINC|G1-G5|dunn_z,dunn_z,PASS,"ours=3.6553876 published=3.6553876 range=[3.6553537, 3.6553876]"
+table3,table3|ZINC|G1-G5|p_unadjusted,p_unadjusted,PASS,"ours=0.0002567937 published=0.0002567937 range=[0.0002567937, 0.00025682765]"
+table3,table3|ZINC|G1-G5|holm_p,holm_p,PASS,"ours=0.0023111433 published=0.0023111433 range=[0.0023111433, 0.0023114488]"
+table3,table3|ZINC|G1-G5|cliff_delta,cliff_delta,PASS,"ours=0.65675057 published=0.65675057 range=[0.65675057, 0.65675057]"
+table3,table3|ZINC|G1-G5|bh_q_380,bh_q_380,PASS,"ours=0.016682725 published=0.016682725 range=[0.016682725, 0.016730355]"
+table3,table3|ZINC|G2-G3|median1,median1,PASS,ours=0.094530135 published=0.094530135 diff=0.00e+00
+table3,table3|ZINC|G2-G3|median2,median2,PASS,ours=0.038026697 published=0.038026697 diff=0.00e+00
+table3,table3|ZINC|G2-G3|median_difference_pp,median_difference_pp,PASS,ours=5.6503438 published=5.6503438 diff=0.00e+00
+table3,table3|ZINC|G2-G3|dunn_z,dunn_z,PASS,"ours=2.3672373 published=2.3672373 range=[2.3610487, 2.3733966]"
+table3,table3|ZINC|G2-G3|p_unadjusted,p_unadjusted,PASS,"ours=0.01792144 published=0.01792144 range=[0.017625327, 0.018223339]"
+table3,table3|ZINC|G2-G3|holm_p,holm_p,PASS,"ours=0.10752864 published=0.10752864 range=[0.10585278, 0.10934003]"
+table3,table3|ZINC|G2-G3|cliff_delta,cliff_delta,PASS,"ours=0.41568627 published=0.41568627 range=[0.41568627, 0.41568627]"
+table3,table3|ZINC|G2-G3|bh_q_380,bh_q_380,PASS,"ours=0.21968217 published=0.21968217 range=[0.2160524, 0.22025062]"
+table3,table3|ZINC|G2-G4|median1,median1,PASS,ours=0.094530135 published=0.094530135 diff=0.00e+00
+table3,table3|ZINC|G2-G4|median2,median2,PASS,ours=0.041814411 published=0.041814411 diff=0.00e+00
+table3,table3|ZINC|G2-G4|median_difference_pp,median_difference_pp,PASS,ours=5.2715724 published=5.2715724 diff=0.00e+00
+table3,table3|ZINC|G2-G4|dunn_z,dunn_z,PASS,"ours=3.5512462 published=3.5512462 range=[3.5476599, 3.5547886]"
+table3,table3|ZINC|G2-G4|p_unadjusted,p_unadjusted,PASS,"ours=0.00038341157 published=0.00038341157 range=[0.00037828311, 0.00038866972]"
+table3,table3|ZINC|G2-G4|holm_p,holm_p,PASS,"ours=0.0030672925 published=0.0030672925 range=[0.0030262649, 0.0031093577]"
+table3,table3|ZINC|G2-G4|cliff_delta,cliff_delta,PASS,"ours=0.744 published=0.744 range=[0.744, 0.744]"
+table3,table3|ZINC|G2-G4|bh_q_380,bh_q_380,PASS,"ours=0.016682725 published=0.016682725 range=[0.016682725, 0.016730355]"
+table3,table3|ZINC|G2-G5|median1,median1,PASS,ours=0.094530135 published=0.094530135 diff=0.00e+00
+table3,table3|ZINC|G2-G5|median2,median2,PASS,ours=0.028361765 published=0.028361765 diff=0.00e+00
+table3,table3|ZINC|G2-G5|median_difference_pp,median_difference_pp,PASS,ours=6.616837 published=6.616837 diff=0.00e+00
+table3,table3|ZINC|G2-G5|dunn_z,dunn_z,PASS,"ours=4.6813327 published=4.6813327 range=[4.6777925, 4.684815]"
+table3,table3|ZINC|G2-G5|p_unadjusted,p_unadjusted,PASS,"ours=2.8501595e-06 published=2.8501595e-06 range=[2.8021287e-06, 2.8997979e-06]"
+table3,table3|ZINC|G2-G5|holm_p,holm_p,PASS,"ours=2.8501595e-05 published=2.8501595e-05 range=[2.8021287e-05, 2.8997979e-05]"
+table3,table3|ZINC|G2-G5|cliff_delta,cliff_delta,PASS,"ours=0.84927536 published=0.84927536 range=[0.84927536, 0.84927536]"
+table3,table3|ZINC|G2-G5|bh_q_380,bh_q_380,PASS,"ours=0.0010830606 published=0.0010830606 range=[0.0010648089, 0.0011019232]"
+table3,table3|ZINC|G3-G4|median1,median1,PASS,ours=0.038026697 published=0.038026697 diff=0.00e+00
+table3,table3|ZINC|G3-G4|median2,median2,PASS,ours=0.041814411 published=0.041814411 diff=0.00e+00
+table3,table3|ZINC|G3-G4|median_difference_pp,median_difference_pp,PASS,ours=-0.37877136 published=-0.37877136 diff=0.00e+00
+table3,table3|ZINC|G3-G4|dunn_z,dunn_z,PASS,"ours=1.0219042 published=1.0219042 range=[1.0186373, 1.0251584]"
+table3,table3|ZINC|G3-G4|p_unadjusted,p_unadjusted,PASS,"ours=0.30682627 published=0.30682627 range=[0.30528847, 0.30837518]"
+table3,table3|ZINC|G3-G4|holm_p,holm_p,PASS,"ours=0.6915016 published=0.6915016 range=[0.6915016, 0.69151753]"
+table3,table3|ZINC|G3-G4|cliff_delta,cliff_delta,PASS,"ours=0.16235294 published=0.16235294 range=[0.16235294, 0.16235294]"
+table3,table3|ZINC|G3-G4|bh_q_380,bh_q_380,PASS,"ours=0.66625132 published=0.66625132 range=[0.66291211, 0.66961467]"
+table3,table3|ZINC|G3-G5|median1,median1,PASS,ours=0.038026697 published=0.038026697 diff=0.00e+00
+table3,table3|ZINC|G3-G5|median2,median2,PASS,ours=0.028361765 published=0.028361765 diff=0.00e+00
+table3,table3|ZINC|G3-G5|median_difference_pp,median_difference_pp,PASS,ours=0.96649326 published=0.96649326 diff=0.00e+00
+table3,table3|ZINC|G3-G5|dunn_z,dunn_z,PASS,"ours=2.2356369 published=2.2356369 range=[2.2324147, 2.2388315]"
+table3,table3|ZINC|G3-G5|p_unadjusted,p_unadjusted,PASS,"ours=0.025375566 published=0.025375566 range=[0.025166883, 0.02558757]"
+table3,table3|ZINC|G3-G5|holm_p,holm_p,PASS,"ours=0.12687783 published=0.12687783 range=[0.12583441, 0.12793785]"
+table3,table3|ZINC|G3-G5|cliff_delta,cliff_delta,PASS,"ours=0.4168798 published=0.4168798 range=[0.4168798, 0.4168798]"
+table3,table3|ZINC|G3-G5|bh_q_380,bh_q_380,PASS,"ours=0.22958846 published=0.22958846 range=[0.22933449, 0.23150659]"
+table3,table3|ZINC|G4-G5|median1,median1,PASS,ours=0.041814411 published=0.041814411 diff=0.00e+00
+table3,table3|ZINC|G4-G5|median2,median2,PASS,ours=0.028361765 published=0.028361765 diff=0.00e+00
+table3,table3|ZINC|G4-G5|median_difference_pp,median_difference_pp,PASS,ours=1.3452646 published=1.3452646 diff=0.00e+00
+table3,table3|ZINC|G4-G5|dunn_z,dunn_z,PASS,"ours=1.3630226 published=1.3630226 range=[1.3630099, 1.3630226]"
+table3,table3|ZINC|G4-G5|p_unadjusted,p_unadjusted,PASS,"ours=0.1728754 published=0.1728754 range=[0.1728754, 0.17287938]"
+table3,table3|ZINC|G4-G5|holm_p,holm_p,PASS,"ours=0.6915016 published=0.6915016 range=[0.6915016, 0.69151753]"
+table3,table3|ZINC|G4-G5|cliff_delta,cliff_delta,PASS,"ours=0.25913043 published=0.25913043 range=[0.25913043, 0.25913043]"
+table3,table3|ZINC|G4-G5|bh_q_380,bh_q_380,PASS,"ours=0.52554121 published=0.52554121 range=[0.52554121, 0.52555333]"
+table3,table3|TRACE_SUM|G1-G2|median1,median1,PASS,ours=0.036902571 published=0.036902571 diff=6.94e-18
+table3,table3|TRACE_SUM|G1-G2|median2,median2,PASS,ours=0.041977049 published=0.041977049 diff=6.94e-18
+table3,table3|TRACE_SUM|G1-G2|median_difference_pp,median_difference_pp,PASS,ours=-0.50744774 published=-0.50744774 diff=1.33e-15
+table3,table3|TRACE_SUM|G1-G2|dunn_z,dunn_z,PASS,"ours=-0.38621912 published=-0.38621912 range=[-0.38621912, -0.38621912]"
+table3,table3|TRACE_SUM|G1-G2|p_unadjusted,p_unadjusted,PASS,"ours=0.69933439 published=0.69933439 range=[0.69933439, 0.69933439]"
+table3,table3|TRACE_SUM|G1-G2|holm_p,holm_p,PASS,"ours=1 published=1 range=[1, 1]"
+table3,table3|TRACE_SUM|G1-G2|cliff_delta,cliff_delta,PASS,"ours=-0.094736842 published=-0.094736842 range=[-0.094736842, -0.094736842]"
+table3,table3|TRACE_SUM|G1-G2|bh_q_380,bh_q_380,PASS,"ours=0.92273288 published=0.92273288 range=[0.92273288, 0.92594797]"
+table3,table3|TRACE_SUM|G1-G3|median1,median1,PASS,ours=0.036902571 published=0.036902571 diff=6.94e-18
+table3,table3|TRACE_SUM|G1-G3|median2,median2,PASS,ours=0.029979987 published=0.029979987 diff=6.94e-18
+table3,table3|TRACE_SUM|G1-G3|median_difference_pp,median_difference_pp,PASS,ours=0.69225845 published=0.69225845 diff=1.44e-15
+table3,table3|TRACE_SUM|G1-G3|dunn_z,dunn_z,PASS,"ours=1.6088346 published=1.6088346 range=[1.6088346, 1.6088346]"
+table3,table3|TRACE_SUM|G1-G3|p_unadjusted,p_unadjusted,PASS,"ours=0.10765251 published=0.10765251 range=[0.10765251, 0.10765251]"
+table3,table3|TRACE_SUM|G1-G3|holm_p,holm_p,PASS,"ours=0.53826255 published=0.53826255 range=[0.53826255, 0.53826255]"
+table3,table3|TRACE_SUM|G1-G3|cliff_delta,cliff_delta,PASS,"ours=0.3126935 published=0.3126935 range=[0.3126935, 0.3126935]"
+table3,table3|TRACE_SUM|G1-G3|bh_q_380,bh_q_380,PASS,"ours=0.41321165 published=0.41321165 range=[0.41321165, 0.41321165]"
+table3,table3|TRACE_SUM|G1-G4|median1,median1,PASS,ours=0.036902571 published=0.036902571 diff=6.94e-18
+table3,table3|TRACE_SUM|G1-G4|median2,median2,PASS,ours=0.027118125 published=0.027118125 diff=0.00e+00
+table3,table3|TRACE_SUM|G1-G4|median_difference_pp,median_difference_pp,PASS,ours=0.97844469 published=0.97844469 diff=6.66e-16
+table3,table3|TRACE_SUM|G1-G4|dunn_z,dunn_z,PASS,"ours=2.4260616 published=2.4260616 range=[2.4260616, 2.4260616]"
+table3,table3|TRACE_SUM|G1-G4|p_unadjusted,p_unadjusted,PASS,"ours=0.015263678 published=0.015263678 range=[0.015263678, 0.015263678]"
+table3,table3|TRACE_SUM|G1-G4|holm_p,holm_p,PASS,"ours=0.10684575 published=0.10684575 range=[0.10684575, 0.10684575]"
+table3,table3|TRACE_SUM|G1-G4|cliff_delta,cliff_delta,PASS,"ours=0.42315789 published=0.42315789 range=[0.42315789, 0.42315789]"
+table3,table3|TRACE_SUM|G1-G4|bh_q_380,bh_q_380,PASS,"ours=0.20178576 published=0.20178576 range=[0.19889391, 0.20476878]"
+table3,table3|TRACE_SUM|G1-G5|median1,median1,PASS,ours=0.036902571 published=0.036902571 diff=6.94e-18
+table3,table3|TRACE_SUM|G1-G5|median2,median2,PASS,ours=0.016465961 published=0.016465961 diff=0.00e+00
+table3,table3|TRACE_SUM|G1-G5|median_difference_pp,median_difference_pp,PASS,ours=2.043661 published=2.043661 diff=4.44e-16
+table3,table3|TRACE_SUM|G1-G5|dunn_z,dunn_z,PASS,"ours=3.3567372 published=3.3567372 range=[3.3567372, 3.3567372]"
+table3,table3|TRACE_SUM|G1-G5|p_unadjusted,p_unadjusted,PASS,"ours=0.00078868038 published=0.00078868038 range=[0.00078868038, 0.00078868038]"
+table3,table3|TRACE_SUM|G1-G5|holm_p,holm_p,PASS,"ours=0.0070981234 published=0.0070981234 range=[0.0070981234, 0.0070981234]"
+table3,table3|TRACE_SUM|G1-G5|cliff_delta,cliff_delta,PASS,"ours=0.6201373 published=0.6201373 range=[0.6201373, 0.6201373]"
+table3,table3|TRACE_SUM|G1-G5|bh_q_380,bh_q_380,PASS,"ours=0.024974879 published=0.024974879 range=[0.024974879, 0.024974879]"
+table3,table3|TRACE_SUM|G2-G3|median1,median1,PASS,ours=0.041977049 published=0.041977049 diff=6.94e-18
+table3,table3|TRACE_SUM|G2-G3|median2,median2,PASS,ours=0.029979987 published=0.029979987 diff=6.94e-18
+table3,table3|TRACE_SUM|G2-G3|median_difference_pp,median_difference_pp,PASS,ours=1.1997062 published=1.1997062 diff=0.00e+00
+table3,table3|TRACE_SUM|G2-G3|dunn_z,dunn_z,PASS,"ours=1.8927702 published=1.8927702 range=[1.8927702, 1.8927702]"
+table3,table3|TRACE_SUM|G2-G3|p_unadjusted,p_unadjusted,PASS,"ours=0.058388442 published=0.058388442 range=[0.058388442, 0.058388442]"
+table3,table3|TRACE_SUM|G2-G3|holm_p,holm_p,PASS,"ours=0.35033065 published=0.35033065 range=[0.35033065, 0.35033065]"
+table3,table3|TRACE_SUM|G2-G3|cliff_delta,cliff_delta,PASS,"ours=0.36470588 published=0.36470588 range=[0.36470588, 0.36470588]"
+table3,table3|TRACE_SUM|G2-G3|bh_q_380,bh_q_380,PASS,"ours=0.32155953 published=0.32155953 range=[0.32155953, 0.32155953]"
+table3,table3|TRACE_SUM|G2-G4|median1,median1,PASS,ours=0.041977049 published=0.041977049 diff=6.94e-18
+table3,table3|TRACE_SUM|G2-G4|median2,median2,PASS,ours=0.027118125 published=0.027118125 diff=0.00e+00
+table3,table3|TRACE_SUM|G2-G4|median_difference_pp,median_difference_pp,PASS,ours=1.4858924 published=1.4858924 diff=6.66e-16
+table3,table3|TRACE_SUM|G2-G4|dunn_z,dunn_z,PASS,"ours=2.669273 published=2.669273 range=[2.669273, 2.669273]"
+table3,table3|TRACE_SUM|G2-G4|p_unadjusted,p_unadjusted,PASS,"ours=0.0076015644 published=0.0076015644 range=[0.0076015644, 0.0076015644]"
+table3,table3|TRACE_SUM|G2-G4|holm_p,holm_p,PASS,"ours=0.060812515 published=0.060812515 range=[0.060812515, 0.060812515]"
+table3,table3|TRACE_SUM|G2-G4|cliff_delta,cliff_delta,PASS,"ours=0.50933333 published=0.50933333 range=[0.50933333, 0.50933333]"
+table3,table3|TRACE_SUM|G2-G4|bh_q_380,bh_q_380,PASS,"ours=0.13129975 published=0.13129975 range=[0.13129975, 0.13129975]"
+table3,table3|TRACE_SUM|G2-G5|median1,median1,PASS,ours=0.041977049 published=0.041977049 diff=6.94e-18
+table3,table3|TRACE_SUM|G2-G5|median2,median2,PASS,ours=0.016465961 published=0.016465961 diff=0.00e+00
+table3,table3|TRACE_SUM|G2-G5|median_difference_pp,median_difference_pp,PASS,ours=2.5511087 published=2.5511087 diff=8.88e-16
+table3,table3|TRACE_SUM|G2-G5|dunn_z,dunn_z,PASS,"ours=3.537535 published=3.537535 range=[3.537535, 3.537535]"
+table3,table3|TRACE_SUM|G2-G5|p_unadjusted,p_unadjusted,PASS,"ours=0.00040388073 published=0.00040388073 range=[0.00040388073, 0.00040388073]"
+table3,table3|TRACE_SUM|G2-G5|holm_p,holm_p,PASS,"ours=0.0040388073 published=0.0040388073 range=[0.0040388073, 0.0040388073]"
+table3,table3|TRACE_SUM|G2-G5|cliff_delta,cliff_delta,PASS,"ours=0.68115942 published=0.68115942 range=[0.68115942, 0.68115942]"
+table3,table3|TRACE_SUM|G2-G5|bh_q_380,bh_q_380,PASS,"ours=0.016682725 published=0.016682725 range=[0.016682725, 0.016730355]"
+table3,table3|TRACE_SUM|G3-G4|median1,median1,PASS,ours=0.029979987 published=0.029979987 diff=6.94e-18
+table3,table3|TRACE_SUM|G3-G4|median2,median2,PASS,ours=0.027118125 published=0.027118125 diff=0.00e+00
+table3,table3|TRACE_SUM|G3-G4|median_difference_pp,median_difference_pp,PASS,ours=0.28618624 published=0.28618624 diff=6.66e-16
+table3,table3|TRACE_SUM|G3-G4|dunn_z,dunn_z,PASS,"ours=0.64026398 published=0.64026398 range=[0.64026398, 0.64026398]"
+table3,table3|TRACE_SUM|G3-G4|p_unadjusted,p_unadjusted,PASS,"ours=0.52200099 published=0.52200099 range=[0.52200099, 0.52200099]"
+table3,table3|TRACE_SUM|G3-G4|holm_p,holm_p,PASS,"ours=1 published=1 range=[1, 1]"
+table3,table3|TRACE_SUM|G3-G4|cliff_delta,cliff_delta,PASS,"ours=0.11529412 published=0.11529412 range=[0.11529412, 0.11529412]"
+table3,table3|TRACE_SUM|G3-G4|bh_q_380,bh_q_380,PASS,"ours=0.8014629 published=0.8014629 range=[0.8014629, 0.80471165]"
+table3,table3|TRACE_SUM|G3-G5|median1,median1,PASS,ours=0.029979987 published=0.029979987 diff=6.94e-18
+table3,table3|TRACE_SUM|G3-G5|median2,median2,PASS,ours=0.016465961 published=0.016465961 diff=0.00e+00
+table3,table3|TRACE_SUM|G3-G5|median_difference_pp,median_difference_pp,PASS,ours=1.3514026 published=1.3514026 diff=6.66e-16
+table3,table3|TRACE_SUM|G3-G5|dunn_z,dunn_z,PASS,"ours=1.5742991 published=1.5742991 range=[1.5742991, 1.5742991]"
+table3,table3|TRACE_SUM|G3-G5|p_unadjusted,p_unadjusted,PASS,"ours=0.11541831 published=0.11541831 range=[0.11541831, 0.11541831]"
+table3,table3|TRACE_SUM|G3-G5|holm_p,holm_p,PASS,"ours=0.53826255 published=0.53826255 range=[0.53826255, 0.53826255]"
+table3,table3|TRACE_SUM|G3-G5|cliff_delta,cliff_delta,PASS,"ours=0.27877238 published=0.27877238 range=[0.27877238, 0.27877238]"
+table3,table3|TRACE_SUM|G3-G5|bh_q_380,bh_q_380,PASS_TIE,"ours=0.418739 published=0.41879369 range=[0.41770435, 0.42172074]"
+table3,table3|TRACE_SUM|G4-G5|median1,median1,PASS,ours=0.027118125 published=0.027118125 diff=0.00e+00
+table3,table3|TRACE_SUM|G4-G5|median2,median2,PASS,ours=0.016465961 published=0.016465961 diff=0.00e+00
+table3,table3|TRACE_SUM|G4-G5|median_difference_pp,median_difference_pp,PASS,ours=1.0652163 published=1.0652163 diff=0.00e+00
+table3,table3|TRACE_SUM|G4-G5|dunn_z,dunn_z,PASS,"ours=1.0461478 published=1.0461478 range=[1.0461478, 1.0461478]"
+table3,table3|TRACE_SUM|G4-G5|p_unadjusted,p_unadjusted,PASS,"ours=0.29549278 published=0.29549278 range=[0.29549278, 0.29549278]"
+table3,table3|TRACE_SUM|G4-G5|holm_p,holm_p,PASS,"ours=0.88647835 published=0.88647835 range=[0.88647835, 0.88647835]"
+table3,table3|TRACE_SUM|G4-G5|cliff_delta,cliff_delta,PASS,"ours=0.17217391 published=0.17217391 range=[0.17217391, 0.17217391]"
+table3,table3|TRACE_SUM|G4-G5|bh_q_380,bh_q_380,PASS,"ours=0.65200742 published=0.65200742 range=[0.64905929, 0.65283289]"
+table3,table3|DHA|G1-G2|median1,median1,PASS,ours=0.78171149 published=0.78171149 diff=1.11e-16
+table3,table3|DHA|G1-G2|median2,median2,PASS,ours=0.53261024 published=0.53261024 diff=1.11e-16
+table3,table3|DHA|G1-G2|median_difference_pp,median_difference_pp,PASS,ours=24.910126 published=24.910126 diff=2.13e-14
+table3,table3|DHA|G1-G2|dunn_z,dunn_z,PASS,"ours=1.0953433 published=1.0953433 range=[1.0953363, 1.0953433]"
+table3,table3|DHA|G1-G2|p_unadjusted,p_unadjusted,PASS,"ours=0.27336626 published=0.27336626 range=[0.27336626, 0.27336932]"
+table3,table3|DHA|G1-G2|holm_p,holm_p,PASS,"ours=1 published=1 range=[1, 1]"
+table3,table3|DHA|G1-G2|cliff_delta,cliff_delta,PASS,"ours=0.2556391 published=0.2556391 range=[0.2556391, 0.2556391]"
+table3,table3|DHA|G1-G2|bh_q_380,bh_q_380,PASS,"ours=0.63559692 published=0.63559692 range=[0.63041917, 0.63622398]"
+table3,table3|DHA|G1-G3|median1,median1,PASS,ours=0.78171149 published=0.78171149 diff=1.11e-16
+table3,table3|DHA|G1-G3|median2,median2,PASS,ours=0.267309 published=0.267309 diff=1.11e-16
+table3,table3|DHA|G1-G3|median_difference_pp,median_difference_pp,PASS,ours=51.440249 published=51.440249 diff=0.00e+00
+table3,table3|DHA|G1-G3|dunn_z,dunn_z,PASS,"ours=2.1541853 published=2.1541853 range=[2.1541716, 2.1541853]"
+table3,table3|DHA|G1-G3|p_unadjusted,p_unadjusted,PASS,"ours=0.03122564 published=0.03122564 range=[0.03122564, 0.031226716]"
+table3,table3|DHA|G1-G3|holm_p,holm_p,PASS,"ours=0.24980512 published=0.24980512 range=[0.24980512, 0.24981373]"
+table3,table3|DHA|G1-G3|cliff_delta,cliff_delta,PASS,"ours=0.44891641 published=0.44891641 range=[0.44891641, 0.44891641]"
+table3,table3|DHA|G1-G3|bh_q_380,bh_q_380,PASS,"ours=0.24720298 published=0.24720298 range=[0.24720298, 0.2472115]"
+table3,table3|DHA|G1-G4|median1,median1,PASS,ours=0.78171149 published=0.78171149 diff=1.11e-16
+table3,table3|DHA|G1-G4|median2,median2,PASS,ours=0.16723869 published=0.16723869 diff=0.00e+00
+table3,table3|DHA|G1-G4|median_difference_pp,median_difference_pp,PASS,ours=61.44728 published=61.44728 diff=7.11e-15
+table3,table3|DHA|G1-G4|dunn_z,dunn_z,PASS,"ours=3.5318025 published=3.5318025 range=[3.53178, 3.5318025]"
+table3,table3|DHA|G1-G4|p_unadjusted,p_unadjusted,PASS,"ours=0.00041273754 published=0.00041273754 range=[0.00041273754, 0.00041277268]"
+table3,table3|DHA|G1-G4|holm_p,holm_p,PASS,"ours=0.0041273754 published=0.0041273754 range=[0.0041273754, 0.0041277268]"
+table3,table3|DHA|G1-G4|cliff_delta,cliff_delta,PASS,"ours=0.58315789 published=0.58315789 range=[0.58315789, 0.58315789]"
+table3,table3|DHA|G1-G4|bh_q_380,bh_q_380,PASS,"ours=0.016682725 published=0.016682725 range=[0.016682725, 0.016730355]"
+table3,table3|DHA|G1-G5|median1,median1,PASS,ours=0.78171149 published=0.78171149 diff=1.11e-16
+table3,table3|DHA|G1-G5|median2,median2,PASS,ours=0.12890093 published=0.12890093 diff=0.00e+00
+table3,table3|DHA|G1-G5|median_difference_pp,median_difference_pp,PASS,ours=65.281057 published=65.281057 diff=0.00e+00
+table3,table3|DHA|G1-G5|dunn_z,dunn_z,PASS,"ours=3.5154441 published=3.5154441 range=[3.5154217, 3.5154441]"
+table3,table3|DHA|G1-G5|p_unadjusted,p_unadjusted,PASS,"ours=0.00043901909 published=0.00043901909 range=[0.00043901909, 0.00043905615]"
+table3,table3|DHA|G1-G5|holm_p,holm_p,PASS,"ours=0.0041273754 published=0.0041273754 range=[0.0041273754, 0.0041277268]"
+table3,table3|DHA|G1-G5|cliff_delta,cliff_delta,PASS,"ours=0.63386728 published=0.63386728 range=[0.63386728, 0.63386728]"
+table3,table3|DHA|G1-G5|bh_q_380,bh_q_380,PASS,"ours=0.016682725 published=0.016682725 range=[0.016682725, 0.016730355]"
+table3,table3|DHA|G2-G3|median1,median1,PASS,ours=0.53261024 published=0.53261024 diff=1.11e-16
+table3,table3|DHA|G2-G3|median2,median2,PASS,ours=0.267309 published=0.267309 diff=1.11e-16
+table3,table3|DHA|G2-G3|median_difference_pp,median_difference_pp,PASS,ours=26.530123 published=26.530123 diff=2.13e-14
+table3,table3|DHA|G2-G3|dunn_z,dunn_z,PASS,"ours=0.92370337 published=0.92370337 range=[0.92369748, 0.92370337]"
+table3,table3|DHA|G2-G3|p_unadjusted,p_unadjusted,PASS,"ours=0.35564078 published=0.35564078 range=[0.35564078, 0.35564385]"
+table3,table3|DHA|G2-G3|holm_p,holm_p,PASS,"ours=1 published=1 range=[1, 1]"
+table3,table3|DHA|G2-G3|cliff_delta,cliff_delta,PASS,"ours=0.18487395 published=0.18487395 range=[0.18487395, 0.18487395]"
+table3,table3|DHA|G2-G3|bh_q_380,bh_q_380,PASS,"ours=0.70925959 published=0.70925959 range=[0.70673116, 0.70925959]"
+table3,table3|DHA|G2-G4|median1,median1,PASS,ours=0.53261024 published=0.53261024 diff=1.11e-16
+table3,table3|DHA|G2-G4|median2,median2,PASS,ours=0.16723869 published=0.16723869 diff=0.00e+00
+table3,table3|DHA|G2-G4|median_difference_pp,median_difference_pp,PASS,ours=36.537154 published=36.537154 diff=1.42e-14
+table3,table3|DHA|G2-G4|dunn_z,dunn_z,PASS,"ours=2.0644003 published=2.0644003 range=[2.0643871, 2.0644003]"
+table3,table3|DHA|G2-G4|p_unadjusted,p_unadjusted,PASS,"ours=0.038979779 published=0.038979779 range=[0.038979779, 0.038981026]"
+table3,table3|DHA|G2-G4|holm_p,holm_p,PASS,"ours=0.26464872 published=0.26464872 range=[0.26464872, 0.26465728]"
+table3,table3|DHA|G2-G4|cliff_delta,cliff_delta,PASS,"ours=0.38285714 published=0.38285714 range=[0.38285714, 0.38285714]"
+table3,table3|DHA|G2-G4|bh_q_380,bh_q_380,PASS,"ours=0.25538476 published=0.25538476 range=[0.25538476, 0.25539293]"
+table3,table3|DHA|G2-G5|median1,median1,PASS,ours=0.53261024 published=0.53261024 diff=1.11e-16
+table3,table3|DHA|G2-G5|median2,median2,PASS,ours=0.12890093 published=0.12890093 diff=0.00e+00
+table3,table3|DHA|G2-G5|median_difference_pp,median_difference_pp,PASS,ours=40.370931 published=40.370931 diff=7.11e-15
+table3,table3|DHA|G2-G5|dunn_z,dunn_z,PASS,"ours=2.0769415 published=2.0769415 range=[2.0769282, 2.0769415]"
+table3,table3|DHA|G2-G5|p_unadjusted,p_unadjusted,PASS,"ours=0.037806961 published=0.037806961 range=[0.037806961, 0.037808183]"
+table3,table3|DHA|G2-G5|holm_p,holm_p,PASS,"ours=0.26464872 published=0.26464872 range=[0.26464872, 0.26465728]"
+table3,table3|DHA|G2-G5|cliff_delta,cliff_delta,PASS,"ours=0.45962733 published=0.45962733 range=[0.45962733, 0.45962733]"
+table3,table3|DHA|G2-G5|bh_q_380,bh_q_380,PASS,"ours=0.25328955 published=0.25328955 range=[0.25328955, 0.25349924]"
+table3,table3|DHA|G3-G4|median1,median1,PASS,ours=0.267309 published=0.267309 diff=1.11e-16
+table3,table3|DHA|G3-G4|median2,median2,PASS,ours=0.16723869 published=0.16723869 diff=0.00e+00
+table3,table3|DHA|G3-G4|median_difference_pp,median_difference_pp,PASS,ours=10.007031 published=10.007031 diff=1.07e-14
+table3,table3|DHA|G3-G4|dunn_z,dunn_z,PASS,"ours=1.1316473 published=1.1316473 range=[1.1316401, 1.1316473]"
+table3,table3|DHA|G3-G4|p_unadjusted,p_unadjusted,PASS,"ours=0.25778275 published=0.25778275 range=[0.25778275, 0.25778578]"
+table3,table3|DHA|G3-G4|holm_p,holm_p,PASS,"ours=1 published=1 range=[1, 1]"
+table3,table3|DHA|G3-G4|cliff_delta,cliff_delta,PASS,"ours=0.22352941 published=0.22352941 range=[0.22352941, 0.22352941]"
+table3,table3|DHA|G3-G4|bh_q_380,bh_q_380,PASS,"ours=0.60843133 published=0.60843133 range=[0.60843133, 0.60843849]"
+table3,table3|DHA|G3-G5|median1,median1,PASS,ours=0.267309 published=0.267309 diff=1.11e-16
+table3,table3|DHA|G3-G5|median2,median2,PASS,ours=0.12890093 published=0.12890093 diff=0.00e+00
+table3,table3|DHA|G3-G5|median_difference_pp,median_difference_pp,PASS,ours=13.840808 published=13.840808 diff=1.07e-14
+table3,table3|DHA|G3-G5|dunn_z,dunn_z,PASS,"ours=1.1589028 published=1.1589028 range=[1.1588954, 1.1589028]"
+table3,table3|DHA|G3-G5|p_unadjusted,p_unadjusted,PASS,"ours=0.24649582 published=0.24649582 range=[0.24649582, 0.24649884]"
+table3,table3|DHA|G3-G5|holm_p,holm_p,PASS,"ours=1 published=1 range=[1, 1]"
+table3,table3|DHA|G3-G5|cliff_delta,cliff_delta,PASS,"ours=0.2173913 published=0.2173913 range=[0.2173913, 0.2173913]"
+table3,table3|DHA|G3-G5|bh_q_380,bh_q_380,PASS,"ours=0.60033396 published=0.60033396 range=[0.59825161, 0.60034101]"
+table3,table3|DHA|G4-G5|median1,median1,PASS,ours=0.16723869 published=0.16723869 diff=0.00e+00
+table3,table3|DHA|G4-G5|median2,median2,PASS,ours=0.12890093 published=0.12890093 diff=0.00e+00
+table3,table3|DHA|G4-G5|median_difference_pp,median_difference_pp,PASS,ours=3.8337769 published=3.8337769 diff=0.00e+00
+table3,table3|DHA|G4-G5|dunn_z,dunn_z,PASS,"ours=0.051653296 published=0.051653296 range=[0.051652967, 0.051653296]"
+table3,table3|DHA|G4-G5|p_unadjusted,p_unadjusted,PASS,"ours=0.95880495 published=0.95880495 range=[0.95880495, 0.95880521]"
+table3,table3|DHA|G4-G5|holm_p,holm_p,PASS,"ours=1 published=1 range=[1, 1]"
+table3,table3|DHA|G4-G5|cliff_delta,cliff_delta,PASS,"ours=-0.022608696 published=-0.022608696 range=[-0.022608696, -0.022608696]"
+table3,table3|DHA|G4-G5|bh_q_380,bh_q_380,PASS,"ours=0.99031389 published=0.99031389 range=[0.98816318, 0.99365217]"
+table3,table3|EPA_DHA|G1-G2|median1,median1,PASS,ours=0.48512522 published=0.48512522 diff=1.11e-16
+table3,table3|EPA_DHA|G1-G2|median2,median2,PASS,ours=0.47301624 published=0.47301624 diff=0.00e+00
+table3,table3|EPA_DHA|G1-G2|median_difference_pp,median_difference_pp,PASS,ours=1.2108978 published=1.2108978 diff=1.11e-14
+table3,table3|EPA_DHA|G1-G2|dunn_z,dunn_z,PASS,"ours=1.0420368 published=1.0420368 range=[1.0420335, 1.0420368]"
+table3,table3|EPA_DHA|G1-G2|p_unadjusted,p_unadjusted,PASS,"ours=0.29739463 published=0.29739463 range=[0.29739463, 0.29739617]"
+table3,table3|EPA_DHA|G1-G2|holm_p,holm_p,PASS,"ours=1 published=1 range=[1, 1]"
+table3,table3|EPA_DHA|G1-G2|cliff_delta,cliff_delta,PASS,"ours=0.19548872 published=0.19548872 range=[0.19548872, 0.19548872]"
+table3,table3|EPA_DHA|G1-G2|bh_q_380,bh_q_380,PASS,"ours=0.65200742 published=0.65200742 range=[0.64948252, 0.65324014]"
+table3,table3|EPA_DHA|G1-G3|median1,median1,PASS,ours=0.48512522 published=0.48512522 diff=1.11e-16
+table3,table3|EPA_DHA|G1-G3|median2,median2,PASS,ours=0.16856187 published=0.16856187 diff=2.78e-17
+table3,table3|EPA_DHA|G1-G3|median_difference_pp,median_difference_pp,PASS,ours=31.656335 published=31.656335 diff=7.11e-15
+table3,table3|EPA_DHA|G1-G3|dunn_z,dunn_z,PASS,"ours=2.0749256 published=2.0749256 range=[2.074919, 2.0749256]"
+table3,table3|EPA_DHA|G1-G3|p_unadjusted,p_unadjusted,PASS,"ours=0.037993432 published=0.037993432 range=[0.037993432, 0.037994045]"
+table3,table3|EPA_DHA|G1-G3|holm_p,holm_p,PASS,"ours=0.30394746 published=0.30394746 range=[0.30394746, 0.30395236]"
+table3,table3|EPA_DHA|G1-G3|cliff_delta,cliff_delta,PASS,"ours=0.42414861 published=0.42414861 range=[0.42414861, 0.42414861]"
+table3,table3|EPA_DHA|G1-G3|bh_q_380,bh_q_380,PASS,"ours=0.25328955 published=0.25328955 range=[0.25328955, 0.25349924]"
+table3,table3|EPA_DHA|G1-G4|median1,median1,PASS,ours=0.48512522 published=0.48512522 diff=1.11e-16
+table3,table3|EPA_DHA|G1-G4|median2,median2,PASS,ours=0.14853869 published=0.14853869 diff=5.55e-17
+table3,table3|EPA_DHA|G1-G4|median_difference_pp,median_difference_pp,PASS,ours=33.658653 published=33.658653 diff=0.00e+00
+table3,table3|EPA_DHA|G1-G4|dunn_z,dunn_z,PASS,"ours=3.1822125 published=3.1822125 range=[3.1822023, 3.1822125]"
+table3,table3|EPA_DHA|G1-G4|p_unadjusted,p_unadjusted,PASS,"ours=0.0014615455 published=0.0014615455 range=[0.0014615455, 0.0014615967]"
+table3,table3|EPA_DHA|G1-G4|holm_p,holm_p,PASS,"ours=0.014615455 published=0.014615455 range=[0.014615455, 0.014615967]"
+table3,table3|EPA_DHA|G1-G4|cliff_delta,cliff_delta,PASS,"ours=0.54947368 published=0.54947368 range=[0.54947368, 0.54947368]"
+table3,table3|EPA_DHA|G1-G4|bh_q_380,bh_q_380,PASS_TIE,"ours=0.037357131 published=0.037812655 range=[0.037025819, 0.039045316]"
+table3,table3|EPA_DHA|G1-G5|median1,median1,PASS,ours=0.48512522 published=0.48512522 diff=1.11e-16
+table3,table3|EPA_DHA|G1-G5|median2,median2,PASS,ours=0.11402904 published=0.11402904 diff=0.00e+00
+table3,table3|EPA_DHA|G1-G5|median_difference_pp,median_difference_pp,PASS,ours=37.109618 published=37.109618 diff=1.42e-14
+table3,table3|EPA_DHA|G1-G5|dunn_z,dunn_z,PASS,"ours=2.970803 published=2.970803 range=[2.9707936, 2.970803]"
+table3,table3|EPA_DHA|G1-G5|p_unadjusted,p_unadjusted,PASS,"ours=0.0029702222 published=0.0029702222 range=[0.0029702222, 0.0029703138]"
+table3,table3|EPA_DHA|G1-G5|holm_p,holm_p,PASS,"ours=0.026732 published=0.026732 range=[0.026732, 0.026732824]"
+table3,table3|EPA_DHA|G1-G5|cliff_delta,cliff_delta,PASS,"ours=0.5423341 published=0.5423341 range=[0.5423341, 0.5423341]"
+table3,table3|EPA_DHA|G1-G5|bh_q_380,bh_q_380,PASS,"ours=0.06270469 published=0.06270469 range=[0.06270469, 0.062706624]"
+table3,table3|EPA_DHA|G2-G3|median1,median1,PASS,ours=0.47301624 published=0.47301624 diff=0.00e+00
+table3,table3|EPA_DHA|G2-G3|median2,median2,PASS,ours=0.16856187 published=0.16856187 diff=2.78e-17
+table3,table3|EPA_DHA|G2-G3|median_difference_pp,median_difference_pp,PASS,ours=30.445437 published=30.445437 diff=3.55e-15
+table3,table3|EPA_DHA|G2-G3|dunn_z,dunn_z,PASS,"ours=0.90240946 published=0.90240946 range=[0.90240658, 0.90240946]"
+table3,table3|EPA_DHA|G2-G3|p_unadjusted,p_unadjusted,PASS,"ours=0.3668394 published=0.3668394 range=[0.3668394, 0.36684093]"
+table3,table3|EPA_DHA|G2-G3|holm_p,holm_p,PASS,"ours=1 published=1 range=[1, 1]"
+table3,table3|EPA_DHA|G2-G3|cliff_delta,cliff_delta,PASS,"ours=0.21848739 published=0.21848739 range=[0.21848739, 0.21848739]"
+table3,table3|EPA_DHA|G2-G3|bh_q_380,bh_q_380,PASS,"ours=0.7185514 published=0.7185514 range=[0.71486652, 0.72227447]"
+table3,table3|EPA_DHA|G2-G4|median1,median1,PASS,ours=0.47301624 published=0.47301624 diff=0.00e+00
+table3,table3|EPA_DHA|G2-G4|median2,median2,PASS,ours=0.14853869 published=0.14853869 diff=5.55e-17
+table3,table3|EPA_DHA|G2-G4|median_difference_pp,median_difference_pp,PASS,ours=32.447755 published=32.447755 diff=0.00e+00
+table3,table3|EPA_DHA|G2-G4|dunn_z,dunn_z,PASS,"ours=1.8019045 published=1.8019045 range=[1.8018987, 1.8019045]"
+table3,table3|EPA_DHA|G2-G4|p_unadjusted,p_unadjusted,PASS,"ours=0.071560439 published=0.071560439 range=[0.071560439, 0.071561343]"
+table3,table3|EPA_DHA|G2-G4|holm_p,holm_p,PASS,"ours=0.50092307 published=0.50092307 range=[0.50092307, 0.5009294]"
+table3,table3|EPA_DHA|G2-G4|cliff_delta,cliff_delta,PASS,"ours=0.31428571 published=0.31428571 range=[0.31428571, 0.31428571]"
+table3,table3|EPA_DHA|G2-G4|bh_q_380,bh_q_380,PASS,"ours=0.35315541 published=0.35315541 range=[0.35315541, 0.35315987]"
+table3,table3|EPA_DHA|G2-G5|median1,median1,PASS,ours=0.47301624 published=0.47301624 diff=0.00e+00
+table3,table3|EPA_DHA|G2-G5|median2,median2,PASS,ours=0.11402904 published=0.11402904 diff=0.00e+00
+table3,table3|EPA_DHA|G2-G5|median_difference_pp,median_difference_pp,PASS,ours=35.89872 published=35.89872 diff=0.00e+00
+table3,table3|EPA_DHA|G2-G5|dunn_z,dunn_z,PASS,"ours=1.6342249 published=1.6342249 range=[1.6342197, 1.6342249]"
+table3,table3|EPA_DHA|G2-G5|p_unadjusted,p_unadjusted,PASS,"ours=0.10221164 published=0.10221164 range=[0.10221164, 0.10221273]"
+table3,table3|EPA_DHA|G2-G5|holm_p,holm_p,PASS,"ours=0.61326984 published=0.61326984 range=[0.61326984, 0.6132764]"
+table3,table3|EPA_DHA|G2-G5|cliff_delta,cliff_delta,PASS,"ours=0.32298137 published=0.32298137 range=[0.32298137, 0.32298137]"
+table3,table3|EPA_DHA|G2-G5|bh_q_380,bh_q_380,PASS_TIE,"ours=0.40792584 published=0.40517821 range=[0.40458774, 0.40885093]"
+table3,table3|EPA_DHA|G3-G4|median1,median1,PASS,ours=0.16856187 published=0.16856187 diff=2.78e-17
+table3,table3|EPA_DHA|G3-G4|median2,median2,PASS,ours=0.14853869 published=0.14853869 diff=5.55e-17
+table3,table3|EPA_DHA|G3-G4|median_difference_pp,median_difference_pp,PASS,ours=2.002318 published=2.002318 diff=2.66e-15
+table3,table3|EPA_DHA|G3-G4|dunn_z,dunn_z,PASS,"ours=0.87735949 published=0.87735949 range=[0.87735669, 0.87735949]"
+table3,table3|EPA_DHA|G3-G4|p_unadjusted,p_unadjusted,PASS,"ours=0.38029141 published=0.38029141 range=[0.38029141, 0.38029293]"
+table3,table3|EPA_DHA|G3-G4|holm_p,holm_p,PASS,"ours=1 published=1 range=[1, 1]"
+table3,table3|EPA_DHA|G3-G4|cliff_delta,cliff_delta,PASS,"ours=0.17647059 published=0.17647059 range=[0.17647059, 0.17647059]"
+table3,table3|EPA_DHA|G3-G4|bh_q_380,bh_q_380,PASS_TIE,"ours=0.72800572 published=0.72799166 range=[0.72255368, 0.73169382]"
+table3,table3|EPA_DHA|G3-G5|median1,median1,PASS,ours=0.16856187 published=0.16856187 diff=2.78e-17
+table3,table3|EPA_DHA|G3-G5|median2,median2,PASS,ours=0.11402904 published=0.11402904 diff=0.00e+00
+table3,table3|EPA_DHA|G3-G5|median_difference_pp,median_difference_pp,PASS,ours=5.453283 published=5.453283 diff=2.66e-15
+table3,table3|EPA_DHA|G3-G5|dunn_z,dunn_z,PASS,"ours=0.71373109 published=0.71373109 range=[0.71372882, 0.71373109]"
+table3,table3|EPA_DHA|G3-G5|p_unadjusted,p_unadjusted,PASS,"ours=0.47539348 published=0.47539348 range=[0.47539348, 0.47539488]"
+table3,table3|EPA_DHA|G3-G5|holm_p,holm_p,PASS,"ours=1 published=1 range=[1, 1]"
+table3,table3|EPA_DHA|G3-G5|cliff_delta,cliff_delta,PASS,"ours=0.15089514 published=0.15089514 range=[0.15089514, 0.15089514]"
+table3,table3|EPA_DHA|G3-G5|bh_q_380,bh_q_380,PASS,"ours=0.776315 published=0.776315 range=[0.77531983, 0.77866403]"
+table3,table3|EPA_DHA|G4-G5|median1,median1,PASS,ours=0.14853869 published=0.14853869 diff=5.55e-17
+table3,table3|EPA_DHA|G4-G5|median2,median2,PASS,ours=0.11402904 published=0.11402904 diff=0.00e+00
+table3,table3|EPA_DHA|G4-G5|median_difference_pp,median_difference_pp,PASS,ours=3.450965 published=3.450965 diff=5.33e-15
+table3,table3|EPA_DHA|G4-G5|dunn_z,dunn_z,PASS,"ours=-0.16448559 published=-0.16448559 range=[-0.16448559, -0.16448506]"
+table3,table3|EPA_DHA|G4-G5|p_unadjusted,p_unadjusted,PASS,"ours=0.86934889 published=0.86934889 range=[0.86934889, 0.8693493]"
+table3,table3|EPA_DHA|G4-G5|holm_p,holm_p,PASS,"ours=1 published=1 range=[1, 1]"
+table3,table3|EPA_DHA|G4-G5|cliff_delta,cliff_delta,PASS,"ours=-0.046956522 published=-0.046956522 range=[-0.046956522, -0.046956522]"
+table3,table3|EPA_DHA|G4-G5|bh_q_380,bh_q_380,PASS,"ours=0.96545811 published=0.96545811 range=[0.96459003, 0.96548349]"
+table2,table2|PA03|G1-G4|median1,median1,PASS,ours=48.04165 published=48.04165 diff=0.00e+00
+table2,table2|PA03|G1-G4|median2,median2,PASS,ours=62.936139 published=62.936139 diff=0.00e+00
+table2,table2|PA03|G1-G4|median_difference,median_difference,PASS,ours=-14.894489 published=-14.894489 diff=0.00e+00
+table2,table2|PA03|G1-G4|dunn_z,dunn_z,PASS,"ours=-3.7717225 published=-3.7717225 range=[-3.7717225, -3.7716885]"
+table2,table2|PA03|G1-G4|p_unadjusted,p_unadjusted,PASS,"ours=0.00016212453 published=0.00016212453 range=[0.00016212453, 0.00016214659]"
+table2,table2|PA03|G1-G4|holm_p,holm_p,PASS,"ours=0.0014591207 published=0.0014591207 range=[0.0014591207, 0.0014593193]"
+table2,table2|PA03|G1-G4|cliff_delta,cliff_delta,PASS,"ours=-0.62947368 published=-0.62947368 range=[-0.62947368, -0.62947368]"
+table2,table2|PA03|G1-G4|bh_q_pairwise_family,bh_q_pairwise_family,PASS,"ours=0.0038135601 published=0.0038135601 range=[0.003782734, 0.0039010821]"
+table2,table2|PA03|G1-G5|median1,median1,PASS,ours=48.04165 published=48.04165 diff=0.00e+00
+table2,table2|PA03|G1-G5|median2,median2,PASS,ours=79.856348 published=79.856348 diff=0.00e+00
+table2,table2|PA03|G1-G5|median_difference,median_difference,PASS,ours=-31.814698 published=-31.814698 diff=0.00e+00
+table2,table2|PA03|G1-G5|dunn_z,dunn_z,PASS,"ours=-4.3606774 published=-4.3606774 range=[-4.3606774, -4.3606382]"
+table2,table2|PA03|G1-G5|p_unadjusted,p_unadjusted,PASS,"ours=1.296604e-05 published=1.296604e-05 range=[1.296604e-05, 1.2968367e-05]"
+table2,table2|PA03|G1-G5|holm_p,holm_p,PASS,"ours=0.0001296604 published=0.0001296604 range=[0.0001296604, 0.00012968367]"
+table2,table2|PA03|G1-G5|cliff_delta,cliff_delta,PASS,"ours=-0.76201373 published=-0.76201373 range=[-0.76201373, -0.76201373]"
+table2,table2|PA03|G1-G5|bh_q_pairwise_family,bh_q_pairwise_family,PASS,"ours=0.00045381141 published=0.00045381141 range=[0.00045378428, 0.00045389283]"
+table2,table2|PA03|G2-G4|median1,median1,PASS,ours=50.342211 published=50.342211 diff=7.11e-15
+table2,table2|PA03|G2-G4|median2,median2,PASS,ours=62.936139 published=62.936139 diff=0.00e+00
+table2,table2|PA03|G2-G4|median_difference,median_difference,PASS,ours=-12.593927 published=-12.593927 diff=7.11e-15
+table2,table2|PA03|G2-G4|dunn_z,dunn_z,PASS,"ours=-2.7867571 published=-2.7867571 range=[-2.7901216, -2.7833675]"
+table2,table2|PA03|G2-G4|p_unadjusted,p_unadjusted,PASS,"ours=0.0053238376 published=0.0053238376 range=[0.0052688255, 0.0053797833]"
+table2,table2|PA03|G2-G4|holm_p,holm_p,PASS,"ours=0.037266863 published=0.037266863 range=[0.036881778, 0.037658483]"
+table2,table2|PA03|G2-G4|cliff_delta,cliff_delta,PASS,"ours=-0.54 published=-0.54 range=[-0.54, -0.54]"
+table2,table2|PA03|G2-G4|bh_q_pairwise_family,bh_q_pairwise_family,PASS,"ours=0.036655931 published=0.036655931 range=[0.036278097, 0.037041131]"
+table2,table2|PA03|G2-G5|median1,median1,PASS,ours=50.342211 published=50.342211 diff=7.11e-15
+table2,table2|PA03|G2-G5|median2,median2,PASS,ours=79.856348 published=79.856348 diff=0.00e+00
+table2,table2|PA03|G2-G5|median_difference,median_difference,PASS,ours=-29.514137 published=-29.514137 diff=7.11e-15
+table2,table2|PA03|G2-G5|dunn_z,dunn_z,PASS,"ours=-3.3671021 published=-3.3671021 range=[-3.3704109, -3.363763]"
+table2,table2|PA03|G2-G5|p_unadjusted,p_unadjusted,PASS,"ours=0.00075962566 published=0.00075962566 range=[0.00075056171, 0.00076887551]"
+table2,table2|PA03|G2-G5|holm_p,holm_p,PASS,"ours=0.0060770053 published=0.0060770053 range=[0.0060044937, 0.006151004]"
+table2,table2|PA03|G2-G5|cliff_delta,cliff_delta,PASS,"ours=-0.67934783 published=-0.67934783 range=[-0.67934783, -0.67934783]"
+table2,table2|PA03|G2-G5|bh_q_pairwise_family,bh_q_pairwise_family,PASS,"ours=0.009667963 published=0.009667963 range=[0.0095529542, 0.0097856883]"
+table2,table2|PA04|G1-G3|median1,median1,PASS,ours=9.8800789 published=9.8800789 diff=0.00e+00
+table2,table2|PA04|G1-G3|median2,median2,PASS,ours=12.279593 published=12.279593 diff=0.00e+00
+table2,table2|PA04|G1-G3|median_difference,median_difference,PASS,ours=-2.3995144 published=-2.3995144 diff=0.00e+00
+table2,table2|PA04|G1-G3|dunn_z,dunn_z,PASS,"ours=-2.8435326 published=-2.8435326 range=[-2.8465523, -2.8404277]"
+table2,table2|PA04|G1-G3|p_unadjusted,p_unadjusted,PASS,"ours=0.0044616444 published=0.0044616444 range=[0.004419547, 0.004505309]"
+table2,table2|PA04|G1-G3|holm_p,holm_p,PASS,"ours=0.031231511 published=0.031231511 range=[0.030936829, 0.031537163]"
+table2,table2|PA04|G1-G3|cliff_delta,cliff_delta,PASS,"ours=-0.57275542 published=-0.57275542 range=[-0.57275542, -0.57275542]"
+table2,table2|PA04|G1-G3|bh_q_pairwise_family,bh_q_pairwise_family,PASS,"ours=0.033462333 published=0.033462333 range=[0.033146602, 0.033788012]"
+table2,table2|PA04|G1-G4|median1,median1,PASS,ours=9.8800789 published=9.8800789 diff=0.00e+00
+table2,table2|PA04|G1-G4|median2,median2,PASS,ours=22.305544 published=22.305544 diff=3.55e-15
+table2,table2|PA04|G1-G4|median_difference,median_difference,PASS,ours=-12.425465 published=-12.425465 diff=3.55e-15
+table2,table2|PA04|G1-G4|dunn_z,dunn_z,PASS,"ours=-4.4144765 published=-4.4144765 range=[-4.4167283, -4.4121187]"
+table2,table2|PA04|G1-G4|p_unadjusted,p_unadjusted,PASS,"ours=1.0125473e-05 published=1.0125473e-05 range=[1.0020604e-05, 1.0236398e-05]"
+table2,table2|PA04|G1-G4|holm_p,holm_p,PASS,"ours=9.1129259e-05 published=9.1129259e-05 range=[9.0185439e-05, 9.2127578e-05]"
+table2,table2|PA04|G1-G4|cliff_delta,cliff_delta,PASS,"ours=-0.74736842 published=-0.74736842 range=[-0.74736842, -0.74736842]"
+table2,table2|PA04|G1-G4|bh_q_pairwise_family,bh_q_pairwise_family,PASS,"ours=0.00040263538 published=0.00040263538 range=[0.00039847282, 0.00040708742]"
+table2,table2|PA04|G1-G5|median1,median1,PASS,ours=9.8800789 published=9.8800789 diff=0.00e+00
+table2,table2|PA04|G1-G5|median2,median2,PASS,ours=24.784227 published=24.784227 diff=0.00e+00
+table2,table2|PA04|G1-G5|median_difference,median_difference,PASS,ours=-14.904148 published=-14.904148 diff=0.00e+00
+table2,table2|PA04|G1-G5|dunn_z,dunn_z,PASS,"ours=-5.9467566 published=-5.9467566 range=[-5.9491202, -5.9441968]"
+table2,table2|PA04|G1-G5|p_unadjusted,p_unadjusted,PASS,"ours=2.7350759e-09 published=2.7350759e-09 range=[2.6958762e-09, 2.7781564e-09]"
+table2,table2|PA04|G1-G5|holm_p,holm_p,PASS,"ours=2.7350759e-08 published=2.7350759e-08 range=[2.6958762e-08, 2.7781564e-08]"
+table2,table2|PA04|G1-G5|cliff_delta,cliff_delta,PASS,"ours=-0.96796339 published=-0.96796339 range=[-0.96796339, -0.96796339]"
+table2,table2|PA04|G1-G5|bh_q_pairwise_family,bh_q_pairwise_family,PASS,"ours=9.2673666e-07 published=9.2673668e-07 range=[9.1332536e-07, 9.4113786e-07]"
+table2,table2|PA04|G2-G5|median1,median1,PASS,ours=12.383682 published=12.383682 diff=0.00e+00
+table2,table2|PA04|G2-G5|median2,median2,PASS,ours=24.784227 published=24.784227 diff=0.00e+00
+table2,table2|PA04|G2-G5|median_difference,median_difference,PASS,ours=-12.400544 published=-12.400544 diff=0.00e+00
+table2,table2|PA04|G2-G5|dunn_z,dunn_z,PASS,"ours=-3.723937 published=-3.723937 range=[-3.7295029, -3.718237]"
+table2,table2|PA04|G2-G5|p_unadjusted,p_unadjusted,PASS,"ours=0.00019613992 published=0.00019613992 range=[0.00019185788, 0.00020061801]"
+table2,table2|PA04|G2-G5|holm_p,holm_p,PASS,"ours=0.0015691193 published=0.0015691193 range=[0.001534863, 0.0016049441]"
+table2,table2|PA04|G2-G5|cliff_delta,cliff_delta,PASS,"ours=-0.875 published=-0.875 range=[-0.875, -0.875]"
+table2,table2|PA04|G2-G5|bh_q_pairwise_family,bh_q_pairwise_family,PASS,"ours=0.004271466 published=0.004271466 range=[0.0041782287, 0.0043363005]"
+table2,table2|PA04|G3-G5|median1,median1,PASS,ours=12.279593 published=12.279593 diff=0.00e+00
+table2,table2|PA04|G3-G5|median2,median2,PASS,ours=24.784227 published=24.784227 diff=0.00e+00
+table2,table2|PA04|G3-G5|median_difference,median_difference,PASS,ours=-12.504633 published=-12.504633 diff=0.00e+00
+table2,table2|PA04|G3-G5|dunn_z,dunn_z,PASS,"ours=-2.7959618 published=-2.7959618 range=[-2.8014407, -2.7904074]"
+table2,table2|PA04|G3-G5|p_unadjusted,p_unadjusted,PASS,"ours=0.0051745523 published=0.0051745523 range=[0.0050874994, 0.0052641764]"
+table2,table2|PA04|G3-G5|holm_p,holm_p,PASS,"ours=0.031231511 published=0.031231511 range=[0.03113007, 0.031585058]"
+table2,table2|PA04|G3-G5|cliff_delta,cliff_delta,PASS,"ours=-0.50383632 published=-0.50383632 range=[-0.50383632, -0.50383632]"
+table2,table2|PA04|G3-G5|bh_q_pairwise_family,bh_q_pairwise_family,PASS,"ours=0.036221866 published=0.036221866 range=[0.035833114, 0.036850188]"
+table2,table2|PA11|G1-G4|median1,median1,PASS,ours=29.338294 published=29.338294 diff=7.11e-15
+table2,table2|PA11|G1-G4|median2,median2,PASS,ours=22.409187 published=22.409187 diff=0.00e+00
+table2,table2|PA11|G1-G4|median_difference,median_difference,PASS,ours=6.929106 published=6.929106 diff=7.11e-15
+table2,table2|PA11|G1-G4|dunn_z,dunn_z,PASS,"ours=3.453009 published=3.453009 range=[3.4460376, 3.45968]"
+table2,table2|PA11|G1-G4|p_unadjusted,p_unadjusted,PASS,"ours=0.00055437057 published=0.00055437057 range=[0.00054081765, 0.00056887127]"
+table2,table2|PA11|G1-G4|holm_p,holm_p,PASS,"ours=0.0049893351 published=0.0049893351 range=[0.0048673588, 0.0051198414]"
+table2,table2|PA11|G1-G4|cliff_delta,cliff_delta,PASS,"ours=0.62526316 published=0.62526316 range=[0.62526316, 0.62526316]"
+table2,table2|PA11|G1-G4|bh_q_pairwise_family,bh_q_pairwise_family,PASS_TIE,"ours=0.0084161863 published=0.0084158637 range=[0.0083417885, 0.008486344]"
+table2,table2|PA11|G1-G5|median1,median1,PASS,ours=29.338294 published=29.338294 diff=7.11e-15
+table2,table2|PA11|G1-G5|median2,median2,PASS,ours=19.437654 published=19.437654 diff=0.00e+00
+table2,table2|PA11|G1-G5|median_difference,median_difference,PASS,ours=9.9006394 published=9.9006394 diff=7.11e-15
+table2,table2|PA11|G1-G5|dunn_z,dunn_z,PASS,"ours=4.0212304 published=4.0212304 range=[4.0113569, 4.0307058]"
+table2,table2|PA11|G1-G5|p_unadjusted,p_unadjusted,PASS,"ours=5.789494e-05 published=5.789494e-05 range=[5.5609622e-05, 6.0370759e-05]"
+table2,table2|PA11|G1-G5|holm_p,holm_p,PASS,"ours=0.0005789494 published=0.0005789494 range=[0.00055609622, 0.00060370759]"
+table2,table2|PA11|G1-G5|cliff_delta,cliff_delta,PASS,"ours=0.60183066 published=0.60183066 range=[0.60183066, 0.60183066]"
+table2,table2|PA11|G1-G5|bh_q_pairwise_family,bh_q_pairwise_family,PASS,"ours=0.0016210583 published=0.0016210583 range=[0.0015569893, 0.0016902951]"
+table2,table2|AA01|G1-G4|median1,median1,PASS,ours=2.2160781 published=2.2160781 diff=0.00e+00
+table2,table2|AA01|G1-G4|median2,median2,PASS,ours=3.1169281 published=3.1169281 diff=0.00e+00
+table2,table2|AA01|G1-G4|median_difference,median_difference,PASS,ours=-0.90085002 published=-0.90085002 diff=0.00e+00
+table2,table2|AA01|G1-G4|dunn_z,dunn_z,PASS,"ours=-2.797199 published=-2.797199 range=[-2.7994558, -2.7948752]"
+table2,table2|AA01|G1-G4|p_unadjusted,p_unadjusted,PASS,"ours=0.0051547769 published=0.0051547769 range=[0.0051188831, 0.0051919755]"
+table2,table2|AA01|G1-G4|holm_p,holm_p,PASS,"ours=0.046392992 published=0.046392992 range=[0.046069947, 0.046727779]"
+table2,table2|AA01|G1-G4|cliff_delta,cliff_delta,PASS,"ours=-0.52421053 published=-0.52421053 range=[-0.52421053, -0.52421053]"
+table2,table2|AA01|G1-G4|bh_q_pairwise_family,bh_q_pairwise_family,PASS,"ours=0.036221866 published=0.036221866 range=[0.035833114, 0.036850188]"
+table2,table2|AA01|G1-G5|median1,median1,PASS,ours=2.2160781 published=2.2160781 diff=0.00e+00
+table2,table2|AA01|G1-G5|median2,median2,PASS,ours=3.4480467 published=3.4480467 diff=8.88e-16
+table2,table2|AA01|G1-G5|median_difference,median_difference,PASS,ours=-1.2319686 published=-1.2319686 diff=8.88e-16
+table2,table2|AA01|G1-G5|dunn_z,dunn_z,PASS,"ours=-3.1767537 published=-3.1767537 range=[-3.1791613, -3.1742508]"
+table2,table2|AA01|G1-G5|p_unadjusted,p_unadjusted,PASS,"ours=0.0014893347 published=0.0014893347 range=[0.0014770188, 0.0015022381]"
+table2,table2|AA01|G1-G5|holm_p,holm_p,PASS,"ours=0.014893347 published=0.014893347 range=[0.014770188, 0.015022381]"
+table2,table2|AA01|G1-G5|cliff_delta,cliff_delta,PASS,"ours=-0.52860412 published=-0.52860412 range=[-0.52860412, -0.52860412]"
+table2,table2|AA01|G1-G5|bh_q_pairwise_family,bh_q_pairwise_family,PASS,"ours=0.015256599 published=0.015256599 range=[0.015130437, 0.015389286]"
+table2,table2|AA03|G1-G4|median1,median1,PASS,ours=1.3470323 published=1.3470323 diff=0.00e+00
+table2,table2|AA03|G1-G4|median2,median2,PASS,ours=2.201832 published=2.201832 diff=0.00e+00
+table2,table2|AA03|G1-G4|median_difference,median_difference,PASS,ours=-0.85479966 published=-0.85479966 diff=0.00e+00
+table2,table2|AA03|G1-G4|dunn_z,dunn_z,PASS,"ours=-3.4312077 published=-3.4312077 range=[-3.4334523, -3.4288603]"
+table2,table2|AA03|G1-G4|p_unadjusted,p_unadjusted,PASS,"ours=0.00060090028 published=0.00060090028 range=[0.00059594715, 0.00060612148]"
+table2,table2|AA03|G1-G4|holm_p,holm_p,PASS,"ours=0.0054081025 published=0.0054081025 range=[0.0053635243, 0.0054550933]"
+table2,table2|AA03|G1-G4|cliff_delta,cliff_delta,PASS,"ours=-0.60421053 published=-0.60421053 range=[-0.60421053, -0.60421053]"
+table2,table2|AA03|G1-G4|bh_q_pairwise_family,bh_q_pairwise_family,PASS,"ours=0.0084797238 published=0.0084797238 range=[0.0084108225, 0.008553685]"
+table2,table2|AA03|G1-G5|median1,median1,PASS,ours=1.3470323 published=1.3470323 diff=0.00e+00
+table2,table2|AA03|G1-G5|median2,median2,PASS,ours=2.057552 published=2.057552 diff=4.44e-16
+table2,table2|AA03|G1-G5|median_difference,median_difference,PASS,ours=-0.71051966 published=-0.71051966 diff=4.44e-16
+table2,table2|AA03|G1-G5|dunn_z,dunn_z,PASS,"ours=-3.5230509 published=-3.5230509 range=[-3.5254363, -3.5205281]"
+table2,table2|AA03|G1-G5|p_unadjusted,p_unadjusted,PASS,"ours=0.00042660944 published=0.00042660944 range=[0.00042278585, 0.00043068834]"
+table2,table2|AA03|G1-G5|holm_p,holm_p,PASS,"ours=0.0042660944 published=0.0042660944 range=[0.0042278585, 0.0043068834]"
+table2,table2|AA03|G1-G5|cliff_delta,cliff_delta,PASS,"ours=-0.60183066 published=-0.60183066 range=[-0.60183066, -0.60183066]"
+table2,table2|AA03|G1-G5|bh_q_pairwise_family,bh_q_pairwise_family,PASS,"ours=0.0077902594 published=0.0077902594 range=[0.0077204372, 0.0078647436]"
+table2,table2|AA04|G1-G4|median1,median1,PASS,ours=2.6513724 published=2.6513724 diff=0.00e+00
+table2,table2|AA04|G1-G4|median2,median2,PASS,ours=3.9826839 published=3.9826839 diff=0.00e+00
+table2,table2|AA04|G1-G4|median_difference,median_difference,PASS,ours=-1.3313115 published=-1.3313115 diff=0.00e+00
+table2,table2|AA04|G1-G4|dunn_z,dunn_z,PASS,"ours=-3.193249 published=-3.193249 range=[-3.1954854, -3.1908881]"
+table2,table2|AA04|G1-G4|p_unadjusted,p_unadjusted,PASS,"ours=0.0014068159 published=0.0014068159 range=[0.0013959587, 0.001418362]"
+table2,table2|AA04|G1-G4|holm_p,holm_p,PASS,"ours=0.014068159 published=0.014068159 range=[0.013959587, 0.01418362]"
+table2,table2|AA04|G1-G4|cliff_delta,cliff_delta,PASS,"ours=-0.56210526 published=-0.56210526 range=[-0.56210526, -0.56210526]"
+table2,table2|AA04|G1-G4|bh_q_pairwise_family,bh_q_pairwise_family,PASS,"ours=0.014771567 published=0.014771567 range=[0.014656592, 0.014891814]"
+table2,table2|AA04|G1-G5|median1,median1,PASS,ours=2.6513724 published=2.6513724 diff=0.00e+00
+table2,table2|AA04|G1-G5|median2,median2,PASS,ours=3.7529347 published=3.7529347 diff=0.00e+00
+table2,table2|AA04|G1-G5|median_difference,median_difference,PASS,ours=-1.1015623 published=-1.1015623 diff=0.00e+00
+table2,table2|AA04|G1-G5|dunn_z,dunn_z,PASS,"ours=-3.012143 published=-3.012143 range=[-3.014533, -3.0096355]"
+table2,table2|AA04|G1-G5|p_unadjusted,p_unadjusted,PASS,"ours=0.0025941037 published=0.0025941037 range=[0.0025737521, 0.0026156134]"
+table2,table2|AA04|G1-G5|holm_p,holm_p,PASS,"ours=0.023346933 published=0.023346933 range=[0.023163769, 0.023540521]"
+table2,table2|AA04|G1-G5|cliff_delta,cliff_delta,PASS,"ours=-0.49199085 published=-0.49199085 range=[-0.49199085, -0.49199085]"
+table2,table2|AA04|G1-G5|bh_q_pairwise_family,bh_q_pairwise_family,PASS,"ours=0.022698408 published=0.022698408 range=[0.022518988, 0.022886617]"
+table2,table2|AA05|G1-G4|median1,median1,PASS,ours=2.7420429 published=2.7420429 diff=0.00e+00
+table2,table2|AA05|G1-G4|median2,median2,PASS,ours=3.74647 published=3.74647 diff=0.00e+00
+table2,table2|AA05|G1-G4|median_difference,median_difference,PASS,ours=-1.0044271 published=-1.0044271 diff=0.00e+00
+table2,table2|AA05|G1-G4|dunn_z,dunn_z,PASS_TIE,"ours=-3.3425097 published=-3.3424996 range=[-3.3447347, -3.3401443]"
+table2,table2|AA05|G1-G4|p_unadjusted,p_unadjusted,PASS_TIE,"ours=0.00083024462 published=0.00083027462 range=[0.00082361322, 0.00083734865]"
+table2,table2|AA05|G1-G4|holm_p,holm_p,PASS_TIE,"ours=0.0074722016 published=0.0074724716 range=[0.0074125189, 0.0075361378]"
+table2,table2|AA05|G1-G4|cliff_delta,cliff_delta,PASS,"ours=-0.60421053 published=-0.60421053 range=[-0.60421053, -0.60421053]"
+table2,table2|AA05|G1-G4|bh_q_pairwise_family,bh_q_pairwise_family,PASS_TIE,"ours=0.010255963 published=0.010256334 range=[0.010173309, 0.010343719]"
+table2,table2|AA05|G1-G5|median1,median1,PASS,ours=2.7420429 published=2.7420429 diff=0.00e+00
+table2,table2|AA05|G1-G5|median2,median2,PASS,ours=4.2692 published=4.2692 diff=0.00e+00
+table2,table2|AA05|G1-G5|median_difference,median_difference,PASS,ours=-1.5271571 published=-1.5271571 diff=0.00e+00
+table2,table2|AA05|G1-G5|dunn_z,dunn_z,PASS_TIE,"ours=-3.9627166 published=-3.9627048 range=[-3.9650981, -3.9601688]"
+table2,table2|AA05|G1-G5|p_unadjusted,p_unadjusted,PASS_TIE,"ours=7.4101712e-05 published=7.4105404e-05 range=[7.3365769e-05, 7.4896804e-05]"
+table2,table2|AA05|G1-G5|holm_p,holm_p,PASS_TIE,"ours=0.00074101712 published=0.00074105404 range=[0.00073365769, 0.00074896804]"
+table2,table2|AA05|G1-G5|cliff_delta,cliff_delta,PASS,"ours=-0.6979405 published=-0.6979405 range=[-0.6979405, -0.6979405]"
+table2,table2|AA05|G1-G5|bh_q_pairwise_family,bh_q_pairwise_family,PASS_TIE,"ours=0.0019451699 published=0.0019452668 range=[0.0019257554, 0.0019656498]"
+table2,table2|AA05|G2-G5|median1,median1,PASS,ours=3.1565587 published=3.1565587 diff=0.00e+00
+table2,table2|AA05|G2-G5|median2,median2,PASS,ours=4.2692 published=4.2692 diff=0.00e+00
+table2,table2|AA05|G2-G5|median_difference,median_difference,PASS,ours=-1.1126413 published=-1.1126413 diff=0.00e+00
+table2,table2|AA05|G2-G5|dunn_z,dunn_z,PASS_TIE,"ours=-2.7522998 published=-2.7522915 range=[-2.7578857, -2.7466148]"
+table2,table2|AA05|G2-G5|p_unadjusted,p_unadjusted,PASS_TIE,"ours=0.0059178324 published=0.0059179816 range=[0.0058176534, 0.0060213805]"
+table2,table2|AA05|G2-G5|holm_p,holm_p,PASS_TIE,"ours=0.047342659 published=0.047343853 range=[0.046541227, 0.048171044]"
+table2,table2|AA05|G2-G5|cliff_delta,cliff_delta,PASS,"ours=-0.5 published=-0.5 range=[-0.5, -0.5]"
+table2,table2|AA05|G2-G5|bh_q_pairwise_family,bh_q_pairwise_family,PASS_TIE,"ours=0.039452216 published=0.039453211 range=[0.038787301, 0.040138503]"
+table2,table2|AA06|G1-G4|median1,median1,PASS,ours=0.95094008 published=0.95094008 diff=0.00e+00
+table2,table2|AA06|G1-G4|median2,median2,PASS,ours=1.4198469 published=1.4198469 diff=0.00e+00
+table2,table2|AA06|G1-G4|median_difference,median_difference,PASS,ours=-0.46890683 published=-0.46890683 diff=0.00e+00
+table2,table2|AA06|G1-G4|dunn_z,dunn_z,PASS_TIE,"ours=-3.4562435 published=-3.4562331 range=[-3.4584671, -3.4538643]"
+table2,table2|AA06|G1-G4|p_unadjusted,p_unadjusted,PASS_TIE,"ours=0.00054776033 published=0.00054778141 range=[0.00054325864, 0.00055261531]"
+table2,table2|AA06|G1-G4|holm_p,holm_p,PASS_TIE,"ours=0.0054776033 published=0.0054778141 range=[0.0054325864, 0.0055261531]"
+table2,table2|AA06|G1-G4|cliff_delta,cliff_delta,PASS,"ours=-0.60421053 published=-0.60421053 range=[-0.60421053, -0.60421053]"
+table2,table2|AA06|G1-G4|bh_q_pairwise_family,bh_q_pairwise_family,PASS_TIE,"ours=0.0084161863 published=0.0084158637 range=[0.0083417885, 0.008486344]"
+table2,table2|AA06|G1-G5|median1,median1,PASS,ours=0.95094008 published=0.95094008 diff=0.00e+00
+table2,table2|AA06|G1-G5|median2,median2,PASS,ours=1.3129282 published=1.3129282 diff=0.00e+00
+table2,table2|AA06|G1-G5|median_difference,median_difference,PASS,ours=-0.36198809 published=-0.36198809 diff=0.00e+00
+table2,table2|AA06|G1-G5|dunn_z,dunn_z,PASS_TIE,"ours=-3.4103356 published=-3.4103254 range=[-3.4127323, -3.4078265]"
+table2,table2|AA06|G1-G5|p_unadjusted,p_unadjusted,PASS_TIE,"ours=0.00064882976 published=0.00064885411 range=[0.00064315083, 0.00065482521]"
+table2,table2|AA06|G1-G5|holm_p,holm_p,PASS_TIE,"ours=0.0058394678 published=0.0058396869 range=[0.0057883575, 0.0058934269]"
+table2,table2|AA06|G1-G5|cliff_delta,cliff_delta,PASS,"ours=-0.55606407 published=-0.55606407 range=[-0.55606407, -0.55606407]"
+table2,table2|AA06|G1-G5|bh_q_pairwise_family,bh_q_pairwise_family,PASS_TIE,"ours=0.0087905967 published=0.0087909266 range=[0.0087136564, 0.0088714931]"
+table2,table2|AA07|G1-G4|median1,median1,PASS,ours=1.4473137 published=1.4473137 diff=0.00e+00
+table2,table2|AA07|G1-G4|median2,median2,PASS,ours=2.0407864 published=2.0407864 diff=0.00e+00
+table2,table2|AA07|G1-G4|median_difference,median_difference,PASS,ours=-0.59347278 published=-0.59347278 diff=0.00e+00
+table2,table2|AA07|G1-G4|dunn_z,dunn_z,PASS,"ours=-3.4290515 published=-3.4290515 range=[-3.4312961, -3.4266938]"
+table2,table2|AA07|G1-G4|p_unadjusted,p_unadjusted,PASS,"ours=0.00060569456 published=0.00060569456 range=[0.00060070463, 0.0006109775]"
+table2,table2|AA07|G1-G4|holm_p,holm_p,PASS,"ours=0.0060569456 published=0.0060569456 range=[0.0060070463, 0.006109775]"
+table2,table2|AA07|G1-G4|cliff_delta,cliff_delta,PASS,"ours=-0.57052632 published=-0.57052632 range=[-0.57052632, -0.57052632]"
+table2,table2|AA07|G1-G4|bh_q_pairwise_family,bh_q_pairwise_family,PASS,"ours=0.0084797238 published=0.0084797238 range=[0.0084108225, 0.008553685]"
+table2,table2|AA07|G1-G5|median1,median1,PASS,ours=1.4473137 published=1.4473137 diff=0.00e+00
+table2,table2|AA07|G1-G5|median2,median2,PASS,ours=2.0629629 published=2.0629629 diff=0.00e+00
+table2,table2|AA07|G1-G5|median_difference,median_difference,PASS,ours=-0.61564925 published=-0.61564925 diff=0.00e+00
+table2,table2|AA07|G1-G5|dunn_z,dunn_z,PASS,"ours=-3.2169545 published=-3.2169545 range=[-3.2193523, -3.2144505]"
+table2,table2|AA07|G1-G5|p_unadjusted,p_unadjusted,PASS,"ours=0.0012955915 published=0.0012955915 range=[0.0012848053, 0.0013069443]"
+table2,table2|AA07|G1-G5|holm_p,holm_p,PASS,"ours=0.011660324 published=0.011660324 range=[0.011563248, 0.011762498]"
+table2,table2|AA07|G1-G5|cliff_delta,cliff_delta,PASS,"ours=-0.59267735 published=-0.59267735 range=[-0.59267735, -0.59267735]"
+table2,table2|AA07|G1-G5|bh_q_pairwise_family,bh_q_pairwise_family,PASS,"ours=0.013952524 published=0.013952524 range=[0.013836831, 0.014074785]"
+table2,table2|AA08|G1-G5|median1,median1,PASS,ours=1.6805278 published=1.6805278 diff=0.00e+00
+table2,table2|AA08|G1-G5|median2,median2,PASS,ours=2.3643489 published=2.3643489 diff=0.00e+00
+table2,table2|AA08|G1-G5|median_difference,median_difference,PASS,ours=-0.68382106 published=-0.68382106 diff=0.00e+00
+table2,table2|AA08|G1-G5|dunn_z,dunn_z,PASS,"ours=-3.2478684 published=-3.2478684 range=[-3.2478684, -3.2477807]"
+table2,table2|AA08|G1-G5|p_unadjusted,p_unadjusted,PASS,"ours=0.0011627304 published=0.0011627304 range=[0.0011627304, 0.0011630888]"
+table2,table2|AA08|G1-G5|holm_p,holm_p,PASS,"ours=0.011627304 published=0.011627304 range=[0.011627304, 0.011630888]"
+table2,table2|AA08|G1-G5|cliff_delta,cliff_delta,PASS,"ours=-0.62471396 published=-0.62471396 range=[-0.62471396, -0.62471396]"
+table2,table2|AA08|G1-G5|bh_q_pairwise_family,bh_q_pairwise_family,PASS,"ours=0.012851231 published=0.012851231 range=[0.012851231, 0.012855633]"
+table2,table2|AA08|G2-G5|median1,median1,PASS,ours=1.6356051 published=1.6356051 diff=0.00e+00
+table2,table2|AA08|G2-G5|median2,median2,PASS,ours=2.3643489 published=2.3643489 diff=0.00e+00
+table2,table2|AA08|G2-G5|median_difference,median_difference,PASS,ours=-0.72874376 published=-0.72874376 diff=0.00e+00
+table2,table2|AA08|G2-G5|dunn_z,dunn_z,PASS,"ours=-3.1335352 published=-3.1335352 range=[-3.1368253, -3.1301417]"
+table2,table2|AA08|G2-G5|p_unadjusted,p_unadjusted,PASS,"ours=0.0017271422 published=0.0017271422 range=[0.0017078789, 0.0017472198]"
+table2,table2|AA08|G2-G5|holm_p,holm_p,PASS,"ours=0.01554428 published=0.01554428 range=[0.01537091, 0.015724978]"
+table2,table2|AA08|G2-G5|cliff_delta,cliff_delta,PASS,"ours=-0.58152174 published=-0.58152174 range=[-0.58152174, -0.58152174]"
+table2,table2|AA08|G2-G5|bh_q_pairwise_family,bh_q_pairwise_family,PASS,"ours=0.016869761 published=0.016869761 range=[0.016682143, 0.017065322]"
+table2,table2|AA09|G1-G4|median1,median1,PASS,ours=0.3877966 published=0.3877966 diff=0.00e+00
+table2,table2|AA09|G1-G4|median2,median2,PASS,ours=0.52612991 published=0.52612991 diff=0.00e+00
+table2,table2|AA09|G1-G4|median_difference,median_difference,PASS,ours=-0.13833331 published=-0.13833331 diff=0.00e+00
+table2,table2|AA09|G1-G4|dunn_z,dunn_z,PASS_TIE,"ours=-2.9910466 published=-2.9880751 range=[-2.9932938, -2.9850051]"
+table2,table2|AA09|G1-G4|p_unadjusted,p_unadjusted,PASS_TIE,"ours=0.0027802306 published=0.0028074053 range=[0.0027598396, 0.0028357358]"
+table2,table2|AA09|G1-G4|holm_p,holm_p,PASS_TIE,"ours=0.025022076 published=0.025266648 range=[0.024838556, 0.025521622]"
+table2,table2|AA09|G1-G4|cliff_delta,cliff_delta,PASS,"ours=-0.46526316 published=-0.46526316 range=[-0.46526316, -0.46526316]"
+table2,table2|AA09|G1-G4|bh_q_pairwise_family,bh_q_pairwise_family,PASS_TIE,"ours=0.023353937 published=0.023582205 range=[0.023185382, 0.023994357]"
+table2,table2|AA09|G1-G5|median1,median1,PASS,ours=0.3877966 published=0.3877966 diff=0.00e+00
+table2,table2|AA09|G1-G5|median2,median2,PASS,ours=0.50479522 published=0.50479522 diff=0.00e+00
+table2,table2|AA09|G1-G5|median_difference,median_difference,PASS,ours=-0.11699862 published=-0.11699862 diff=0.00e+00
+table2,table2|AA09|G1-G5|dunn_z,dunn_z,PASS_TIE,"ours=-3.0294356 published=-3.0265186 range=[-3.0318527, -3.0211302]"
+table2,table2|AA09|G1-G5|p_unadjusted,p_unadjusted,PASS_TIE,"ours=0.0024501116 published=0.0024738757 range=[0.0024305778, 0.0025183309]"
+table2,table2|AA09|G1-G5|holm_p,holm_p,PASS_TIE,"ours=0.024501116 published=0.024738757 range=[0.024305778, 0.025183309]"
+table2,table2|AA09|G1-G5|cliff_delta,cliff_delta,PASS,"ours=-0.51487414 published=-0.51487414 range=[-0.51487414, -0.51487414]"
+table2,table2|AA09|G1-G5|bh_q_pairwise_family,bh_q_pairwise_family,PASS_TIE,"ours=0.021894615 published=0.022106974 range=[0.021722675, 0.022507602]"
+table2,table2|AA10|G1-G3|median1,median1,PASS,ours=1.6959557 published=1.6959557 diff=0.00e+00
+table2,table2|AA10|G1-G3|median2,median2,PASS,ours=2.2451382 published=2.2451382 diff=0.00e+00
+table2,table2|AA10|G1-G3|median_difference,median_difference,PASS,ours=-0.5491825 published=-0.5491825 diff=0.00e+00
+table2,table2|AA10|G1-G3|dunn_z,dunn_z,PASS_TIE,"ours=-2.7722651 published=-2.7722735 range=[-2.7752936, -2.7691536]"
+table2,table2|AA10|G1-G3|p_unadjusted,p_unadjusted,PASS_TIE,"ours=0.0055667674 published=0.0055666251 range=[0.0055151895, 0.0056202137]"
+table2,table2|AA10|G1-G3|holm_p,holm_p,PASS_TIE,"ours=0.044534139 published=0.044533001 range=[0.044121516, 0.044961709]"
+table2,table2|AA10|G1-G3|cliff_delta,cliff_delta,PASS,"ours=-0.54179567 published=-0.54179567 range=[-0.54179567, -0.54179567]"
+table2,table2|AA10|G1-G3|bh_q_pairwise_family,bh_q_pairwise_family,PASS_TIE,"ours=0.03771036 published=0.037709396 range=[0.037361918, 0.038071444]"
+table2,table2|AA10|G1-G4|median1,median1,PASS,ours=1.6959557 published=1.6959557 diff=0.00e+00
+table2,table2|AA10|G1-G4|median2,median2,PASS,ours=2.4527344 published=2.4527344 diff=4.44e-16
+table2,table2|AA10|G1-G4|median_difference,median_difference,PASS,ours=-0.75677868 published=-0.75677868 diff=4.44e-16
+table2,table2|AA10|G1-G4|dunn_z,dunn_z,PASS_TIE,"ours=-3.3236633 published=-3.3236733 range=[-3.3259184, -3.3213284]"
+table2,table2|AA10|G1-G4|p_unadjusted,p_unadjusted,PASS_TIE,"ours=0.00088843395 published=0.00088840218 range=[0.00088127712, 0.00089590056]"
+table2,table2|AA10|G1-G4|holm_p,holm_p,PASS_TIE,"ours=0.0079959055 published=0.0079956196 range=[0.0079314941, 0.008063105]"
+table2,table2|AA10|G1-G4|cliff_delta,cliff_delta,PASS,"ours=-0.61263158 published=-0.61263158 range=[-0.61263158, -0.61263158]"
+table2,table2|AA10|G1-G4|bh_q_pairwise_family,bh_q_pairwise_family,PASS_TIE,"ours=0.010661207 published=0.010660826 range=[0.010575704, 0.010751191]"
+table2,table2|AA10|G1-G5|median1,median1,PASS,ours=1.6959557 published=1.6959557 diff=0.00e+00
+table2,table2|AA10|G1-G5|median2,median2,PASS,ours=2.5125825 published=2.5125825 diff=4.44e-16
+table2,table2|AA10|G1-G5|median_difference,median_difference,PASS,ours=-0.81662678 published=-0.81662678 diff=4.44e-16
+table2,table2|AA10|G1-G5|dunn_z,dunn_z,PASS_TIE,"ours=-3.4497629 published=-3.4497733 range=[-3.4521697, -3.4472527]"
+table2,table2|AA10|G1-G5|p_unadjusted,p_unadjusted,PASS_TIE,"ours=0.00056107909 published=0.00056105758 range=[0.00055609789, 0.00056631865]"
+table2,table2|AA10|G1-G5|holm_p,holm_p,PASS_TIE,"ours=0.0056107909 published=0.0056105758 range=[0.0055609789, 0.0056631865]"
+table2,table2|AA10|G1-G5|cliff_delta,cliff_delta,PASS,"ours=-0.597254 published=-0.597254 range=[-0.597254, -0.597254]"
+table2,table2|AA10|G1-G5|bh_q_pairwise_family,bh_q_pairwise_family,PASS_TIE,"ours=0.0084161863 published=0.0084158637 range=[0.0083417885, 0.008486344]"
+table2,table2|AA12|G1-G4|median1,median1,PASS,ours=1.3849445 published=1.3849445 diff=0.00e+00
+table2,table2|AA12|G1-G4|median2,median2,PASS,ours=1.8858131 published=1.8858131 diff=0.00e+00
+table2,table2|AA12|G1-G4|median_difference,median_difference,PASS,ours=-0.50086863 published=-0.50086863 diff=0.00e+00
+table2,table2|AA12|G1-G4|dunn_z,dunn_z,PASS,"ours=-3.0725913 published=-3.0725913 range=[-3.0748288, -3.0702341]"
+table2,table2|AA12|G1-G4|p_unadjusted,p_unadjusted,PASS,"ours=0.0021220888 published=0.0021220888 range=[0.0021062342, 0.0021389106]"
+table2,table2|AA12|G1-G4|holm_p,holm_p,PASS,"ours=0.019098799 published=0.019098799 range=[0.018956108, 0.019250195]"
+table2,table2|AA12|G1-G4|cliff_delta,cliff_delta,PASS,"ours=-0.51157895 published=-0.51157895 range=[-0.51157895, -0.51157895]"
+table2,table2|AA12|G1-G4|bh_q_pairwise_family,bh_q_pairwise_family,PASS,"ours=0.019806162 published=0.019806162 range=[0.019658186, 0.019961318]"
+table2,table2|AA12|G1-G5|median1,median1,PASS,ours=1.3849445 published=1.3849445 diff=0.00e+00
+table2,table2|AA12|G1-G5|median2,median2,PASS,ours=1.8317466 published=1.8317466 diff=0.00e+00
+table2,table2|AA12|G1-G5|median_difference,median_difference,PASS,ours=-0.44680207 published=-0.44680207 diff=0.00e+00
+table2,table2|AA12|G1-G5|dunn_z,dunn_z,PASS,"ours=-3.1647952 published=-3.1647952 range=[-3.1672028, -3.1623022]"
+table2,table2|AA12|G1-G5|p_unadjusted,p_unadjusted,PASS,"ours=0.0015519214 published=0.0015519214 range=[0.0015391292, 0.0015652705]"
+table2,table2|AA12|G1-G5|holm_p,holm_p,PASS,"ours=0.015519214 published=0.015519214 range=[0.015391292, 0.015652705]"
+table2,table2|AA12|G1-G5|cliff_delta,cliff_delta,PASS,"ours=-0.53775744 published=-0.53775744 range=[-0.53775744, -0.53775744]"
+table2,table2|AA12|G1-G5|bh_q_pairwise_family,bh_q_pairwise_family,PASS,"ours=0.015519214 published=0.015519214 range=[0.015391795, 0.015653725]"
+table2,table2|AA13|G1-G4|median1,median1,PASS,ours=0.73274917 published=0.73274917 diff=1.11e-16
+table2,table2|AA13|G1-G4|median2,median2,PASS,ours=1.2570702 published=1.2570702 diff=0.00e+00
+table2,table2|AA13|G1-G4|median_difference,median_difference,PASS,ours=-0.52432104 published=-0.52432104 diff=1.11e-16
+table2,table2|AA13|G1-G4|dunn_z,dunn_z,PASS,"ours=-4.6820269 published=-4.6820269 range=[-4.6842639, -4.6796354]"
+table2,table2|AA13|G1-G4|p_unadjusted,p_unadjusted,PASS,"ours=2.8405218e-06 published=2.8405218e-06 range=[2.8096778e-06, 2.873855e-06]"
+table2,table2|AA13|G1-G4|holm_p,holm_p,PASS,"ours=2.5564696e-05 published=2.5564696e-05 range=[2.52871e-05, 2.5864695e-05]"
+table2,table2|AA13|G1-G4|cliff_delta,cliff_delta,PASS,"ours=-0.73473684 published=-0.73473684 range=[-0.73473684, -0.73473684]"
+table2,table2|AA13|G1-G4|bh_q_pairwise_family,bh_q_pairwise_family,PASS,"ours=0.00013255768 published=0.00013255768 range=[0.0001311183, 0.00013411323]"
+table2,table2|AA13|G1-G5|median1,median1,PASS,ours=0.73274917 published=0.73274917 diff=1.11e-16
+table2,table2|AA13|G1-G5|median2,median2,PASS,ours=1.4284341 published=1.4284341 diff=0.00e+00
+table2,table2|AA13|G1-G5|median_difference,median_difference,PASS,ours=-0.6956849 published=-0.6956849 diff=1.11e-16
+table2,table2|AA13|G1-G5|dunn_z,dunn_z,PASS,"ours=-4.7448393 published=-4.7448393 range=[-4.7472279, -4.7422941]"
+table2,table2|AA13|G1-G5|p_unadjusted,p_unadjusted,PASS,"ours=2.0867193e-06 published=2.0867193e-06 range=[2.062235e-06, 2.1131156e-06]"
+table2,table2|AA13|G1-G5|holm_p,holm_p,PASS,"ours=2.0867193e-05 published=2.0867193e-05 range=[2.062235e-05, 2.1131156e-05]"
+table2,table2|AA13|G1-G5|cliff_delta,cliff_delta,PASS,"ours=-0.76201373 published=-0.76201373 range=[-0.76201373, -0.76201373]"
+table2,table2|AA13|G1-G5|bh_q_pairwise_family,bh_q_pairwise_family,PASS,"ours=0.00010955277 published=0.00010955277 range=[0.00010825971, 0.00011094636]"
+table2,table2|AA13|G2-G4|median1,median1,PASS,ours=0.92785444 published=0.92785444 diff=0.00e+00
+table2,table2|AA13|G2-G4|median2,median2,PASS,ours=1.2570702 published=1.2570702 diff=0.00e+00
+table2,table2|AA13|G2-G4|median_difference,median_difference,PASS,ours=-0.32921577 published=-0.32921577 diff=0.00e+00
+table2,table2|AA13|G2-G4|dunn_z,dunn_z,PASS,"ours=-3.290157 published=-3.290157 range=[-3.2956353, -3.2845701]"
+table2,table2|AA13|G2-G4|p_unadjusted,p_unadjusted,PASS,"ours=0.001001315 published=0.001001315 range=[0.0009819939, 0.0010213809]"
+table2,table2|AA13|G2-G4|holm_p,holm_p,PASS,"ours=0.0070092053 published=0.0070092053 range=[0.0068739573, 0.0071496665]"
+table2,table2|AA13|G2-G4|cliff_delta,cliff_delta,PASS,"ours=-0.695 published=-0.695 range=[-0.695, -0.695]"
+table2,table2|AA13|G2-G4|bh_q_pairwise_family,bh_q_pairwise_family,PASS,"ours=0.011366279 published=0.011366279 range=[0.011147742, 0.011594054]"
+table2,table2|AA13|G2-G5|median1,median1,PASS,ours=0.92785444 published=0.92785444 diff=0.00e+00
+table2,table2|AA13|G2-G5|median2,median2,PASS,ours=1.4284341 published=1.4284341 diff=0.00e+00
+table2,table2|AA13|G2-G5|median_difference,median_difference,PASS,ours=-0.50057963 published=-0.50057963 diff=0.00e+00
+table2,table2|AA13|G2-G5|dunn_z,dunn_z,PASS,"ours=-3.3769556 published=-3.3769556 range=[-3.3825461, -3.3712539]"
+table2,table2|AA13|G2-G5|p_unadjusted,p_unadjusted,PASS,"ours=0.00073292867 published=0.00073292867 range=[0.00071817221, 0.00074826872]"
+table2,table2|AA13|G2-G5|holm_p,holm_p,PASS,"ours=0.0058634294 published=0.0058634294 range=[0.0057453777, 0.0059861498]"
+table2,table2|AA13|G2-G5|cliff_delta,cliff_delta,PASS,"ours=-0.71195652 published=-0.71195652 range=[-0.71195652, -0.71195652]"
+table2,table2|AA13|G2-G5|bh_q_pairwise_family,bh_q_pairwise_family,PASS,"ours=0.0096196888 published=0.0096196888 range=[0.0094263586, 0.009701575]"
+table2,table2|AA14|G1-G4|median1,median1,PASS,ours=2.1900594 published=2.1900594 diff=0.00e+00
+table2,table2|AA14|G1-G4|median2,median2,PASS,ours=3.4868682 published=3.4868682 diff=0.00e+00
+table2,table2|AA14|G1-G4|median_difference,median_difference,PASS,ours=-1.2968088 published=-1.2968088 diff=0.00e+00
+table2,table2|AA14|G1-G4|dunn_z,dunn_z,PASS,"ours=-4.4056809 published=-4.4056809 range=[-4.4079195, -4.4032968]"
+table2,table2|AA14|G1-G4|p_unadjusted,p_unadjusted,PASS,"ours=1.0545212e-05 published=1.0545212e-05 range=[1.043683e-05, 1.0661813e-05]"
+table2,table2|AA14|G1-G4|holm_p,holm_p,PASS,"ours=0.00010545212 published=0.00010545212 range=[0.0001043683, 0.00010661813]"
+table2,table2|AA14|G1-G4|cliff_delta,cliff_delta,PASS,"ours=-0.68842105 published=-0.68842105 range=[-0.68842105, -0.68842105]"
+table2,table2|AA14|G1-G4|bh_q_pairwise_family,bh_q_pairwise_family,PASS,"ours=0.00040263538 published=0.00040263538 range=[0.00039847282, 0.00040708742]"
+table2,table2|AA14|G1-G5|median1,median1,PASS,ours=2.1900594 published=2.1900594 diff=0.00e+00
+table2,table2|AA14|G1-G5|median2,median2,PASS,ours=3.6454 published=3.6454 diff=0.00e+00
+table2,table2|AA14|G1-G5|median_difference,median_difference,PASS,ours=-1.4553406 published=-1.4553406 diff=0.00e+00
+table2,table2|AA14|G1-G5|dunn_z,dunn_z,PASS,"ours=-4.0390354 published=-4.0390354 range=[-4.0414283, -4.0365092]"
+table2,table2|AA14|G1-G5|p_unadjusted,p_unadjusted,PASS,"ours=5.3671468e-05 published=5.3671468e-05 range=[5.3126632e-05, 5.4252388e-05]"
+table2,table2|AA14|G1-G5|holm_p,holm_p,PASS,"ours=0.00048304321 published=0.00048304321 range=[0.00047813969, 0.00048827149]"
+table2,table2|AA14|G1-G5|cliff_delta,cliff_delta,PASS,"ours=-0.69336384 published=-0.69336384 range=[-0.69336384, -0.69336384]"
+table2,table2|AA14|G1-G5|bh_q_pairwise_family,bh_q_pairwise_family,PASS,"ours=0.001610144 published=0.001610144 range=[0.0015569893, 0.0016268999]"
+table2,table2|AA14|G2-G4|median1,median1,PASS,ours=2.7131348 published=2.7131348 diff=0.00e+00
+table2,table2|AA14|G2-G4|median2,median2,PASS,ours=3.4868682 published=3.4868682 diff=0.00e+00
+table2,table2|AA14|G2-G4|median_difference,median_difference,PASS,ours=-0.77373344 published=-0.77373344 diff=0.00e+00
+table2,table2|AA14|G2-G4|dunn_z,dunn_z,PASS,"ours=-3.0005338 published=-3.0005338 range=[-3.0060337, -2.9949889]"
+table2,table2|AA14|G2-G4|p_unadjusted,p_unadjusted,PASS,"ours=0.0026950684 published=0.0026950684 range=[0.0026467968, 0.002744548]"
+table2,table2|AA14|G2-G4|holm_p,holm_p,PASS,"ours=0.021560547 published=0.021560547 range=[0.021174375, 0.021956384]"
+table2,table2|AA14|G2-G4|cliff_delta,cliff_delta,PASS,"ours=-0.61 published=-0.61 range=[-0.61, -0.61]"
+table2,table2|AA14|G2-G4|bh_q_pairwise_family,bh_q_pairwise_family,PASS,"ours=0.023100586 published=0.023100586 range=[0.022687503, 0.023528856]"
+table2,table2|AA20|G1-G4|median1,median1,PASS,ours=17.342194 published=17.342194 diff=0.00e+00
+table2,table2|AA20|G1-G4|median2,median2,PASS,ours=24.93342 published=24.93342 diff=0.00e+00
+table2,table2|AA20|G1-G4|median_difference,median_difference,PASS,ours=-7.5912255 published=-7.5912255 diff=0.00e+00
+table2,table2|AA20|G1-G4|dunn_z,dunn_z,PASS,"ours=-3.5004523 published=-3.5004523 range=[-3.5004523, -3.5003577]"
+table2,table2|AA20|G1-G4|p_unadjusted,p_unadjusted,PASS,"ours=0.00046446942 published=0.00046446942 range=[0.00046446942, 0.00046463416]"
+table2,table2|AA20|G1-G4|holm_p,holm_p,PASS,"ours=0.0041802248 published=0.0041802248 range=[0.0041802248, 0.0041817075]"
+table2,table2|AA20|G1-G4|cliff_delta,cliff_delta,PASS,"ours=-0.63789474 published=-0.63789474 range=[-0.63789474, -0.63789474]"
+table2,table2|AA20|G1-G4|bh_q_pairwise_family,bh_q_pairwise_family,PASS,"ours=0.0081282149 published=0.0081282149 range=[0.0081278946, 0.0081310979]"
+table2,table2|AA20|G1-G5|median1,median1,PASS,ours=17.342194 published=17.342194 diff=0.00e+00
+table2,table2|AA20|G1-G5|median2,median2,PASS,ours=25.85409 published=25.85409 diff=0.00e+00
+table2,table2|AA20|G1-G5|median_difference,median_difference,PASS,ours=-8.5118963 published=-8.5118963 diff=0.00e+00
+table2,table2|AA20|G1-G5|dunn_z,dunn_z,PASS,"ours=-3.6778532 published=-3.6778532 range=[-3.6778532, -3.6777539]"
+table2,table2|AA20|G1-G5|p_unadjusted,p_unadjusted,PASS,"ours=0.00023520521 published=0.00023520521 range=[0.00023520521, 0.00023529679]"
+table2,table2|AA20|G1-G5|holm_p,holm_p,PASS,"ours=0.0023520521 published=0.0023520521 range=[0.0023520521, 0.0023529679]"
+table2,table2|AA20|G1-G5|cliff_delta,cliff_delta,PASS,"ours=-0.64302059 published=-0.64302059 range=[-0.64302059, -0.64302059]"
+table2,table2|AA20|G1-G5|bh_q_pairwise_family,bh_q_pairwise_family,PASS,"ours=0.0047041043 published=0.0047041043 range=[0.0047039008, 0.0047059357]"
+table2,table2|FA07|G1-G3|median1,median1,PASS,ours=0.043552191 published=0.043552191 diff=0.00e+00
+table2,table2|FA07|G1-G3|median2,median2,PASS,ours=0.10465 published=0.10465 diff=0.00e+00
+table2,table2|FA07|G1-G3|median_difference,median_difference,PASS,ours=-0.061097809 published=-0.061097809 diff=0.00e+00
+table2,table2|FA07|G1-G3|dunn_z,dunn_z,PASS,"ours=-2.8614507 published=-2.8614507 range=[-2.8644789, -2.8583368]"
+table2,table2|FA07|G1-G3|p_unadjusted,p_unadjusted,PASS,"ours=0.0042170706 published=0.0042170706 range=[0.0041769597, 0.0042586818]"
+table2,table2|FA07|G1-G3|holm_p,holm_p,PASS,"ours=0.025302423 published=0.025302423 range=[0.025061758, 0.025552091]"
+table2,table2|FA07|G1-G3|cliff_delta,cliff_delta,PASS,"ours=-0.60990712 published=-0.60990712 range=[-0.60990712, -0.60990712]"
+table2,table2|FA07|G1-G3|bh_q_pairwise_family,bh_q_pairwise_family,PASS,"ours=0.032203084 published=0.032203084 range=[0.031895917, 0.032519964]"
+table2,table2|FA07|G1-G4|median1,median1,PASS,ours=0.043552191 published=0.043552191 diff=0.00e+00
+table2,table2|FA07|G1-G4|median2,median2,PASS,ours=0.4095074 published=0.4095074 diff=5.55e-17
+table2,table2|FA07|G1-G4|median_difference,median_difference,PASS,ours=-0.36595521 published=-0.36595521 diff=0.00e+00
+table2,table2|FA07|G1-G4|dunn_z,dunn_z,PASS,"ours=-5.013213 published=-5.013213 range=[-5.0154631, -5.0108426]"
+table2,table2|FA07|G1-G4|p_unadjusted,p_unadjusted,PASS,"ours=5.3528589e-07 published=5.3528589e-07 range=[5.2905887e-07, 5.4192224e-07]"
+table2,table2|FA07|G1-G4|holm_p,holm_p,PASS,"ours=4.817573e-06 published=4.817573e-06 range=[4.7615298e-06, 4.8773001e-06]"
+table2,table2|FA07|G1-G4|cliff_delta,cliff_delta,PASS,"ours=-0.87368421 published=-0.87368421 range=[-0.87368421, -0.87368421]"
+table2,table2|FA07|G1-G4|bh_q_pairwise_family,bh_q_pairwise_family,PASS,"ours=3.7470012e-05 published=3.7470012e-05 range=[3.7034121e-05, 3.7934557e-05]"
+table2,table2|FA07|G1-G5|median1,median1,PASS,ours=0.043552191 published=0.043552191 diff=0.00e+00
+table2,table2|FA07|G1-G5|median2,median2,PASS,ours=0.4825619 published=0.4825619 diff=5.55e-17
+table2,table2|FA07|G1-G5|median_difference,median_difference,PASS,ours=-0.43900971 published=-0.43900971 diff=1.11e-16
+table2,table2|FA07|G1-G5|dunn_z,dunn_z,PASS,"ours=-5.6475762 published=-5.6475762 range=[-5.6499764, -5.6450067]"
+table2,table2|FA07|G1-G5|p_unadjusted,p_unadjusted,PASS,"ours=1.6272568e-08 published=1.6272568e-08 range=[1.6046985e-08, 1.6517485e-08]"
+table2,table2|FA07|G1-G5|holm_p,holm_p,PASS,"ours=1.6272568e-07 published=1.6272568e-07 range=[1.6046985e-07, 1.6517485e-07]"
+table2,table2|FA07|G1-G5|cliff_delta,cliff_delta,PASS,"ours=-0.89016018 published=-0.89016018 range=[-0.89016018, -0.89016018]"
+table2,table2|FA07|G1-G5|bh_q_pairwise_family,bh_q_pairwise_family,PASS,"ours=2.2781595e-06 published=2.2781595e-06 range=[2.2467994e-06, 2.3126756e-06]"
+table2,table2|FA07|G2-G4|median1,median1,PASS,ours=0.10353824 published=0.10353824 diff=0.00e+00
+table2,table2|FA07|G2-G4|median2,median2,PASS,ours=0.4095074 published=0.4095074 diff=5.55e-17
+table2,table2|FA07|G2-G4|median_difference,median_difference,PASS,ours=-0.30596916 published=-0.30596916 diff=5.55e-17
+table2,table2|FA07|G2-G4|dunn_z,dunn_z,PASS,"ours=-2.9324347 published=-2.9324347 range=[-2.937935, -2.9268641]"
+table2,table2|FA07|G2-G4|p_unadjusted,p_unadjusted,PASS,"ours=0.0033631567 published=0.0033631567 range=[0.0033040634, 0.003423985]"
+table2,table2|FA07|G2-G4|holm_p,holm_p,PASS,"ours=0.023542097 published=0.023542097 range=[0.023128444, 0.023967895]"
+table2,table2|FA07|G2-G4|cliff_delta,cliff_delta,PASS,"ours=-0.625 published=-0.625 range=[-0.625, -0.625]"
+table2,table2|FA07|G2-G4|bh_q_pairwise_family,bh_q_pairwise_family,PASS,"ours=0.027163958 published=0.027163958 range=[0.026687424, 0.027656044]"
+table2,table2|FA07|G2-G5|median1,median1,PASS,ours=0.10353824 published=0.10353824 diff=0.00e+00
+table2,table2|FA07|G2-G5|median2,median2,PASS,ours=0.4825619 published=0.4825619 diff=5.55e-17
+table2,table2|FA07|G2-G5|median_difference,median_difference,PASS,ours=-0.37902367 published=-0.37902367 diff=5.55e-17
+table2,table2|FA07|G2-G5|dunn_z,dunn_z,PASS,"ours=-3.5752024 published=-3.5752024 range=[-3.5807594, -3.5694952]"
+table2,table2|FA07|G2-G5|p_unadjusted,p_unadjusted,PASS,"ours=0.00034995712 published=0.00034995712 range=[0.00034259704, 0.00035766976]"
+table2,table2|FA07|G2-G5|holm_p,holm_p,PASS,"ours=0.0027996569 published=0.0027996569 range=[0.0027407763, 0.0028613581]"
+table2,table2|FA07|G2-G5|cliff_delta,cliff_delta,PASS,"ours=-0.72282609 published=-0.72282609 range=[-0.72282609, -0.72282609]"
+table2,table2|FA07|G2-G5|bh_q_pairwise_family,bh_q_pairwise_family,PASS,"ours=0.0066809995 published=0.0066809995 range=[0.00654022, 0.0068279618]"
+table2,table2|FA08|G1-G3|median1,median1,PASS,ours=0.043552191 published=0.043552191 diff=0.00e+00
+table2,table2|FA08|G1-G3|median2,median2,PASS,ours=0.10465 published=0.10465 diff=0.00e+00
+table2,table2|FA08|G1-G3|median_difference,median_difference,PASS,ours=-0.061097809 published=-0.061097809 diff=0.00e+00
+table2,table2|FA08|G1-G3|dunn_z,dunn_z,PASS,"ours=-2.7319878 published=-2.7319878 range=[-2.7350164, -2.7288773]"
+table2,table2|FA08|G1-G3|p_unadjusted,p_unadjusted,PASS,"ours=0.0062953476 published=0.0062953476 range=[0.0062377176, 0.0063550345]"
+table2,table2|FA08|G1-G3|holm_p,holm_p,PASS,"ours=0.037772086 published=0.037772086 range=[0.037426306, 0.038130207]"
+table2,table2|FA08|G1-G3|cliff_delta,cliff_delta,PASS,"ours=-0.58513932 published=-0.58513932 range=[-0.58513932, -0.58513932]"
+table2,table2|FA08|G1-G3|bh_q_pairwise_family,bh_q_pairwise_family,PASS,"ours=0.041313219 published=0.041313219 range=[0.040936043, 0.041703878]"
+table2,table2|FA08|G1-G4|median1,median1,PASS,ours=0.043552191 published=0.043552191 diff=0.00e+00
+table2,table2|FA08|G1-G4|median2,median2,PASS,ours=0.50412 published=0.50412 diff=0.00e+00
+table2,table2|FA08|G1-G4|median_difference,median_difference,PASS,ours=-0.46056781 published=-0.46056781 diff=0.00e+00
+table2,table2|FA08|G1-G4|dunn_z,dunn_z,PASS,"ours=-4.9495509 published=-4.9495509 range=[-4.9518011, -4.9471818]"
+table2,table2|FA08|G1-G4|p_unadjusted,p_unadjusted,PASS,"ours=7.4384935e-07 published=7.4384935e-07 range=[7.3529723e-07, 7.5295636e-07]"
+table2,table2|FA08|G1-G4|holm_p,holm_p,PASS,"ours=6.6946442e-06 published=6.6946442e-06 range=[6.6176751e-06, 6.7766072e-06]"
+table2,table2|FA08|G1-G4|cliff_delta,cliff_delta,PASS,"ours=-0.83157895 published=-0.83157895 range=[-0.83157895, -0.83157895]"
+table2,table2|FA08|G1-G4|bh_q_pairwise_family,bh_q_pairwise_family,PASS,"ours=4.4630961e-05 published=4.4630961e-05 range=[4.4114465e-05, 4.5180825e-05]"
+table2,table2|FA08|G1-G5|median1,median1,PASS,ours=0.043552191 published=0.043552191 diff=0.00e+00
+table2,table2|FA08|G1-G5|median2,median2,PASS,ours=0.64436 published=0.64436 diff=1.11e-16
+table2,table2|FA08|G1-G5|median_difference,median_difference,PASS,ours=-0.60080781 published=-0.60080781 diff=1.11e-16
+table2,table2|FA08|G1-G5|dunn_z,dunn_z,PASS,"ours=-5.5684468 published=-5.5684468 range=[-5.5708472, -5.5658794]"
+table2,table2|FA08|G1-G5|p_unadjusted,p_unadjusted,PASS,"ours=2.5702005e-08 published=2.5702005e-08 range=[2.5350353e-08, 2.6083363e-08]"
+table2,table2|FA08|G1-G5|holm_p,holm_p,PASS,"ours=2.5702005e-07 published=2.5702005e-07 range=[2.5350353e-07, 2.6083363e-07]"
+table2,table2|FA08|G1-G5|cliff_delta,cliff_delta,PASS,"ours=-0.89016018 published=-0.89016018 range=[-0.89016018, -0.89016018]"
+table2,table2|FA08|G1-G5|bh_q_pairwise_family,bh_q_pairwise_family,PASS,"ours=2.6987106e-06 published=2.6987106e-06 range=[2.6620425e-06, 2.7379663e-06]"
+table2,table2|FA08|G2-G4|median1,median1,PASS,ours=0.10353824 published=0.10353824 diff=0.00e+00
+table2,table2|FA08|G2-G4|median2,median2,PASS,ours=0.50412 published=0.50412 diff=0.00e+00
+table2,table2|FA08|G2-G4|median_difference,median_difference,PASS,ours=-0.40058176 published=-0.40058176 diff=0.00e+00
+table2,table2|FA08|G2-G4|dunn_z,dunn_z,PASS,"ours=-3.0904354 published=-3.0904354 range=[-3.0959348, -3.084862]"
+table2,table2|FA08|G2-G4|p_unadjusted,p_unadjusted,PASS,"ours=0.0019986326 published=0.0019986326 range=[0.0019619353, 0.0020364664]"
+table2,table2|FA08|G2-G4|holm_p,holm_p,PASS,"ours=0.013990428 published=0.013990428 range=[0.013733547, 0.014255265]"
+table2,table2|FA08|G2-G4|cliff_delta,cliff_delta,PASS,"ours=-0.64 published=-0.64 range=[-0.64, -0.64]"
+table2,table2|FA08|G2-G4|bh_q_pairwise_family,bh_q_pairwise_family,PASS,"ours=0.019077857 published=0.019077857 range=[0.018727564, 0.019440207]"
+table2,table2|FA08|G2-G5|median1,median1,PASS,ours=0.10353824 published=0.10353824 diff=0.00e+00
+table2,table2|FA08|G2-G5|median2,median2,PASS,ours=0.64436 published=0.64436 diff=1.11e-16
+table2,table2|FA08|G2-G5|median_difference,median_difference,PASS,ours=-0.54082176 published=-0.54082176 diff=1.11e-16
+table2,table2|FA08|G2-G5|dunn_z,dunn_z,PASS,"ours=-3.7147519 published=-3.7147519 range=[-3.7203069, -3.709041]"
+table2,table2|FA08|G2-G5|p_unadjusted,p_unadjusted,PASS,"ours=0.00020340314 published=0.00020340314 range=[0.00019898086, 0.00020804574]"
+table2,table2|FA08|G2-G5|holm_p,holm_p,PASS,"ours=0.0016272252 published=0.0016272252 range=[0.0015918469, 0.0016643659]"
+table2,table2|FA08|G2-G5|cliff_delta,cliff_delta,PASS,"ours=-0.80434783 published=-0.80434783 range=[-0.80434783, -0.80434783]"
+table2,table2|FA08|G2-G5|bh_q_pairwise_family,bh_q_pairwise_family,PASS,"ours=0.004271466 published=0.004271466 range=[0.0041782287, 0.0043680006]"
+table2,table2|FA12|G1-G3|median1,median1,PASS,ours=0.12443483 published=0.12443483 diff=0.00e+00
+table2,table2|FA12|G1-G3|median2,median2,PASS,ours=0.3774192 published=0.3774192 diff=0.00e+00
+table2,table2|FA12|G1-G3|median_difference,median_difference,PASS,ours=-0.25298437 published=-0.25298437 diff=0.00e+00
+table2,table2|FA12|G1-G3|dunn_z,dunn_z,PASS,"ours=-2.9113179 published=-2.9113179 range=[-2.9143372, -2.9082026]"
+table2,table2|FA12|G1-G3|p_unadjusted,p_unadjusted,PASS,"ours=0.003599076 published=0.003599076 range=[0.0035644464, 0.0036351274]"
+table2,table2|FA12|G1-G3|holm_p,holm_p,PASS,"ours=0.021594456 published=0.021594456 range=[0.021386678, 0.021810764]"
+table2,table2|FA12|G1-G3|cliff_delta,cliff_delta,PASS,"ours=-0.58513932 published=-0.58513932 range=[-0.58513932, -0.58513932]"
+table2,table2|FA12|G1-G3|bh_q_pairwise_family,bh_q_pairwise_family,PASS,"ours=0.028520979 published=0.028520979 range=[0.028244974, 0.028805062]"
+table2,table2|FA12|G1-G4|median1,median1,PASS,ours=0.12443483 published=0.12443483 diff=0.00e+00
+table2,table2|FA12|G1-G4|median2,median2,PASS,ours=1.149654 published=1.149654 diff=4.44e-16
+table2,table2|FA12|G1-G4|median_difference,median_difference,PASS,ours=-1.0252192 published=-1.0252192 diff=4.44e-16
+table2,table2|FA12|G1-G4|dunn_z,dunn_z,PASS,"ours=-5.1643807 published=-5.1643807 range=[-5.1666303, -5.1619762]"
+table2,table2|FA12|G1-G4|p_unadjusted,p_unadjusted,PASS,"ours=2.4123626e-07 published=2.4123626e-07 range=[2.38352e-07, 2.4435638e-07]"
+table2,table2|FA12|G1-G4|holm_p,holm_p,PASS,"ours=2.1711263e-06 published=2.1711263e-06 range=[2.145168e-06, 2.1992074e-06]"
+table2,table2|FA12|G1-G4|cliff_delta,cliff_delta,PASS,"ours=-0.90736842 published=-0.90736842 range=[-0.90736842, -0.90736842]"
+table2,table2|FA12|G1-G4|bh_q_pairwise_family,bh_q_pairwise_family,PASS,"ours=2.0263846e-05 published=2.0263846e-05 range=[2.0021568e-05, 2.0525936e-05]"
+table2,table2|FA12|G1-G5|median1,median1,PASS,ours=0.12443483 published=0.12443483 diff=0.00e+00
+table2,table2|FA12|G1-G5|median2,median2,PASS,ours=1.310112 published=1.310112 diff=0.00e+00
+table2,table2|FA12|G1-G5|median_difference,median_difference,PASS,ours=-1.1856772 published=-1.1856772 diff=0.00e+00
+table2,table2|FA12|G1-G5|dunn_z,dunn_z,PASS,"ours=-5.8679173 published=-5.8679173 range=[-5.8703169, -5.8653418]"
+table2,table2|FA12|G1-G5|p_unadjusted,p_unadjusted,PASS,"ours=4.4130317e-09 published=4.4130318e-09 range=[4.3496304e-09, 4.4820843e-09]"
+table2,table2|FA12|G1-G5|holm_p,holm_p,PASS,"ours=4.4130317e-08 published=4.4130318e-08 range=[4.3496304e-08, 4.4820843e-08]"
+table2,table2|FA12|G1-G5|cliff_delta,cliff_delta,PASS,"ours=-0.95423341 published=-0.95423341 range=[-0.95423341, -0.95423341]"
+table2,table2|FA12|G1-G5|bh_q_pairwise_family,bh_q_pairwise_family,PASS,"ours=9.2673666e-07 published=9.2673668e-07 range=[9.1332536e-07, 9.4113786e-07]"
+table2,table2|FA12|G2-G4|median1,median1,PASS,ours=0.23518861 published=0.23518861 diff=0.00e+00
+table2,table2|FA12|G2-G4|median2,median2,PASS,ours=1.149654 published=1.149654 diff=4.44e-16
+table2,table2|FA12|G2-G4|median_difference,median_difference,PASS,ours=-0.91446539 published=-0.91446539 diff=4.44e-16
+table2,table2|FA12|G2-G4|dunn_z,dunn_z,PASS,"ours=-3.0605579 published=-3.0605579 range=[-3.0660483, -3.0549575]"
+table2,table2|FA12|G2-G4|p_unadjusted,p_unadjusted,PASS,"ours=0.0022092501 published=0.0022092501 range=[0.0021690831, 0.002250924]"
+table2,table2|FA12|G2-G4|holm_p,holm_p,PASS,"ours=0.015464751 published=0.015464751 range=[0.015183582, 0.015756468]"
+table2,table2|FA12|G2-G4|cliff_delta,cliff_delta,PASS,"ours=-0.61 published=-0.61 range=[-0.61, -0.61]"
+table2,table2|FA12|G2-G4|bh_q_pairwise_family,bh_q_pairwise_family,PASS,"ours=0.020171414 published=0.020171414 range=[0.019807109, 0.020550658]"
+table2,table2|FA12|G2-G5|median1,median1,PASS,ours=0.23518861 published=0.23518861 diff=0.00e+00
+table2,table2|FA12|G2-G5|median2,median2,PASS,ours=1.310112 published=1.310112 diff=0.00e+00
+table2,table2|FA12|G2-G5|median_difference,median_difference,PASS,ours=-1.0749234 published=-1.0749234 diff=0.00e+00
+table2,table2|FA12|G2-G5|dunn_z,dunn_z,PASS,"ours=-3.7697086 published=-3.7697086 range=[-3.7752853, -3.7639962]"
+table2,table2|FA12|G2-G5|p_unadjusted,p_unadjusted,PASS,"ours=0.00016343829 published=0.00016343829 range=[0.00015982462, 0.00016721946]"
+table2,table2|FA12|G2-G5|holm_p,holm_p,PASS,"ours=0.0013075063 published=0.0013075063 range=[0.0012785969, 0.0013377556]"
+table2,table2|FA12|G2-G5|cliff_delta,cliff_delta,PASS,"ours=-0.77717391 published=-0.77717391 range=[-0.77717391, -0.77717391]"
+table2,table2|FA12|G2-G5|bh_q_pairwise_family,bh_q_pairwise_family,PASS,"ours=0.0038135601 published=0.0038135601 range=[0.003782734, 0.0039010821]"
+table2,table2|FA12|G3-G5|median1,median1,PASS,ours=0.3774192 published=0.3774192 diff=0.00e+00
+table2,table2|FA12|G3-G5|median2,median2,PASS,ours=1.310112 published=1.310112 diff=0.00e+00
+table2,table2|FA12|G3-G5|median_difference,median_difference,PASS,ours=-0.9326928 published=-0.9326928 diff=0.00e+00
+table2,table2|FA12|G3-G5|dunn_z,dunn_z,PASS,"ours=-2.6487928 published=-2.6487928 range=[-2.6542575, -2.6432564]"
+table2,table2|FA12|G3-G5|p_unadjusted,p_unadjusted,PASS,"ours=0.0080779851 published=0.0080779851 range=[0.0079483136, 0.0082112831]"
+table2,table2|FA12|G3-G5|holm_p,holm_p,PASS,"ours=0.040389926 published=0.040389926 range=[0.039741568, 0.041056416]"
+table2,table2|FA12|G3-G5|cliff_delta,cliff_delta,PASS,"ours=-0.49360614 published=-0.49360614 range=[-0.49360614, -0.49360614]"
+table2,table2|FA12|G3-G5|bh_q_pairwise_family,bh_q_pairwise_family,PASS,"ours=0.050638116 published=0.050638116 range=[0.049825688, 0.051479744]"
+table2,table2|V12|G1-G5|median1,median1,PASS,ours=14.163314 published=14.163314 diff=0.00e+00
+table2,table2|V12|G1-G5|median2,median2,PASS,ours=22.218336 published=22.218336 diff=0.00e+00
+table2,table2|V12|G1-G5|median_difference,median_difference,PASS,ours=-8.0550215 published=-8.0550215 diff=0.00e+00
+table2,table2|V12|G1-G5|dunn_z,dunn_z,PASS_TIE,"ours=-2.8175585 published=-2.81755 range=[-2.8228425, -2.8097053]"
+table2,table2|V12|G1-G5|p_unadjusted,p_unadjusted,PASS_TIE,"ours=0.0048390302 published=0.0048391576 range=[0.0047599956, 0.0049586887]"
+table2,table2|V12|G1-G5|holm_p,holm_p,PASS_TIE,"ours=0.048390302 published=0.048391576 range=[0.047599956, 0.049586887]"
+table2,table2|V12|G1-G5|cliff_delta,cliff_delta,PASS,"ours=-0.51029748 published=-0.51029748 range=[-0.51029748, -0.51029748]"
+table2,table2|V12|G1-G5|bh_q_pairwise_family,bh_q_pairwise_family,PASS_TIE,"ours=0.035041253 published=0.035042176 range=[0.03473701, 0.03563153]"
+table2,table2|M06|G1-G5|median1,median1,PASS,ours=0.091049876 published=0.091049876 diff=0.00e+00
+table2,table2|M06|G1-G5|median2,median2,PASS,ours=0.1197798 published=0.1197798 diff=0.00e+00
+table2,table2|M06|G1-G5|median_difference,median_difference,PASS,ours=-0.028729922 published=-0.028729922 diff=0.00e+00
+table2,table2|M06|G1-G5|dunn_z,dunn_z,PASS_TIE,"ours=-3.2958124 published=-3.2957135 range=[-3.2983584, -3.2931085]"
+table2,table2|M06|G1-G5|p_unadjusted,p_unadjusted,PASS_TIE,"ours=0.00098137532 published=0.00098172084 range=[0.00097251929, 0.00099086232]"
+table2,table2|M06|G1-G5|holm_p,holm_p,PASS_TIE,"ours=0.0098137532 published=0.0098172084 range=[0.0097251929, 0.0099086232]"
+table2,table2|M06|G1-G5|cliff_delta,cliff_delta,PASS,"ours=-0.57437071 published=-0.57437071 range=[-0.57437071, -0.57437071]"
+table2,table2|M06|G1-G5|bh_q_pairwise_family,bh_q_pairwise_family,PASS,"ours=0.011366279 published=0.011366279 range=[0.011147742, 0.01150577]"
+table2,table2|M06|G2-G5|median1,median1,PASS,ours=0.091113949 published=0.091113949 diff=1.39e-17
+table2,table2|M06|G2-G5|median2,median2,PASS,ours=0.1197798 published=0.1197798 diff=0.00e+00
+table2,table2|M06|G2-G5|median_difference,median_difference,PASS,ours=-0.028665849 published=-0.028665849 diff=1.39e-17
+table2,table2|M06|G2-G5|dunn_z,dunn_z,PASS_TIE,"ours=-2.9576567 published=-2.957568 range=[-2.9632857, -2.9520987]"
+table2,table2|M06|G2-G5|p_unadjusted,p_unadjusted,PASS_TIE,"ours=0.003099871 published=0.0031007635 range=[0.0030437392, 0.0031562198]"
+table2,table2|M06|G2-G5|holm_p,holm_p,PASS_TIE,"ours=0.027898839 published=0.027906872 range=[0.027393653, 0.028405978]"
+table2,table2|M06|G2-G5|cliff_delta,cliff_delta,PASS,"ours=-0.59782609 published=-0.59782609 range=[-0.59782609, -0.59782609]"
+table2,table2|M06|G2-G5|bh_q_pairwise_family,bh_q_pairwise_family,PASS_TIE,"ours=0.025528349 published=0.0255357 range=[0.025061019, 0.025989416]"
+table2,table2|M12|G1-G4|median1,median1,PASS,ours=5.1204116 published=5.1204116 diff=0.00e+00
+table2,table2|M12|G1-G4|median2,median2,PASS,ours=6.6899185 published=6.6899185 diff=0.00e+00
+table2,table2|M12|G1-G4|median_difference,median_difference,PASS,ours=-1.5695069 published=-1.5695069 diff=0.00e+00
+table2,table2|M12|G1-G4|dunn_z,dunn_z,PASS,"ours=-2.8196119 published=-2.8196119 range=[-2.8218686, -2.8172622]"
+table2,table2|M12|G1-G4|p_unadjusted,p_unadjusted,PASS,"ours=0.0048081762 published=0.0048081762 range=[0.0047744739, 0.004843496]"
+table2,table2|M12|G1-G4|holm_p,holm_p,PASS,"ours=0.03846541 published=0.03846541 range=[0.038195791, 0.038747968]"
+table2,table2|M12|G1-G4|cliff_delta,cliff_delta,PASS,"ours=-0.48210526 published=-0.48210526 range=[-0.48210526, -0.48210526]"
+table2,table2|M12|G1-G4|bh_q_pairwise_family,bh_q_pairwise_family,PASS_TIE,"ours=0.035041253 published=0.035042176 range=[0.03473701, 0.035582665]"
+table2,table2|M12|G1-G5|median1,median1,PASS,ours=5.1204116 published=5.1204116 diff=0.00e+00
+table2,table2|M12|G1-G5|median2,median2,PASS,ours=7.9332158 published=7.9332158 diff=0.00e+00
+table2,table2|M12|G1-G5|median_difference,median_difference,PASS,ours=-2.8128042 published=-2.8128042 diff=0.00e+00
+table2,table2|M12|G1-G5|dunn_z,dunn_z,PASS,"ours=-4.0644789 published=-4.0644789 range=[-4.0668717, -4.0619643]"
+table2,table2|M12|G1-G5|p_unadjusted,p_unadjusted,PASS,"ours=4.8139887e-05 published=4.8139887e-05 range=[4.7648466e-05, 4.8661522e-05]"
+table2,table2|M12|G1-G5|holm_p,holm_p,PASS,"ours=0.00048139887 published=0.00048139887 range=[0.00047648466, 0.00048661522]"
+table2,table2|M12|G1-G5|cliff_delta,cliff_delta,PASS,"ours=-0.69336384 published=-0.69336384 range=[-0.69336384, -0.69336384]"
+table2,table2|M12|G1-G5|bh_q_pairwise_family,bh_q_pairwise_family,PASS,"ours=0.0015552887 published=0.0015552887 range=[0.0015392508, 0.0015722236]"
+table2,table2|M12|G2-G5|median1,median1,PASS,ours=5.6504268 published=5.6504268 diff=0.00e+00
+table2,table2|M12|G2-G5|median2,median2,PASS,ours=7.9332158 published=7.9332158 diff=0.00e+00
+table2,table2|M12|G2-G5|median_difference,median_difference,PASS,ours=-2.282789 published=-2.282789 diff=0.00e+00
+table2,table2|M12|G2-G5|dunn_z,dunn_z,PASS,"ours=-3.4765106 published=-3.4765106 range=[-3.4820273, -3.4708165]"
+table2,table2|M12|G2-G5|p_unadjusted,p_unadjusted,PASS,"ours=0.00050798415 published=0.00050798415 range=[0.00049763291, 0.00051887839]"
+table2,table2|M12|G2-G5|holm_p,holm_p,PASS,"ours=0.0045718574 published=0.0045718574 range=[0.0044786962, 0.0046699056]"
+table2,table2|M12|G2-G5|cliff_delta,cliff_delta,PASS,"ours=-0.59782609 published=-0.59782609 range=[-0.59782609, -0.59782609]"
+table2,table2|M12|G2-G5|bh_q_pairwise_family,bh_q_pairwise_family,PASS_TIE,"ours=0.0084161863 published=0.0084158637 range=[0.0083417885, 0.008486344]"
+table2,table2|EAA10|G1-G4|median1,median1,PASS,ours=16.184116 published=16.184116 diff=3.55e-15
+table2,table2|EAA10|G1-G4|median2,median2,PASS,ours=22.912165 published=22.912165 diff=0.00e+00
+table2,table2|EAA10|G1-G4|median_difference,median_difference,PASS,ours=-6.728049 published=-6.728049 diff=3.55e-15
+table2,table2|EAA10|G1-G4|dunn_z,dunn_z,PASS,"ours=-3.2438971 published=-3.2438971 range=[-3.2438971, -3.2438095]"
+table2,table2|EAA10|G1-G4|p_unadjusted,p_unadjusted,PASS,"ours=0.0011790634 published=0.0011790634 range=[0.0011790634, 0.001179426]"
+table2,table2|EAA10|G1-G4|holm_p,holm_p,PASS,"ours=0.010611571 published=0.010611571 range=[0.010611571, 0.010614834]"
+table2,table2|EAA10|G1-G4|cliff_delta,cliff_delta,PASS,"ours=-0.58315789 published=-0.58315789 range=[-0.58315789, -0.58315789]"
+table2,table2|EAA10|G1-G4|bh_q_pairwise_family,bh_q_pairwise_family,PASS_TIE,"ours=0.013269585 published=0.013269141 range=[0.013158871, 0.01338519]"
+table2,table2|EAA10|G1-G5|median1,median1,PASS,ours=16.184116 published=16.184116 diff=3.55e-15
+table2,table2|EAA10|G1-G5|median2,median2,PASS,ours=23.660978 published=23.660978 diff=0.00e+00
+table2,table2|EAA10|G1-G5|median_difference,median_difference,PASS,ours=-7.4768622 published=-7.4768622 diff=3.55e-15
+table2,table2|EAA10|G1-G5|dunn_z,dunn_z,PASS,"ours=-3.5452928 published=-3.5452928 range=[-3.5452928, -3.545197]"
+table2,table2|EAA10|G1-G5|p_unadjusted,p_unadjusted,PASS,"ours=0.00039217721 published=0.00039217721 range=[0.00039217721, 0.00039231969]"
+table2,table2|EAA10|G1-G5|holm_p,holm_p,PASS,"ours=0.0039217721 published=0.0039217721 range=[0.0039217721, 0.0039231969]"
+table2,table2|EAA10|G1-G5|cliff_delta,cliff_delta,PASS,"ours=-0.61556064 published=-0.61556064 range=[-0.61556064, -0.61556064]"
+table2,table2|EAA10|G1-G5|bh_q_pairwise_family,bh_q_pairwise_family,PASS,"ours=0.0058826582 published=0.0058826582 range=[0.0058824208, 0.0058845578]"
+table2,table2|EPA_DHA|G1-G3|median1,median1,PASS,ours=87.104382 published=87.104382 diff=0.00e+00
+table2,table2|EPA_DHA|G1-G3|median2,median2,PASS,ours=209.3 published=209.3 diff=0.00e+00
+table2,table2|EPA_DHA|G1-G3|median_difference,median_difference,PASS,ours=-122.19562 published=-122.19562 diff=0.00e+00
+table2,table2|EPA_DHA|G1-G3|dunn_z,dunn_z,PASS,"ours=-2.8409924 published=-2.8409924 range=[-2.8440206, -2.837879]"
+table2,table2|EPA_DHA|G1-G3|p_unadjusted,p_unadjusted,PASS,"ours=0.0044973387 published=0.0044973387 range=[0.0044548163, 0.0045414401]"
+table2,table2|EPA_DHA|G1-G3|holm_p,holm_p,PASS,"ours=0.026984032 published=0.026984032 range=[0.026728898, 0.02724864]"
+table2,table2|EPA_DHA|G1-G3|cliff_delta,cliff_delta,PASS,"ours=-0.60990712 published=-0.60990712 range=[-0.60990712, -0.60990712]"
+table2,table2|EPA_DHA|G1-G3|bh_q_pairwise_family,bh_q_pairwise_family,PASS,"ours=0.033712686 published=0.033712686 range=[0.033165204, 0.034027809]"
+table2,table2|EPA_DHA|G1-G4|median1,median1,PASS,ours=87.104382 published=87.104382 diff=0.00e+00
+table2,table2|EPA_DHA|G1-G4|median2,median2,PASS,ours=988.08974 published=988.08974 diff=0.00e+00
+table2,table2|EPA_DHA|G1-G4|median_difference,median_difference,PASS,ours=-900.98535 published=-900.98535 diff=0.00e+00
+table2,table2|EPA_DHA|G1-G4|dunn_z,dunn_z,PASS,"ours=-5.0227504 published=-5.0227504 range=[-5.0250004, -5.0203798]"
+table2,table2|EPA_DHA|G1-G4|p_unadjusted,p_unadjusted,PASS,"ours=5.0936728e-07 published=5.0936728e-07 range=[5.0343139e-07, 5.1569411e-07]"
+table2,table2|EPA_DHA|G1-G4|holm_p,holm_p,PASS,"ours=4.5843055e-06 published=4.5843055e-06 range=[4.5308825e-06, 4.641247e-06]"
+table2,table2|EPA_DHA|G1-G4|cliff_delta,cliff_delta,PASS,"ours=-0.85684211 published=-0.85684211 range=[-0.85684211, -0.85684211]"
+table2,table2|EPA_DHA|G1-G4|bh_q_pairwise_family,bh_q_pairwise_family,PASS,"ours=1.5281018e-05 published=1.5281018e-05 range=[1.5104128e-05, 1.5474463e-05]"
+table2,table2|EPA_DHA|G1-G5|median1,median1,PASS,ours=87.104382 published=87.104382 diff=0.00e+00
+table2,table2|EPA_DHA|G1-G5|median2,median2,PASS,ours=1143.7815 published=1143.7815 diff=0.00e+00
+table2,table2|EPA_DHA|G1-G5|median_difference,median_difference,PASS,ours=-1056.6772 published=-1056.6772 diff=0.00e+00
+table2,table2|EPA_DHA|G1-G5|dunn_z,dunn_z,PASS,"ours=-5.6027956 published=-5.6027956 range=[-5.6051959, -5.6002272]"
+table2,table2|EPA_DHA|G1-G5|p_unadjusted,p_unadjusted,PASS,"ours=2.109219e-08 published=2.109219e-08 range=[2.0801953e-08, 2.14071e-08]"
+table2,table2|EPA_DHA|G1-G5|holm_p,holm_p,PASS,"ours=2.109219e-07 published=2.109219e-07 range=[2.0801953e-07, 2.14071e-07]"
+table2,table2|EPA_DHA|G1-G5|cliff_delta,cliff_delta,PASS,"ours=-0.89016018 published=-0.89016018 range=[-0.89016018, -0.89016018]"
+table2,table2|EPA_DHA|G1-G5|bh_q_pairwise_family,bh_q_pairwise_family,PASS,"ours=1.2655314e-06 published=1.2655314e-06 range=[1.2482384e-06, 1.284426e-06]"
+table2,table2|EPA_DHA|G2-G4|median1,median1,PASS,ours=207.07647 published=207.07647 diff=0.00e+00
+table2,table2|EPA_DHA|G2-G4|median2,median2,PASS,ours=988.08974 published=988.08974 diff=0.00e+00
+table2,table2|EPA_DHA|G2-G4|median_difference,median_difference,PASS,ours=-781.01326 published=-781.01326 diff=0.00e+00
+table2,table2|EPA_DHA|G2-G4|dunn_z,dunn_z,PASS,"ours=-3.0831679 published=-3.0831679 range=[-3.0886673, -3.0775946]"
+table2,table2|EPA_DHA|G2-G4|p_unadjusted,p_unadjusted,PASS,"ours=0.0020480955 published=0.0020480955 range=[0.0020105645, 0.0020867859]"
+table2,table2|EPA_DHA|G2-G4|holm_p,holm_p,PASS,"ours=0.014336668 published=0.014336668 range=[0.014073952, 0.014607501]"
+table2,table2|EPA_DHA|G2-G4|cliff_delta,cliff_delta,PASS,"ours=-0.64 published=-0.64 range=[-0.64, -0.64]"
+table2,table2|EPA_DHA|G2-G4|bh_q_pairwise_family,bh_q_pairwise_family,PASS,"ours=0.017555104 published=0.017555104 range=[0.017233948, 0.01788729]"
+table2,table2|EPA_DHA|G2-G5|median1,median1,PASS,ours=207.07647 published=207.07647 diff=0.00e+00
+table2,table2|EPA_DHA|G2-G5|median2,median2,PASS,ours=1143.7815 published=1143.7815 diff=0.00e+00
+table2,table2|EPA_DHA|G2-G5|median_difference,median_difference,PASS,ours=-936.70507 published=-936.70507 diff=0.00e+00
+table2,table2|EPA_DHA|G2-G5|dunn_z,dunn_z,PASS,"ours=-3.67188 published=-3.67188 range=[-3.6774356, -3.6661702]"
+table2,table2|EPA_DHA|G2-G5|p_unadjusted,p_unadjusted,PASS,"ours=0.00024077275 published=0.00024077275 range=[0.00023559055, 0.00024621006]"
+table2,table2|EPA_DHA|G2-G5|holm_p,holm_p,PASS,"ours=0.001926182 published=0.001926182 range=[0.0018847244, 0.0019696805]"
+table2,table2|EPA_DHA|G2-G5|cliff_delta,cliff_delta,PASS,"ours=-0.78804348 published=-0.78804348 range=[-0.78804348, -0.78804348]"
+table2,table2|EPA_DHA|G2-G5|bh_q_pairwise_family,bh_q_pairwise_family,PASS,"ours=0.0048154549 published=0.0048154549 range=[0.0047116073, 0.0049242012]"
+table2,table2|TRACE_SUM|G1-G5|median1,median1,PASS,ours=17.913972 published=17.913972 diff=0.00e+00
+table2,table2|TRACE_SUM|G1-G5|median2,median2,PASS,ours=25.93811 published=25.93811 diff=3.55e-15
+table2,table2|TRACE_SUM|G1-G5|median_difference,median_difference,PASS,ours=-8.0241379 published=-8.0241379 diff=3.55e-15
+table2,table2|TRACE_SUM|G1-G5|dunn_z,dunn_z,PASS_TIE,"ours=-3.2100847 published=-3.2100944 range=[-3.2124826, -3.2075906]"
+table2,table2|TRACE_SUM|G1-G5|p_unadjusted,p_unadjusted,PASS_TIE,"ours=0.0013269585 published=0.0013269141 range=[0.0013159313, 0.001338519]"
+table2,table2|TRACE_SUM|G1-G5|holm_p,holm_p,PASS_TIE,"ours=0.013269585 published=0.013269141 range=[0.013159313, 0.01338519]"
+table2,table2|TRACE_SUM|G1-G5|cliff_delta,cliff_delta,PASS,"ours=-0.5423341 published=-0.5423341 range=[-0.5423341, -0.5423341]"
+table2,table2|TRACE_SUM|G1-G5|bh_q_pairwise_family,bh_q_pairwise_family,PASS_TIE,"ours=0.013269585 published=0.013269141 range=[0.013158871, 0.01338519]"
