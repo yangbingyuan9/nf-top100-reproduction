@@ -1,6 +1,6 @@
 {
-  "repository_url_or_doi": "PENDING_GITHUB_URL_THEN_ZENODO_DOI",
-  "release_tag_or_commit": "PENDING_AT_FIRST_TAGGED_RELEASE",
+  "repository_url_or_doi": "https://github.com/yangbingyuan9/nf-top100-reproduction (Zenodo DOI pending at first tagged release)",
+  "release_tag_or_commit": "554a8f1c1e44793f42faf0e00e68e83e8c7f182a",
   "licence": "MIT",
   "licence_file": "LICENSE",
   "release_route": "GitHub repository linked to Zenodo for a citable DOI",
