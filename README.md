@@ -1,6 +1,6 @@
 # NF Top-100 reproduction package
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24734459.svg)](https://doi.org/10.5281/zenodo.24734459)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24734458.svg)](https://doi.org/10.5281/zenodo.24734458)
 
 This package independently regenerates the deterministic accounts and the full statistical battery used in the manuscript from the final Supplementary Data 1-6. Tables 1-5 are used only as validation references and are never used to derive manuscript outputs.
 
@@ -166,4 +166,4 @@ The deterministic validation checks these manuscript anchors among others.
 
 ## Licence
 
-MIT, see `LICENSE`. The release route is a GitHub repository linked to Zenodo for a citable DOI (10.5281/zenodo.24734459). The repository URL, the Zenodo DOI and the tagged release are recorded in `manifests/release_manifest_template.json`.
+MIT, see `LICENSE`. The release route is a GitHub repository linked to Zenodo for a citable DOI (10.5281/zenodo.24734458). The repository URL, the Zenodo DOI and the tagged release are recorded in `manifests/release_manifest_template.json`.
